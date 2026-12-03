@@ -70,7 +70,7 @@ prototype/            Erster Web-Prototyp (nur Referenz)
 | Neuer Bildschirm | `apps/mobile/src/app/<name>.tsx` | In `src/app/_layout.tsx` als `Stack.Screen` eintragen |
 | App-Name, Version | `apps/mobile/app.json` (`name`, `version`) | Die Build-Nummern (`versionCode`/`buildNumber`) zählt EAS selbst hoch (`appVersionSource: remote`), nicht in `app.json` eintragen |
 | Bundle-ID / Paketname | `app.json` (`ios.bundleIdentifier`, `android.package`, derzeit `de.fahrschule.theorie`) | **Vor dem ersten Store-Upload festlegen** – danach nicht mehr änderbar |
-| App-Icon/Splash | `apps/mobile/assets/` | Derzeit noch Platzhalter-Grafiken |
+| App-Icon/Splash | Quellen: `tools/icons/*.svg`, dann `node tools/icons/render.cjs` → schreibt alle PNGs nach `apps/mobile/assets/` | Motiv „grünes Licht über der Straße“. iOS-Icon ohne Transparenz (wird so erzeugt). Android: Vordergrund nur in der sicheren Mitte (ca. 66 %) |
 
 **Grundregel:** Alles, was rechnet oder Regeln hat, gehört in `packages/core` und bekommt einen Test. Die App ruft nur Funktionen aus dem Kern auf.
 
@@ -179,7 +179,6 @@ Die Web-Version liegt als Artifact unter https://claude.ai/artifact/XFNvUt2HQzKR
 
 ## 9. Offene Punkte
 
-- App-Icon und Splash-Screen sind Platzhalter.
 - Bundle-ID `de.fahrschule.theorie` vor dem ersten Store-Upload bestätigen.
 - iOS-App in AdMob anlegen und `iosAppId` + iOS-Ad-Unit eintragen.
 - Einwilligungsmitteilung (DSGVO) in der AdMob-Konsole anlegen, `app-ads.txt`, Datenschutzerklärung.

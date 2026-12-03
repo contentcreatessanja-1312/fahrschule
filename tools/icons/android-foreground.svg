@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14285a"/><stop offset="0.55" stop-color="#0b1530"/><stop offset="1" stop-color="#070d1c"/></linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2747"/><stop offset="1" stop-color="#2a3a60"/></linearGradient>
+  <radialGradient id="green" cx="0.4" cy="0.35" r="0.75"><stop offset="0" stop-color="#6ef09a"/><stop offset="0.6" stop-color="#2fbf5b"/><stop offset="1" stop-color="#1c8f40"/></radialGradient>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0.6" stop-color="#2fbf5b" stop-opacity="0.35"/><stop offset="1" stop-color="#2fbf5b" stop-opacity="0"/></radialGradient>
+</defs>
+  <path d="M190 1024 L488 560 L536 560 L834 1024 Z" fill="url(#road)"/>
+    <path d="M190 1024 L488 560 M834 1024 L536 560" stroke="#2f7bff" stroke-width="12" stroke-linecap="round" opacity="0.9"/>
+    <path d="M512 595 L512 630 M512 680 L512 740 M512 800 L512 890 M512 955 L512 1024" stroke="#f3f6fc" stroke-width="18" opacity="0.95"/>
+  <g transform="translate(512 512) scale(0.62) translate(-512 -512)">
+    <circle cx="512" cy="372" r="250" fill="url(#halo)"/>
+  <circle cx="512" cy="372" r="178" fill="url(#green)"/>
+  <circle cx="512" cy="372" r="178" fill="none" stroke="#9af0b4" stroke-width="6" opacity="0.6"/>
+  <path d="M430 378 L492 440 L606 316" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

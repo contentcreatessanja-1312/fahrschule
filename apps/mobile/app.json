@@ -12,7 +12,7 @@
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#070d1c",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -41,6 +41,15 @@
           "iosAppId": "ca-app-pub-1863551229183210~5218048830",
           "delayAppMeasurementInit": true,
           "userTrackingUsageDescription": "Damit Werbevideos für Coins zu dir passen. Ohne Erlaubnis siehst du allgemeine Werbung, die App funktioniert genauso."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#070d1c"
         }
       ]
     ],

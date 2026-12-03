@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14285a"/><stop offset="0.55" stop-color="#0b1530"/><stop offset="1" stop-color="#070d1c"/></linearGradient>
+  <linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2747"/><stop offset="1" stop-color="#2a3a60"/></linearGradient>
+  <radialGradient id="green" cx="0.4" cy="0.35" r="0.75"><stop offset="0" stop-color="#6ef09a"/><stop offset="0.6" stop-color="#2fbf5b"/><stop offset="1" stop-color="#1c8f40"/></radialGradient>
+  <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0.6" stop-color="#2fbf5b" stop-opacity="0.35"/><stop offset="1" stop-color="#2fbf5b" stop-opacity="0"/></radialGradient>
+</defs>
+  <g transform="translate(512 512) scale(0.7) translate(-512 -512)"><circle cx="512" cy="372" r="250" fill="url(#halo)"/>
+  <circle cx="512" cy="372" r="178" fill="url(#green)"/>
+  <circle cx="512" cy="372" r="178" fill="none" stroke="#9af0b4" stroke-width="6" opacity="0.6"/>
+  <path d="M430 378 L492 440 L606 316" fill="none" stroke="#ffffff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>
