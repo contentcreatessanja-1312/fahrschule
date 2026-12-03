@@ -1,7 +1,7 @@
 import { bank } from '@fahrschule/content';
 import {
-  buildExam, checkTime, compareExam, createSession, currentEntry, EXAM_RULES, goTo, gradeExam, recentExamQuestionIds, remainingSec,
-  SESSION_PRESETS, seededRng, setAnswer, type Answer, type ExamGrade, type Question, type QuizSession, type RewardLine
+  addTime, buildExam, checkTime, compareExam, createSession, currentEntry, EXAM_RULES, goTo, gradeExam, ITEM, recentExamQuestionIds, remainingSec,
+  SESSION_PRESETS, seededRng, setAnswer, type Answer, type ExamGrade, type Question, type QuizSession, type RewardLine, type ShopItem
 } from '@fahrschule/core';
 import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
@@ -18,7 +18,14 @@ import { useTheme } from '@/ui/useTheme';
 const byId = new Map(bank.questions.map((q) => [q.id, q]));
 const fmt = (sec: number) => `${Math.floor(sec / 60)}:${String(sec % 60).padStart(2, '0')}`;
 
-interface Result { grade: ExamGrade; questions: Question[]; answers: (Answer | null)[]; rewards: RewardLine[] }
+interface Result { grade: ExamGrade; questions: Question[]; answers: (Answer | null)[]; rewards: RewardLine[]; hint: ShopItem | null }
+
+/** Hilfen, die vor dem Start gewählt werden können. Jede macht die Simulation zur Übungssimulation. */
+const AIDS = [
+  { id: ITEM.time30, label: 'Zeitbonus +30 s', seconds: 30 },
+  { id: ITEM.time60, label: 'Zeitbonus +60 s', seconds: 60 },
+  { id: ITEM.explain, label: 'Erklärungs-Modus', seconds: 0 }
+] as const;
 
 export default function ExamScreen() {
   const router = useRouter();
@@ -30,11 +37,27 @@ export default function ExamScreen() {
   const [result, setResult] = useState<Result | null>(null);
   const [review, setReview] = useState<string | null>(null);
   const [now, setNow] = useState(Date.now());
+  const [aids, setAids] = useState<string[]>([]);
+  const [used, setUsed] = useState<string[]>([]);
+  const [explained, setExplained] = useState<number[]>([]);
+  const [balanceAtStart, setBalanceAtStart] = useState(0);
+  const inv = store.state.wallet.inventory;
+  const assisted = used.length > 0;
 
   const start = () => {
     const rng = seededRng(Date.now() & 0xffffffff);
     const qs = buildExam(bank, rng, recentExamQuestionIds(store.state));
-    setSession(createSession(qs, SESSION_PRESETS.exam, rng, Date.now()));
+    let s = createSession(qs, SESSION_PRESETS.exam, rng, Date.now());
+    const spent: string[] = [];
+    for (const a of AIDS) {
+      if (!aids.includes(a.id) || !store.spend(a.id)) continue;
+      spent.push(a.id);
+      if (a.seconds) s = addTime(s, a.seconds) ?? s;
+    }
+    setUsed(spent);
+    setExplained([]);
+    setBalanceAtStart(store.state.wallet.balance);
+    setSession(s);
   };
 
   const submit = (s: QuizSession) => {
@@ -42,8 +65,8 @@ export default function ExamScreen() {
     const answers = s.entries.map((e) => e.answer);
     const grade = gradeExam(questions.map((q, i) => ({ question: q, answer: answers[i] })));
     const durationSec = Math.round(((s.finishedAt ?? Date.now()) - s.startedAt) / 1000);
-    const o = store.finishExam({ grade, questions, timesMs: s.entries.map((e) => e.timeMs), durationSec, endReason: s.endReason ?? 'completed' });
-    setResult({ grade, questions, answers, rewards: o.rewards });
+    const o = store.finishExam({ grade, questions, timesMs: s.entries.map((e) => e.timeMs), durationSec, endReason: s.endReason ?? 'completed', assisted });
+    setResult({ grade, questions, answers, rewards: o.rewards, hint: store.affordableSince(balanceAtStart) });
   };
 
   // Uhr; bei Zeitablauf automatisch abgeben (wie in der echten Prüfung)
@@ -70,7 +93,7 @@ export default function ExamScreen() {
           <T v="h1">Wie in der echten Prüfung</T>
           {[
             `${EXAM_RULES.grundstoff + EXAM_RULES.zusatz_b} Fragen: ${EXAM_RULES.grundstoff} Grundstoff, ${EXAM_RULES.zusatz_b} Zusatzstoff Klasse B`,
-            '45 Minuten Zeit, Antworten jederzeit änderbar',
+            `${Math.round(SESSION_PRESETS.exam.timeLimitSec! / 60)} Minuten Zeit, Antworten jederzeit änderbar`,
             `Bestanden mit höchstens ${EXAM_RULES.maxErrorPoints} Fehlerpunkten`,
             'Zwei falsche 5-Punkte-Fragen bedeuten „nicht bestanden“',
             'Keine Joker, keine Auflösung bis zur Abgabe'
@@ -80,7 +103,27 @@ export default function ExamScreen() {
               <T color={c.textMuted} style={{ flex: 1 }}>{x}</T>
             </View>
           ))}
-          <Button label="Simulation starten" kind="success" icon="arrow" onPress={start} />
+          <Button label={aids.length ? 'Übungssimulation starten' : 'Simulation starten'} kind="success" icon="arrow" onPress={start} />
+        </Card>
+        <Card style={{ gap: space.sm }}>
+          <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
+            <Icon name="bolt" color={c.coin} />
+            <T v="h3" style={{ flex: 1 }}>Hilfen (optional)</T>
+          </View>
+          {AIDS.map((a) => {
+            const n = inv[a.id] ?? 0;
+            const on = aids.includes(a.id);
+            return (
+              <Pressable key={a.id} onPress={() => (n ? setAids(on ? aids.filter((x) => x !== a.id) : [...aids, a.id]) : router.push({ pathname: '/shop', params: { tab: 'powerup' } }))}
+                accessibilityRole="checkbox" accessibilityState={{ checked: on, disabled: !n }}
+                style={{ flexDirection: 'row', alignItems: 'center', gap: space.md, padding: space.md, borderRadius: 12, borderWidth: 1.5, borderColor: on ? c.coin : c.cardBorder, backgroundColor: on ? c.coinSoft : 'transparent' }}>
+                <Icon name={on ? 'check' : a.seconds ? 'clock' : 'doc'} size={20} color={on ? c.coin : c.textMuted} />
+                <T style={{ flex: 1 }}>{a.label}</T>
+                <T v="small" color={n ? c.coin : c.textFaint}>{n ? `×${n}` : 'Im Shop'}</T>
+              </Pressable>
+            );
+          })}
+          <T v="small" color={aids.length ? c.warn : c.textFaint}>Mit Hilfen wird es eine Übungssimulation: Sie bringt Coins, zählt aber nicht für den Bereitschafts-Check und nicht als bestanden.</T>
         </Card>
         {last.length > 0 && (
           <Card style={{ gap: space.sm }}>
@@ -89,11 +132,11 @@ export default function ExamScreen() {
               {last.map((e, i) => (
                 <View key={i} style={{ flex: 1, alignItems: 'center', gap: 4 }}>
                   <T v="tiny" color={c.textMuted}>{e.errorPoints}</T>
-                  <View style={{ width: '70%', height: Math.max(6, (e.errorPoints / 30) * 60), borderRadius: 6, backgroundColor: e.passed ? c.success : c.danger }} />
+                  <View style={{ width: '70%', height: Math.max(6, (e.errorPoints / 30) * 60), borderRadius: 6, backgroundColor: e.passed ? c.success : c.danger, opacity: e.assisted ? 0.4 : 1 }} />
                 </View>
               ))}
             </View>
-            <T v="small" color={c.textFaint}>Fehlerpunkte je Simulation (grün = bestanden)</T>
+            <T v="small" color={c.textFaint}>Fehlerpunkte je Simulation (grün = bestanden, blass = mit Hilfen)</T>
           </Card>
         )}
       </Screen>
@@ -116,7 +159,19 @@ export default function ExamScreen() {
             {grade.failReason === 'two_five_point_errors' ? ' · zwei falsche 5-Punkte-Fragen' : ''}
           </T>
           {session.endReason === 'time_up' && <Pill label="Zeit abgelaufen" color="#fff" bg={c.warn} />}
+          {assisted && <Pill label="Übungssimulation mit Hilfen" color="#2a1d00" bg={c.coin} />}
         </Card>
+        {assisted && <T v="small" color={c.textMuted}>Diese Simulation zählt nicht für den Bereitschafts-Check. Probier die nächste ohne Hilfen!</T>}
+        {result.hint && (
+          <Card onPress={() => router.push({ pathname: '/shop', params: { tab: result.hint!.category } })} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md, borderColor: c.coin, backgroundColor: c.coinSoft }}>
+            <Coin size={36} />
+            <View style={{ flex: 1 }}>
+              <T v="h3">Du hast genug Coins für …</T>
+              <T color={c.coin}>{result.hint.name}</T>
+            </View>
+            <Icon name="arrow" color={c.coin} />
+          </Card>
+        )}
 
         {cmp && (
           <Card style={{ flexDirection: 'row', justifyContent: 'space-around' }}>
@@ -161,7 +216,7 @@ export default function ExamScreen() {
   return (
     <Screen>
       <Header
-        title="Prüfung"
+        title={assisted ? 'Übungssimulation' : 'Prüfung'}
         onClose={() => setConfirm('leave')}
         right={<View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}><Icon name="clock" size={18} color={left < 300 ? c.danger : c.textMuted} /><T v="h3" color={left < 300 ? c.danger : c.text}>{fmt(left)}</T></View>}
       />
@@ -192,7 +247,10 @@ export default function ExamScreen() {
         })}
       </View>
 
-      <QuestionView question={q} optionOrder={entry.optionOrder} answer={entry.answer} onChange={(a) => setSession(setAnswer(session, session.index, a, Date.now()))} reveal={false} />
+      {used.includes(ITEM.explain) && !explained.includes(session.index) && (
+        <Button label="Erklärung ansehen" kind="ghost" icon="bulb" onPress={() => setExplained([...explained, session.index])} />
+      )}
+      <QuestionView question={q} optionOrder={entry.optionOrder} answer={entry.answer} onChange={(a) => setSession(setAnswer(session, session.index, a, Date.now()))} reveal={explained.includes(session.index)} correct={null} />
 
       <View style={{ flexDirection: 'row', gap: space.sm }}>
         <Button style={{ flex: 1 }} kind="outline" label="Zurück" disabled={session.index === 0} onPress={() => setSession(goTo(session, session.index - 1, Date.now()))} />

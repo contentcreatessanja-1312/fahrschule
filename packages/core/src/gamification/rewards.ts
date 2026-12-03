@@ -6,7 +6,17 @@
  * Alle Werte an einer Stelle, damit sie aus Nutzungsdaten nachjustiert werden können.
  */
 export const REWARDS = {
+  /** Richtige Antwort; Coins gestaffelt nach Schwierigkeit 1–3 (siehe correctCoins). */
   correctAnswer: { coins: 2, xp: 10 },
+  correctCoinsByDifficulty: { 1: 2, 2: 3, 3: 5 } as Record<number, number>,
+  /** Alle Fragen eines Themas gefestigt */
+  topicMastered: { coins: 60, xp: 60 },
+  /** Ein Lernziel war schwach und ist jetzt sicher */
+  weaknessMastered: { coins: 35, xp: 30 },
+  /** Alle drei Tages-Challenges geschafft */
+  allChallengesBonus: { coins: 25, xp: 20 },
+  /** Erstes Mini-Spiel des Tages je Spiel */
+  minigamePlayed: { coins: 10, xp: 10 },
   /** Wiederholt richtig am selben Tag: keine Coins, wenig XP. */
   repeatSameDay: { coins: 0, xp: 2 },
   wrongAnswer: { coins: 0, xp: 2 },
@@ -38,7 +48,14 @@ export type RewardReason =
   | 'exam_perfect'
   | 'level_up'
   | 'streak_milestone'
-  | 'achievement';
+  | 'achievement'
+  | 'topic_mastered'
+  | 'weakness_mastered'
+  | 'challenge'
+  | 'all_challenges'
+  | 'weekly_goal'
+  | 'minigame'
+  | 'daily_box';
 
 export interface RewardLine {
   reason: RewardReason;
@@ -46,7 +63,11 @@ export interface RewardLine {
   xp: number;
   /** z. B. ID des Abzeichens oder Streak-Länge */
   ref?: string;
+  /** Durch einen Booster (doppelte Coins, Fokus-Session) erhöht */
+  boosted?: boolean;
 }
+
+export const correctCoins = (difficulty: number): number => REWARDS.correctCoinsByDifficulty[difficulty] ?? REWARDS.correctAnswer.coins;
 
 export const sumCoins = (lines: RewardLine[]) => lines.reduce((s, l) => s + l.coins, 0);
 export const sumXp = (lines: RewardLine[]) => lines.reduce((s, l) => s + l.xp, 0);

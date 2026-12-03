@@ -50,6 +50,9 @@ export interface Entry {
   /** Durch 50:50-Joker ausgeblendete Options-IDs */
   hidden: string[];
   isRepeat: boolean;
+  /** Power-Ups, die bei dieser Frage eingesetzt wurden */
+  tipUsed?: boolean;
+  secondChanceUsed?: boolean;
 }
 
 export type EndReason = 'completed' | 'out_of_lives' | 'time_up' | 'aborted';
@@ -175,6 +178,57 @@ export function revive(s: QuizSession, now: number): QuizSession | null {
   if (s.endReason !== 'out_of_lives') return null;
   const alive: QuizSession = { ...s, finishedAt: null, endReason: null, livesLeft: 1 };
   return next(alive, now);
+}
+
+/**
+ * Tipp (Power-Up): blendet eine falsche Antwort aus und lässt mindestens eine falsche stehen.
+ * Zusammen mit dem 50:50-Joker nutzbar, aber nur einmal pro Frage.
+ */
+export function applyTip(s: QuizSession, q: Question, rng: Rng): QuizSession | null {
+  const e = currentEntry(s);
+  if (!s.config.allowJokers || e.questionId !== q.id || e.correct !== null || e.tipUsed) return null;
+  if (q.format !== 'choice') return { ...s, entries: replaceEntry(s, s.index, { ...e, tipUsed: true }) };
+  const wrong = q.options.filter((o) => !o.correct && !e.hidden.includes(o.id)).map((o) => o.id);
+  if (wrong.length < 2) return null;
+  const hide = shuffle(wrong, rng)[0] as string;
+  return { ...s, entries: replaceEntry(s, s.index, { ...e, hidden: [...e.hidden, hide], tipUsed: true }) };
+}
+
+/** Frage überspringen (Power-Up): Die aktuelle Frage wandert ans Ende der Runde. */
+export function skipQuestion(s: QuizSession, now: number): QuizSession | null {
+  const e = currentEntry(s);
+  if (!s.config.allowJokers || s.finishedAt !== null || e.correct !== null || s.index + 1 >= s.entries.length) return null;
+  const entries = [...s.entries.slice(0, s.index), ...s.entries.slice(s.index + 1), { ...e, hidden: [], tipUsed: false }];
+  return { ...s, entries, shownAt: now };
+}
+
+/**
+ * Zweite Chance (Power-Up): Nach einer falschen Antwort darf noch einmal geantwortet werden.
+ * Ein verlorenes Leben kommt zurück, die eingeplante Wiederholung entfällt. Die falsche
+ * Antwort bleibt im Lernstand gespeichert (das erledigt engine.recordAnswer).
+ */
+export function secondChance(s: QuizSession, now: number): QuizSession | null {
+  const e = currentEntry(s);
+  if (!s.config.allowJokers || e.correct !== false || e.secondChanceUsed) return null;
+  if (s.finishedAt !== null && s.endReason !== 'out_of_lives') return null;
+  let entries = replaceEntry(s, s.index, { ...e, answer: null, correct: null, secondChanceUsed: true });
+  // Die bei der falschen Antwort eingeplante Wiederholung wieder entfernen
+  const dup = entries.findIndex((x, k) => k > s.index && x.isRepeat && x.questionId === e.questionId && x.correct === null);
+  if (dup >= 0 && !e.isRepeat) entries = entries.filter((_, k) => k !== dup);
+  return {
+    ...s,
+    entries,
+    livesLeft: s.livesLeft === null ? null : s.livesLeft + 1,
+    finishedAt: null,
+    endReason: null,
+    shownAt: now
+  };
+}
+
+/** Zeitbonus (Power-Up) für zeitgebundene Runden und die Simulation. */
+export function addTime(s: QuizSession, seconds: number): QuizSession | null {
+  if (s.config.timeLimitSec === null || s.finishedAt !== null) return null;
+  return { ...s, config: { ...s.config, timeLimitSec: s.config.timeLimitSec + seconds } };
 }
 
 export interface SessionSummary {

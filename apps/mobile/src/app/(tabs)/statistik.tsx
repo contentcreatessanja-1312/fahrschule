@@ -1,5 +1,5 @@
 import { bank } from '@fahrschule/content';
-import { analyze, compareExam, type UnitStats } from '@fahrschule/core';
+import { analyze, compareExam, ITEM, owns, type UnitStats } from '@fahrschule/core';
 import { useRouter } from 'expo-router';
 import { useMemo } from 'react';
 import { View } from 'react-native';
@@ -44,6 +44,40 @@ export default function Statistik() {
           <T v="small" color={c.textMuted}>{Math.round(u.errorRate * 100)} % Fehler · {u.repetitions}× geübt · Ø {sec(u.avgTimeMs)}</T>
         </Card>
       ))}
+
+      <SectionTitle right={<Pill label={owns(state.wallet, ITEM.analysis) ? 'Freigeschaltet' : 'Booster'} color={c.coin} bg={c.coinSoft} />}>Detail-Analyse</SectionTitle>
+      {owns(state.wallet, ITEM.analysis) ? (
+        <Card style={{ gap: space.md }}>
+          <T v="small" color={c.textMuted}>Alle Lernziele, schwächste zuerst. „Langsam“ heißt: mehr als 1,5-mal so lange wie dein Durchschnitt.</T>
+          {Object.values(a.objectives).filter((u): u is UnitStats => !!u).sort((x, y) => y.weakness - x.weakness).map((u) => {
+            const slow = u.avgTimeMs !== null && a.overall.avgTimeMs !== null && u.avgTimeMs > a.overall.avgTimeMs * 1.5;
+            const flagged = state.weakObjectives.includes(u.id);
+            return (
+              <View key={u.id} style={{ gap: 4 }}>
+                <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.sm }}>
+                  <T v="small" style={{ flex: 1 }} numberOfLines={2} onPress={() => router.push({ pathname: '/quiz', params: { mode: 'adaptive', objective: u.id } })}>{name(u.id)}</T>
+                  {flagged && <Pill label="Schwach" color="#fff" bg={c.warn} />}
+                  {slow && <Pill label="Langsam" color={c.text} bg={c.cardRaised} />}
+                </View>
+                <View style={{ flexDirection: 'row', gap: 3, height: 6 }}>
+                  <View style={{ flex: Math.max(0.001, u.mastered), backgroundColor: c.success, borderRadius: 3 }} />
+                  <View style={{ flex: Math.max(0.001, u.seen - u.mastered), backgroundColor: c.primary, borderRadius: 3 }} />
+                  <View style={{ flex: Math.max(0.001, u.total - u.seen), backgroundColor: c.track, borderRadius: 3 }} />
+                </View>
+                <T v="tiny" color={c.textFaint}>
+                  {u.seen ? `${Math.round((1 - u.errorRate) * 100)} % richtig · ` : ''}{u.mastered} gefestigt · {u.seen - u.mastered} im Aufbau · {u.total - u.seen} neu · {u.repetitions}× geübt · Ø {sec(u.avgTimeMs)}
+                </T>
+              </View>
+            );
+          })}
+        </Card>
+      ) : (
+        <Card onPress={() => router.push({ pathname: '/shop', params: { tab: 'booster' } })} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
+          <Icon name="lock" color={c.coin} />
+          <T v="small" color={c.textMuted} style={{ flex: 1 }}>Alle {bank.objectives.length} Lernziele mit Trefferquote, Tempo und Lernstand: im Shop als Booster „Detail-Analyse“.</T>
+          <Icon name="arrow" size={18} color={c.textMuted} />
+        </Card>
+      )}
 
       <SectionTitle>Themen</SectionTitle>
       <Card style={{ gap: space.md }}>

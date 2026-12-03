@@ -82,7 +82,7 @@ export function assessReadiness(state: LearnerState, bank: QuestionBank, today: 
   const criteria: Criterion[] = [];
 
   // 1. Simulationen
-  const last = state.exams.filter((e) => e.endReason !== 'aborted').slice(-cfg.examsConsidered);
+  const last = state.exams.filter((e) => e.endReason !== 'aborted' && !e.assisted).slice(-cfg.examsConsidered);
   const good = last.filter((e) => e.passed && e.scorePct >= cfg.minExamScore).length;
   const simsMet = last.length >= cfg.examsConsidered && good === cfg.examsConsidered;
   criteria.push({
@@ -115,7 +115,7 @@ export function assessReadiness(state: LearnerState, bank: QuestionBank, today: 
   criteria.push({ id: 'mastery', label: `Mindestens ${pct(cfg.minMastered)} aller Fragen gefestigt`, met: mastered >= cfg.minMastered, progress: Math.min(1, mastered / cfg.minMastered), detail: `${pct(mastered)} gefestigt` });
 
   // 5. Aktualität
-  const lastPassed = [...state.exams].reverse().find((e) => e.passed);
+  const lastPassed = [...state.exams].reverse().find((e) => e.passed && !e.assisted);
   const age = lastPassed ? today - lastPassed.day : null;
   criteria.push({
     id: 'fresh',

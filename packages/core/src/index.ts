@@ -17,3 +17,4 @@ export * from './gamification/wallet';
 export * from './gamification/shop';
 export * from './gamification/progression';
 export * from './gamification/achievements';
+export * from './gamification/challenges';

@@ -1,10 +1,11 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import { bank } from '@fahrschule/content';
 import {
-  attestOfficialCatalog, buy, completeOnboarding, completeSession, dayNumberFromDate, deserializeState, equip as equipItem,
-  newLearnerState, recordAnswer, recordExam, serializeState, useItem as consumeItem,
-  type Achievement, type CosmeticSlot, type ExamInput, type LearnerState, type Outcome, type Profile, type PurchaseError, type Question,
-  type RewardLine, type SessionSummary
+  assessReadiness, attestOfficialCatalog, buy, CHALLENGE_POOL, completeOnboarding, completeSession, dayNumberFromDate, deserializeState,
+  equip as equipItem, newLearnerState, newlyAffordable, openDailyBox, recordAnswer, recordExam, recordMinigame, serializeState,
+  useItem as consumeItem, WEEKLY_GOALS,
+  type Achievement, type AnswerOptions, type BoxPrize, type BuyContext, type CosmeticSlot, type ExamInput, type LearnerState, type Outcome,
+  type Profile, type PurchaseError, type Question, type RewardLine, type SessionSummary, type ShopItem
 } from '@fahrschule/core';
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 
@@ -19,7 +20,7 @@ export const today = () => dayNumberFromDate(new Date());
 /** Was die UI nach einer Aktion kurz einblendet. */
 export interface Celebration {
   id: number;
-  kind: 'level' | 'achievement' | 'streak' | 'goal';
+  kind: 'level' | 'achievement' | 'streak' | 'goal' | 'challenge' | 'mastery';
   title: string;
   detail: string;
   coins: number;
@@ -30,8 +31,14 @@ interface Store {
   state: LearnerState;
   celebrations: Celebration[];
   dismissCelebration: (id: number) => void;
-  answer: (q: Question, correct: boolean, timeMs: number) => Outcome;
-  finishSession: (summary: SessionSummary) => Outcome;
+  answer: (q: Question, correct: boolean, timeMs: number, opts?: AnswerOptions) => Outcome;
+  finishSession: (summary: SessionSummary, opts?: AnswerOptions) => Outcome;
+  playedMinigame: (gameId: string, score: number | null, lowerIsBetter?: boolean) => Outcome & { newBest: boolean };
+  openBox: (choice: number) => BoxPrize | null;
+  /** Kaufkontext (Tag, Bereitschaft) für Preise und Spezial-Artikel */
+  buyContext: () => BuyContext;
+  /** „Du hast genug Coins für …“ nach einem Erfolg */
+  affordableSince: (balanceBefore: number) => ShopItem | null;
   finishExam: (input: ExamInput) => Outcome;
   onboard: (profile: Profile) => void;
   updateProfile: (patch: Partial<Profile>) => void;
@@ -55,7 +62,12 @@ function toCelebrations(o: Outcome): Celebration[] {
   for (const a of o.unlocked) out.push({ id: celebrationId++, kind: 'achievement', title: `Abzeichen: ${a.name}`, detail: a.description, coins: a.coins });
   for (const r of o.rewards) {
     if (r.reason === 'streak_milestone') out.push({ id: celebrationId++, kind: 'streak', title: `${r.ref} Tage in Folge!`, detail: 'Deine Serie wächst.', coins: r.coins });
-    if (r.reason === 'daily_goal') out.push({ id: celebrationId++, kind: 'goal', title: 'Tagesziel geschafft', detail: 'Alles, was jetzt noch kommt, ist Bonus.', coins: r.coins });
+    if (r.reason === 'daily_goal') out.push({ id: celebrationId++, kind: 'goal', title: 'Tagesziel geschafft', detail: 'Die Tagesbox wartet auf dich!', coins: r.coins });
+    if (r.reason === 'challenge') out.push({ id: celebrationId++, kind: 'challenge', title: 'Challenge geschafft', detail: CHALLENGE_POOL.find((c) => c.id === r.ref)?.title ?? '', coins: r.coins });
+    if (r.reason === 'all_challenges') out.push({ id: celebrationId++, kind: 'challenge', title: 'Alle Tages-Challenges!', detail: 'Komplett-Bonus für heute.', coins: r.coins });
+    if (r.reason === 'weekly_goal') out.push({ id: celebrationId++, kind: 'challenge', title: 'Wochenziel erreicht', detail: WEEKLY_GOALS.find((g) => g.id === r.ref)?.title ?? '', coins: r.coins });
+    if (r.reason === 'topic_mastered') out.push({ id: celebrationId++, kind: 'mastery', title: 'Thema gemeistert!', detail: bank.topics.find((t) => t.id === r.ref)?.name ?? '', coins: r.coins });
+    if (r.reason === 'weakness_mastered') out.push({ id: celebrationId++, kind: 'mastery', title: 'Schwachstelle besiegt', detail: `„${bank.objectives.find((o) => o.id === r.ref)?.title ?? ''}“ sitzt jetzt.`, coins: r.coins });
   }
   return out;
 }
@@ -96,13 +108,26 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     state,
     celebrations,
     dismissCelebration: (id) => setCelebrations((prev) => prev.filter((c) => c.id !== id)),
-    answer: (q, correct, timeMs) => apply(recordAnswer(ref.current, bank, q, correct, timeMs, today(), Date.now())),
-    finishSession: (summary) => apply(completeSession(ref.current, bank, summary, today(), Date.now())),
+    answer: (q, correct, timeMs, opts) => apply(recordAnswer(ref.current, bank, q, correct, timeMs, today(), Date.now(), opts)),
+    finishSession: (summary, opts) => apply(completeSession(ref.current, bank, summary, today(), Date.now(), opts)),
+    playedMinigame: (gameId, score, lowerIsBetter) => {
+      const o = recordMinigame(ref.current, bank, gameId, today(), Date.now(), score, lowerIsBetter);
+      apply(o);
+      return o;
+    },
+    openBox: (choice) => {
+      const r = openDailyBox(ref.current, bank, today(), Date.now(), choice);
+      if (!r) return null;
+      apply(r.outcome);
+      return r.prize;
+    },
+    buyContext: () => ({ day: today(), ready: assessReadiness(ref.current, bank, today()).status === 'ready' }),
+    affordableSince: (before) => newlyAffordable(ref.current, before, { day: today(), ready: assessReadiness(ref.current, bank, today()).status === 'ready' }),
     finishExam: (input) => apply(recordExam(ref.current, bank, input, today(), Date.now())),
     onboard: (profile) => commit(completeOnboarding(ref.current, profile)),
     updateProfile: (patch) => commit({ ...ref.current, profile: { ...ref.current.profile, ...patch } }),
     purchase: (itemId) => {
-      const r = buy(ref.current, itemId, Date.now());
+      const r = buy(ref.current, itemId, Date.now(), { day: today(), ready: assessReadiness(ref.current, bank, today()).status === 'ready' });
       if (!r.ok) return r.error;
       commit(r.state);
       return null;

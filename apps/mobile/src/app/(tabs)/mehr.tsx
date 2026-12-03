@@ -3,17 +3,19 @@ import { useRouter, type Href } from 'expo-router';
 import { View } from 'react-native';
 import { useStore } from '@/state/store';
 import { Icon, type IconName } from '@/ui/Icon';
-import { Card, CoinPill, IconBubble, Screen, T } from '@/ui/components';
+import { Avatar, Card, CoinPill, IconBubble, Screen, T } from '@/ui/components';
 import { space } from '@/ui/theme';
 import { useTheme } from '@/ui/useTheme';
 
 export default function Mehr() {
   const router = useRouter();
   const { state } = useStore();
-  const { c, avatar } = useTheme();
+  const { c } = useTheme();
   const lvl = levelInfo(state.xp);
   const items: { icon: IconName; title: string; sub: string; href: Href }[] = [
-    { icon: 'bag', title: 'Shop', sub: 'Avatare, Themes, Joker und Spezialmodi', href: '/shop' },
+    { icon: 'bag', title: 'Shop', sub: 'Power-Ups, Booster, Themes und Mini-Spiele', href: '/shop' },
+    { icon: 'plus', title: 'Coins verdienen', sub: 'Challenges, Wochenziele und alle Coin-Quellen', href: '/coins' },
+    { icon: 'game', title: 'Mini-Spiele', sub: 'Reaktionstest, Schilder-Memory, Bremsweg', href: '/minigames' },
     { icon: 'trophy', title: 'Abzeichen', sub: `${Object.keys(state.achievements).length} von ${ACHIEVEMENTS.length} freigeschaltet`, href: '/achievements' },
     { icon: 'shield', title: 'Bereitschafts-Check', sub: 'Bin ich bereit für die Prüfung?', href: '/readiness' },
     { icon: 'calendar', title: 'Profil und Einstellungen', sub: 'Ziel, Prüfungstermin, Datenschutz', href: '/settings' }
@@ -21,9 +23,7 @@ export default function Mehr() {
   return (
     <Screen>
       <Card style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
-        <View style={{ width: 64, height: 64, borderRadius: 32, borderWidth: 2, borderColor: c.primary, backgroundColor: c.cardRaised, alignItems: 'center', justifyContent: 'center' }}>
-          <T style={{ fontSize: 32 }}>{avatar}</T>
-        </View>
+        <Avatar size={64} />
         <View style={{ flex: 1 }}>
           <T v="h2">{state.profile.name || 'Fahrschüler:in'}</T>
           <T v="small" color={c.textMuted}>Level {lvl.level} · {lvl.title}</T>

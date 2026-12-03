@@ -51,6 +51,8 @@ export const PALETTES: Record<string, Palette> = {
   default: base,
   theme_nachtfahrt: { ...base, bg: '#05060d', bgGlow: '#1b1238', card: '#0d0d1d', cardRaised: '#15152b', cardBorder: '#26244a', primary: '#8a6bff', primarySoft: '#2a2160', track: '#2a2850' },
   theme_alpenpass: { ...base, bg: '#06141a', bgGlow: '#0b2d38', card: '#0c1f27', cardRaised: '#112a34', cardBorder: '#1b3d4a', primary: '#20b6d6', primarySoft: '#0f3b47', track: '#1d3f4b' },
+  theme_dark_neon: { ...base, bg: '#020409', bgGlow: '#032b36', card: '#070d16', cardRaised: '#0c1622', cardBorder: '#0f3442', primary: '#19d3f0', primarySoft: '#06323d', onPrimary: '#001318', track: '#0f2a35' },
+  theme_road: { ...base, bg: '#0e0f11', bgGlow: '#2a2a1a', card: '#18191c', cardRaised: '#212327', cardBorder: '#33353a', primary: '#f2c230', primarySoft: '#3a3214', onPrimary: '#1b1600', track: '#33353a' },
   theme_kuestenstrasse: { ...base, bg: '#140b0a', bgGlow: '#3a1a14', card: '#1f1311', cardRaised: '#2a1a17', cardBorder: '#432822', primary: '#ff7a59', primarySoft: '#4a2219', track: '#4a2c25' }
 };
 
@@ -65,7 +67,16 @@ export const AVATARS: Record<string, string> = {
   avatar_fuchs: '🦊',
   avatar_eule: '🦉',
   avatar_roboter: '🤖',
-  avatar_astronautin: '👩‍🚀'
+  avatar_astronautin: '👩‍🚀',
+  special_avatar_schneemann: '⛄',
+  special_avatar_sonne: '😎'
+};
+
+/** Avatar-Rahmen aus dem Shop. */
+export const FRAMES: Record<string, string> = {
+  frame_gold: '#f5b62a',
+  frame_neon: '#19e3ff',
+  special_frame_gruenes_licht: '#2fbf5b'
 };
 
 export const space = { xs: 4, sm: 8, md: 12, lg: 16, xl: 24, xxl: 32 } as const;

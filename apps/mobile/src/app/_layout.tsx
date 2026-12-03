@@ -21,6 +21,9 @@ function RootStack() {
         <Stack.Screen name="shop" />
         <Stack.Screen name="achievements" />
         <Stack.Screen name="settings" />
+        <Stack.Screen name="coins" />
+        <Stack.Screen name="minigames" />
+        <Stack.Screen name="minigame" options={{ gestureEnabled: false }} />
       </Stack>
       <CelebrationOverlay />
     </>

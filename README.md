@@ -2,7 +2,7 @@
 
 Lern-App für die theoretische Führerscheinprüfung Klasse B. Sie prüft selbst, erkennt Schwachstellen auf Lernziel-Ebene und gibt erst dann grünes Licht, wenn man wirklich bereit ist. Dazu fühlt sie sich wie ein Lernspiel an: mit Coins, Level, Serie, Abzeichen und Shop.
 
-**Stand:** Inkrement 2. Fertig sind der Domänenkern, die Fragenbank und die App (Expo: iOS, Android und Web/PWA) mit allen Kernbildschirmen. Dazu gehören Onboarding, Dashboard, Lernen, Quiz-Modi, Prüfungssimulation, Statistik, Bereitschafts-Check, Shop, Abzeichen und Einstellungen.
+**Stand:** Inkrement 2. Fertig sind der Domänenkern, die Fragenbank und die App (Expo: iOS, Android und Web/PWA) mit allen Kernbildschirmen. Dazu gehören Onboarding, Dashboard, Lernen, Quiz-Modi, Prüfungssimulation, Statistik, Bereitschafts-Check, Abzeichen und Einstellungen. Der Shop bietet Power-Ups, Booster, Kosmetik, Mini-Spiele und Spezialartikel; dazu kommen Tages-Challenges, Wochenziele und eine Tagesbox.
 Architektur, Tech-Stack und Entscheidungen stehen in [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md).
 
 ## Schnellstart

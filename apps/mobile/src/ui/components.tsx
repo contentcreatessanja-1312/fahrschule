@@ -125,6 +125,16 @@ export function SectionTitle({ children, right }: { children: ReactNode; right?:
   return <View style={styles.sectionTitle}><T v="h3">{children}</T>{right}</View>;
 }
 
+/** Avatar mit optionalem Shop-Rahmen. */
+export function Avatar({ size = 56 }: { size?: number }) {
+  const { c, avatar, frame } = useTheme();
+  return (
+    <View style={{ width: size, height: size, borderRadius: size / 2, borderWidth: frame ? 3 : 2, borderColor: frame ?? c.primary, backgroundColor: c.cardRaised, alignItems: 'center', justifyContent: 'center', ...(frame ? { shadowColor: frame, shadowOpacity: 0.8, shadowRadius: 10, shadowOffset: { width: 0, height: 0 } } : {}) }}>
+      <Text style={{ fontSize: size * 0.5 }}>{avatar}</Text>
+    </View>
+  );
+}
+
 /** Verkehrszeichen aus dem eigenen Zeichensatz. */
 export function SignImage({ code, size = 140 }: { code: string; size?: number }) {
   const xml = signSvg(code);

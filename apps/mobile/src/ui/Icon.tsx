@@ -3,7 +3,8 @@ import Svg, { Circle, Path, Rect } from 'react-native-svg';
 /** Kleiner eigener Icon-Satz (Linien-Icons, 24er Raster), damit keine Icon-Schrift geladen werden muss. */
 export type IconName =
   | 'home' | 'book' | 'brain' | 'chart' | 'more' | 'flame' | 'star' | 'shield' | 'calendar' | 'clock'
-  | 'target' | 'arrow' | 'check' | 'close' | 'lock' | 'heart' | 'bulb' | 'doc' | 'bag' | 'bolt' | 'trophy' | 'back' | 'sign';
+  | 'target' | 'arrow' | 'check' | 'close' | 'lock' | 'heart' | 'bulb' | 'doc' | 'bag' | 'bolt' | 'trophy' | 'back' | 'sign'
+  | 'skip' | 'game' | 'mentor' | 'palette' | 'gift' | 'plus' | 'sparkle' | 'info' | 'retry';
 
 export function Icon({ name, size = 22, color = '#fff', fill }: { name: IconName; size?: number; color?: string; fill?: string }) {
   const p = { stroke: color, strokeWidth: 2, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const, fill: 'none' };
@@ -32,6 +33,15 @@ export function Icon({ name, size = 22, color = '#fff', fill }: { name: IconName
       {name === 'bolt' && <Path stroke="none" fill={color} d="M13 2 4 14h7l-1 8 9-12h-7z" />}
       {name === 'trophy' && <Path {...p} d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4c0 3 2 5 4 5M16 6h4c0 3-2 5-4 5M12 13v4M8 21h8M9 17h6v4H9z" />}
       {name === 'sign' && <Path {...p} d="M12 3 21 19H3zM12 9v5M12 16.5v.5" />}
+      {name === 'skip' && <Path {...p} d="M4 6l7 6-7 6zM12 6l7 6-7 6zM21 5v14" />}
+      {name === 'game' && (<><Path {...p} d="M7 8h10a4 4 0 0 1 4 4l-1 5a2.5 2.5 0 0 1-4.3 1.2L14 16h-4l-1.7 2.2A2.5 2.5 0 0 1 4 17l-1-5a4 4 0 0 1 4-4z" /><Path {...p} d="M8 11v3M6.5 12.5h3" /><Circle cx="15.5" cy="11.5" r="1" fill={color} /><Circle cx="17.5" cy="13.5" r="1" fill={color} /></>)}
+      {name === 'mentor' && (<><Circle {...p} cx="9" cy="8" r="3.5" /><Path {...p} d="M2.5 20c.5-3.5 3.2-5.5 6.5-5.5s6 2 6.5 5.5M15 4h6v5h-3l-2 2V9h-1z" /></>)}
+      {name === 'palette' && (<><Path {...p} d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.5-4-8-9-8z" /><Circle cx="7.5" cy="11" r="1.3" fill={color} /><Circle cx="10.5" cy="7" r="1.3" fill={color} /><Circle cx="15" cy="7.5" r="1.3" fill={color} /></>)}
+      {name === 'gift' && <Path {...p} d="M4 10h16v11H4zM3 7h18v3H3zM12 7v14M12 7c-1-3-5-4-5-1.5S10 7 12 7zM12 7c1-3 5-4 5-1.5S14 7 12 7z" />}
+      {name === 'plus' && <Path {...p} strokeWidth={2.8} d="M12 5v14M5 12h14" />}
+      {name === 'sparkle' && <Path stroke="none" fill={color} d="M12 2l2 6.5L20.5 11 14 13.5 12 20l-2-6.5L3.5 11 10 8.5zM19 2l.8 2.2L22 5l-2.2.8L19 8l-.8-2.2L16 5l2.2-.8z" />}
+      {name === 'info' && (<><Circle {...p} cx="12" cy="12" r="9" /><Path {...p} d="M12 11v6M12 7.5v.5" /></>)}
+      {name === 'retry' && <Path {...p} d="M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5" />}
     </Svg>
   );
 }

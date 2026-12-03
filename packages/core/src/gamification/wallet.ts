@@ -1,5 +1,6 @@
 import type { RewardLine, RewardReason } from './rewards';
-import { SHOP_ITEMS, type ShopItem, type CosmeticSlot } from './shop';
+import type { DayNumber } from '../time';
+import { monthOf, priceOf, SHOP_ITEMS, type ShopItem, type CosmeticSlot } from './shop';
 
 /**
  * Coin-Konto mit Buchungsprotokoll (Ledger). Der Kontostand ist die Summe aller Buchungen;
@@ -50,25 +51,50 @@ export function credit(w: Wallet, lines: RewardLine[], at: number): Wallet {
   return out;
 }
 
-export type PurchaseError = 'unknown_item' | 'insufficient_coins' | 'already_owned' | 'level_too_low' | 'stack_full';
-export type PurchaseResult = { ok: true; wallet: Wallet; item: ShopItem } | { ok: false; error: PurchaseError };
+export type PurchaseError = 'unknown_item' | 'insufficient_coins' | 'already_owned' | 'level_too_low' | 'stack_full' | 'not_available' | 'coming_soon' | 'not_ready';
+export type PurchaseResult = { ok: true; wallet: Wallet; item: ShopItem; price: number } | { ok: false; error: PurchaseError };
 
-export function purchase(w: Wallet, itemId: string, level: number, at: number, catalog: readonly ShopItem[] = SHOP_ITEMS): PurchaseResult {
+/** Umstände eines Kaufs: Tag (Wochenangebot, Saison) und Bereitschaft (Spezial-Artikel). */
+export interface PurchaseContext {
+  level: number;
+  day: DayNumber | null;
+  ready?: boolean;
+}
+
+/** Prüft, ob ein Artikel gekauft werden kann, ohne zu kaufen. */
+export function purchaseBlocker(w: Wallet, item: ShopItem, ctx: PurchaseContext, catalog: readonly ShopItem[] = SHOP_ITEMS): PurchaseError | null {
+  const owned = w.inventory[item.id] ?? 0;
+  if (item.comingSoon) return 'coming_soon';
+  if (item.kind === 'permanent' && owned > 0) return 'already_owned';
+  if (item.kind === 'consumable' && item.maxStack !== undefined && owned >= item.maxStack) return 'stack_full';
+  if (item.months && ctx.day !== null && !item.months.includes(monthOf(ctx.day))) return 'not_available';
+  if (item.requiresReady && !ctx.ready) return 'not_ready';
+  if (ctx.level < (item.minLevel ?? 1)) return 'level_too_low';
+  if (w.balance < priceOf(item, ctx.day, catalog)) return 'insufficient_coins';
+  return null;
+}
+
+/**
+ * Kauft einen Artikel. Zeitlich wirkende Artikel (kind „timed“) landen nicht im Vorrat;
+ * ihre Wirkung setzt engine.buy.
+ */
+export function purchase(w: Wallet, itemId: string, ctx: PurchaseContext | number, at: number, catalog: readonly ShopItem[] = SHOP_ITEMS): PurchaseResult {
+  const c: PurchaseContext = typeof ctx === 'number' ? { level: ctx, day: null } : ctx;
   const item = catalog.find((i) => i.id === itemId);
   if (!item) return { ok: false, error: 'unknown_item' };
+  const blocker = purchaseBlocker(w, item, c, catalog);
+  if (blocker) return { ok: false, error: blocker };
+  const price = priceOf(item, c.day, catalog);
   const owned = w.inventory[item.id] ?? 0;
-  if (item.kind === 'permanent' && owned > 0) return { ok: false, error: 'already_owned' };
-  if (item.kind === 'consumable' && item.maxStack !== undefined && owned >= item.maxStack) return { ok: false, error: 'stack_full' };
-  if (level < (item.minLevel ?? 1)) return { ok: false, error: 'level_too_low' };
-  if (w.balance < item.price) return { ok: false, error: 'insufficient_coins' };
   return {
     ok: true,
     item,
+    price,
     wallet: {
       ...w,
-      balance: w.balance - item.price,
-      ledger: append(w.ledger, { at, amount: -item.price, reason: 'purchase', ref: item.id }),
-      inventory: { ...w.inventory, [item.id]: owned + 1 }
+      balance: w.balance - price,
+      ledger: append(w.ledger, { at, amount: -price, reason: 'purchase', ref: item.id }),
+      inventory: item.kind === 'timed' ? w.inventory : { ...w.inventory, [item.id]: owned + 1 }
     }
   };
 }

@@ -132,7 +132,7 @@ Die Leitlinie: Belohnt wird **Lernen, nicht Klicken**. Es gibt keine Strafen, un
 
 | Ereignis | Coins | XP |
 |---|---|---|
-| Richtige Antwort (je Frage höchstens einmal pro Tag) | 2 | 10 |
+| Richtige Antwort (je Frage höchstens einmal pro Tag), nach Schwierigkeit 1 / 2 / 3 | 2 / 3 / 5 | 10 |
 | Am selben Tag erneut richtig | 0 | 2 |
 | Falsche Antwort | 0 | 2 |
 | Frage gefestigt | 5 | 15 |
@@ -145,10 +145,26 @@ Die Leitlinie: Belohnt wird **Lernen, nicht Klicken**. Es gibt keine Strafen, un
 | Level-Aufstieg | 25 | – |
 | Serie 3 / 7 / 14 / 30 / 60 / 100 Tage | 10 / 30 / 50 / 100 / 150 / 250 | – |
 | Abzeichen (14 Stück) | 10–120 | – |
+| Schwachstelle besiegt (schwaches Lernziel ist sicher) | 35 | 30 |
+| Thema gemeistert (alle Fragen gefestigt) | 60 | 60 |
+| Tages-Challenge (3 pro Tag, für alle gleich) | 15–40 | 10 |
+| Alle drei Challenges (Bonus) | +25 | +20 |
+| Wochenziel (3 pro Woche) | 60–75 | 30 |
+| Mini-Spiel (je Spiel einmal pro Tag) | 10 | 10 |
+| Tagesbox (nach dem Tagesziel) | 15–100 oder ein Power-Up | – |
+
+Booster „Doppelte Coins“ und die Fokus-Session verdoppeln Coins (höchstens ×2), der XP-Boost verdoppelt XP.
 
 - **Level:** Für Level L braucht man insgesamt 50 · L · (L − 1) XP. Jedes Level hat einen Titel (von „Startklar“ bis „Theorie-Ass“).
 - **Serie:** Ein Tag zählt schon ab 5 Antworten. Ein Streak-Schutz überbrückt verpasste Tage automatisch.
-- **Shop:** 18 Artikel in sechs Kategorien: Avatare, Themes, Hintergründe, Mini-Spiele, Boosts (50:50-Joker, Extra-Leben, Streak-Schutz) und Modi. Manche Artikel werden erst ab einem bestimmten Level freigeschaltet. Kein Artikel verschafft einen Vorteil in Simulationen oder im Bereitschafts-Check.
+- **Shop:** fünf Kategorien.
+  - *Power-Ups* (Hauptanreiz): Tipp, Frage überspringen, Zweite Chance, Zeitbonus +30/+60 s, 50:50-Joker, Fokus-Session, Erklärungs-Modus, Mentor-Tag (24 h), Streak-Schutz.
+  - *Booster:* doppelte Coins oder XP für eine Stunde, Detail-Analyse.
+  - *Kosmetik:* Themes, Avatare, Rahmen, Hintergründe, Coin-Effekte.
+  - *Mini-Spiele:* Reaktionstest, Schilder-Memory, Bremsweg-Schätzen, Schilder-Blitz, Zeitrennen, Überlebensmodus, Extra-Leben.
+  - *Spezial:* Angebot der Woche (−30 %), saisonale Avatare, Rahmen „Grünes Licht“ (nur bei Bereitschaft).
+- **Ehrlichkeit der Bereitschaft:** Eine Simulation mit Zeitbonus oder Erklärungs-Modus ist eine *Übungssimulation*. Sie bringt Coins, aber keinen Bestehensbonus, und zählt nicht für den Bereitschafts-Check. Die Zweite Chance rettet Leben und Runde, die falsche Antwort bleibt aber im Lernstand. Der Mentor-Tag arbeitet ohne KI-Dienst mit den lokalen Lerndaten (Tagesplan, Hinweise nach Fehlern).
+- **„Du hast genug Coins für …“:** Nach jeder Runde und Simulation zeigt die App den wertvollsten Artikel, der erstmals erreichbar ist (Power-Ups zuerst).
 - **Wallet:** Jede Buchung landet in einem Protokoll (Ledger). Das macht Kontostände nachvollziehbar und später serverseitig prüfbar.
 
 ## 6. Monetarisierung (Vorschlag)
@@ -174,7 +190,7 @@ Denkbare Modelle sind ein Einmalkauf, ein Abo für Premium-Inhalte oder Lizenzen
 
 ## 8. Offene Punkte
 
-- **Noch nicht gebaut:** Mini-Spiele und der Modus „Zeitrennen“ stehen im Shop als „Bald verfügbar“ und können nicht gekauft werden. Bestenlisten brauchen ein Backend; bisher gibt es nur die Einwilligung in den Einstellungen. Situationsfragen zeigen eine Textbeschreibung statt einer Illustration.
+- **Noch nicht gebaut:** Vorfahrt-Puzzle und Sound-Pack stehen im Shop als „Bald verfügbar“. Bestenlisten brauchen ein Backend; bisher gibt es nur die Einwilligung in den Einstellungen. Situationsfragen zeigen eine Textbeschreibung statt einer Illustration.
 - **Expo hinter Proxy:** Befehle mit `EXPO_OFFLINE=1` ausführen (`expo install`, `expo export`).
 
 - Das Zeitlimit der Simulation (45 Minuten) mit der aktuellen Prüfungspraxis von TÜV und DEKRA abgleichen.

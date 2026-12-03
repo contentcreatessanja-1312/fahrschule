@@ -8,7 +8,7 @@ import { Card, IconBubble, Screen, T } from '@/ui/components';
 import { space } from '@/ui/theme';
 import { useTheme } from '@/ui/useTheme';
 
-const ORDER: AppMode[] = ['adaptive', 'quick', 'errors', 'unseen', 'free', 'signs', 'survival'];
+const ORDER: AppMode[] = ['adaptive', 'focus', 'quick', 'errors', 'unseen', 'free', 'signs', 'race', 'survival'];
 
 /** Quiz-Zentrale: alle Übungsmodi und die Prüfungssimulation. */
 export default function QuizHub() {
@@ -29,15 +29,24 @@ export default function QuizHub() {
         <Icon name="arrow" color="#c7f5d4" />
       </Card>
 
+      <Card onPress={() => router.push('/minigames')} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md, borderColor: c.primary }} accessibilityLabel="Mini-Spiele">
+        <IconBubble name="game" color={c.primary} bg={c.primarySoft} />
+        <View style={{ flex: 1 }}>
+          <T v="h3">Mini-Spiele und Tagesbox</T>
+          <T v="small" color={c.textMuted}>Reaktionstest, Schilder-Memory, Bremsweg-Schätzen</T>
+        </View>
+        <Icon name="arrow" size={18} color={c.textMuted} />
+      </Card>
+
       {ORDER.map((m) => {
         const info = MODES[m];
-        const locked = !!info.unlock && !owns(state.wallet, info.unlock);
+        const locked = (!!info.unlock && !owns(state.wallet, info.unlock)) || (!!info.consumes && !(state.wallet.inventory[info.consumes] ?? 0));
         return (
           <Card key={m} onPress={() => router.push({ pathname: '/quiz', params: { mode: m } })} style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }} accessibilityLabel={`${info.title}${locked ? ', gesperrt' : ''}`}>
             <IconBubble name={locked ? 'lock' : info.icon} color={locked ? c.coin : c.primary} bg={locked ? c.coinSoft : c.primarySoft} />
             <View style={{ flex: 1 }}>
               <T v="h3">{info.title}</T>
-              <T v="small" color={c.textMuted}>{locked ? 'Im Shop freischaltbar · ' : ''}{info.description}</T>
+              <T v="small" color={c.textMuted}>{locked ? 'Im Shop erhältlich · ' : ''}{info.consumes && !locked ? `Vorrat ${state.wallet.inventory[info.consumes]} · ` : ''}{info.description}</T>
             </View>
             <Icon name="arrow" size={18} color={c.textMuted} />
           </Card>

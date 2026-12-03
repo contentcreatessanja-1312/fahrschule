@@ -27,7 +27,7 @@ export function CelebrationOverlay() {
   }, [cur, anim, calm, dismissCelebration]);
 
   if (!cur) return null;
-  const icon = cur.kind === 'level' ? 'star' : cur.kind === 'streak' ? 'flame' : cur.kind === 'goal' ? 'check' : 'trophy';
+  const icon = cur.kind === 'level' ? 'star' : cur.kind === 'streak' ? 'flame' : cur.kind === 'goal' ? 'gift' : cur.kind === 'challenge' ? 'target' : cur.kind === 'mastery' ? 'shield' : 'trophy';
   return (
     <View pointerEvents="box-none" style={{ position: 'absolute', top: 0, left: 0, right: 0, alignItems: 'center', paddingTop: 48 }}>
       <Animated.View style={{ transform: [{ translateY: anim.interpolate({ inputRange: [0, 1], outputRange: [-120, 0] }) }, { scale: anim.interpolate({ inputRange: [0, 1], outputRange: [0.9, 1] }) }], opacity: anim }}>

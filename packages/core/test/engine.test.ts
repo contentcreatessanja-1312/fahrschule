@@ -4,6 +4,7 @@ import {
   type LearnerState
 } from '../src/engine';
 import { ITEM } from '../src/gamification/shop';
+import { correctCoins } from '../src/gamification/rewards';
 import { assessReadiness, compareExam } from '../src/readiness';
 import { gradeExam } from '../src/scoring';
 import { buildExam } from '../src/selection';
@@ -17,7 +18,7 @@ describe('Belohnungen ohne Farming', () => {
   it('gibt Coins für eine Frage höchstens einmal pro Tag', () => {
     let s = newLearnerState();
     const first = recordAnswer(s, bank, Q('A-0'), true, 3000, 100, 1);
-    expect(first.rewards.find((r) => r.reason === 'correct_answer')?.coins).toBe(2);
+    expect(first.rewards.find((r) => r.reason === 'correct_answer')?.coins).toBe(correctCoins(Q('A-0').difficulty));
     s = first.state;
     const again = recordAnswer(s, bank, Q('A-0'), true, 3000, 100, 2);
     expect(again.rewards.map((r) => r.reason)).toContain('repeat_same_day');
@@ -70,7 +71,7 @@ describe('Belohnungen ohne Farming', () => {
     const base = { wrongQuestionIds: [], durationSec: 60, endReason: 'completed' as const };
     expect(completeSession(newLearnerState(), bank, { ...base, answered: 4, correct: 4 }, 1, 1).rewards).toEqual([]);
     const o = completeSession(newLearnerState(), bank, { ...base, answered: 5, correct: 5 }, 1, 1);
-    expect(o.rewards.map((r) => r.reason)).toEqual(['session_completed', 'perfect_session']);
+    expect(o.rewards.map((r) => r.reason).filter((r) => r !== 'challenge' && r !== 'all_challenges')).toEqual(['session_completed', 'perfect_session']);
   });
 });
 
