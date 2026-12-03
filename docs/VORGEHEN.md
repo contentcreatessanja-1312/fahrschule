@@ -68,7 +68,7 @@ prototype/            Erster Web-Prototyp (nur Referenz)
 | Farben/Themes | `apps/mobile/src/ui/theme.ts` | Kontrast prüfen (Text auf Navy) |
 | Fragen hinzufügen | `packages/content/data/questions/<thema>.json` | `npm run check` prüft Fragen automatisch (Validierung) |
 | Neuer Bildschirm | `apps/mobile/src/app/<name>.tsx` | In `src/app/_layout.tsx` als `Stack.Screen` eintragen |
-| App-Name, Version | `apps/mobile/app.json` (`name`, `version`, `ios.buildNumber`, `android.versionCode`) | Für jedes Store-Update Build-Nummer erhöhen (EAS macht das automatisch) |
+| App-Name, Version | `apps/mobile/app.json` (`name`, `version`) | Die Build-Nummern (`versionCode`/`buildNumber`) zählt EAS selbst hoch (`appVersionSource: remote`), nicht in `app.json` eintragen |
 | Bundle-ID / Paketname | `app.json` (`ios.bundleIdentifier`, `android.package`, derzeit `de.fahrschule.theorie`) | **Vor dem ersten Store-Upload festlegen** – danach nicht mehr änderbar |
 | App-Icon/Splash | `apps/mobile/assets/` | Derzeit noch Platzhalter-Grafiken |
 
@@ -116,8 +116,17 @@ Von Hand starten: Actions → „Apps bauen“ → **Run workflow**. Mit dem Hak
 
 Empfohlen: **EAS Build** von Expo (`apps/mobile/eas.json` ist vorbereitet).
 
+**Stand (Dezember 2026):** Expo-Konto `sanja1312`, Projekt `@sanja1312/fahrschule-theorie` (Projekt-ID in `app.json` unter `extra.eas.projectId`). Der Android-Signaturschlüssel wurde von EAS erzeugt und liegt auf den Expo-Servern (expo.dev → Projekt → Credentials). Dort kann man ihn auch als Sicherung herunterladen.
+
+**Claude-Umgebung:** Die Cloud-Umgebung „fahrschule“ erlaubt `api.expo.dev`, `expo.dev`, `storage.googleapis.com` und `exp.host`. Der Expo-Zugangsschlüssel liegt dort als Network Secret für `api.expo.dev`; Befehle laufen mit `EXPO_TOKEN=proxy-injected` (Platzhalter, der Proxy setzt den echten Schlüssel ein). Läuft der Schlüssel ab: auf expo.dev → Account settings → Access tokens einen neuen erstellen und in den Umgebungseinstellungen ersetzen.
+
+Profile in `eas.json`:
+- `preview`: APK zum Testen, Test-Anzeigen.
+- `simulator`: iOS-Simulator-Build.
+- `production`: Store-Version (Android: AAB), echte Anzeigen, Build-Nummer automatisch +1.
+
 Voraussetzungen, die nur du anlegen kannst:
-- Kostenloses **Expo-Konto** (expo.dev).
+- Kostenloses **Expo-Konto** (expo.dev) – vorhanden.
 - **Apple Developer Program** (99 € pro Jahr) für iPhone-Installation und App Store.
 - **Google Play Console** (einmalig 25 $) für den Play Store.
 - In **AdMob** eine eigene **iOS-App** (eigene App-ID und Ad-Unit), siehe WERBUNG.md.
@@ -125,7 +134,7 @@ Voraussetzungen, die nur du anlegen kannst:
 Befehle (auf deinem Rechner oder in einer Claude-Sitzung, in der expo.dev erreichbar ist):
 ```bash
 cd apps/mobile
-npx eas-cli login
+npx eas-cli login        # in der Claude-Umgebung stattdessen EXPO_TOKEN=proxy-injected voranstellen
 npx eas-cli build -p android --profile preview      # APK zum Testen
 npx eas-cli build -p ios --profile preview          # iPhone-Testbuild (fragt nach Apple-Login)
 npx eas-cli build -p all --profile production       # Store-Versionen (AAB + IPA)

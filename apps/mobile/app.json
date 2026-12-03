@@ -8,8 +8,7 @@
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "de.fahrschule.theorie",
-      "buildNumber": "1"
+      "bundleIdentifier": "de.fahrschule.theorie"
     },
     "android": {
       "adaptiveIcon": {
@@ -19,8 +18,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
-      "package": "de.fahrschule.theorie",
-      "versionCode": 1
+      "package": "de.fahrschule.theorie"
     },
     "web": {
       "favicon": "./assets/favicon.png",
