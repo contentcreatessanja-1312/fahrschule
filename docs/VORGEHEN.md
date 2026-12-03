@@ -53,6 +53,11 @@ apps/mobile/          Expo-App (SDK 58, Expo Router)
   src/ui/               Theme (Farben, Paletten), Icons, Grund-Komponenten
   src/ads/              AdMob: config.ts (IDs), ads.native.ts (iOS/Android), ads.ts (Web: leer)
 .github/workflows/apps.yml  Automatischer Build für Android und iOS
+.github/workflows/pages.yml Veröffentlicht website/ über GitHub Pages
+website/              Datenschutzerklärung, Impressum, app-ads.txt (mit Platzhaltern [[…]])
+docs/store/           Play-Store-Texte, Console-Antworten (PLAY-STORE.md) und Grafiken
+tools/icons/          SVG-Quellen und Renderskript für App-Icons
+tools/store/          Lernstand für Screenshots (seed.ts) und Store-Grafiken (screenshots.cjs)
 docs/                 Diese Doku, Architektur, Werbung
 prototype/            Erster Web-Prototyp (nur Referenz)
 ```
@@ -174,10 +179,16 @@ EAS verwaltet die Signaturschlüssel selbst. Den Android-Upload-Schlüssel nie v
 | Shop-Ausbau | Power-Ups, Booster, Kosmetik, Mini-Spiele, Spezial; Challenges, Wochenziele, Tagesbox; Coins nach Schwierigkeit |
 | Werbung | AdMob Rewarded Videos mit UMP-Einwilligung, Limit 8/24 h |
 | Builds | GitHub-Actions-Workflow für Android-APK und iOS-Simulator, `eas.json` für Store-Builds |
+| EAS | Expo-Konto verknüpft, Android-Store-Build (AAB) über EAS, Signaturschlüssel bei Expo |
+| Icon | Eigenes Icon „grünes Licht über der Straße“, Splash in Navy |
+| Store-Vorbereitung | Play-Store-Texte und -Antworten, Screenshots, Feature-Grafik, Webseite mit Datenschutz/Impressum (Platzhalter) |
 
 Die Web-Version liegt als Artifact unter https://claude.ai/artifact/XFNvUt2HQzKRoAVYVhDinu (Slug `f4f41521-7857-44dc-9399-a6275a9543ca`, freigegeben per Link).
 
 ## 9. Offene Punkte
+
+- Platzhalter `[[…]]` in `website/` und `docs/store/PLAY-STORE.md` ersetzen (Name, Anschrift, E-Mail, Telefon, Aufsichtsbehörde, Datum); Texte rechtlich prüfen lassen.
+- GitHub Pages einschalten und `app-ads.txt` auf die Domain-Wurzel legen (siehe `website/README.md`).
 
 - Bundle-ID `de.fahrschule.theorie` vor dem ersten Store-Upload bestätigen.
 - iOS-App in AdMob anlegen und `iosAppId` + iOS-Ad-Unit eintragen.
