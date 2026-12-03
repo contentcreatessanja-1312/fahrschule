@@ -108,6 +108,7 @@ Von Hand starten: Actions → „Apps bauen“ → **Run workflow**. Mit dem Hak
 **Grenzen dieser Builds:**
 - Die APK ist mit einem **Testschlüssel** signiert. Zum Ausprobieren gut, für den Play Store nicht geeignet.
 - Der iOS-Build läuft **nur im Simulator**. Für echte iPhones braucht es eine Signatur mit einem Apple-Entwicklerkonto (siehe 6.2).
+- **iOS-Build und Mac-Rechner:** Im Dezember 2026 hat GitHub dem iOS-Job dreimal keinen Mac-Rechner zugeteilt („not acquired by Runner … capacity constraints“), der Job wurde abgebrochen. Android lief jedes Mal durch. Der Mac-Typ lässt sich ohne Codeänderung umstellen: GitHub → Settings → Secrets and variables → Actions → Variables → `IOS_RUNNER` (z. B. `macos-14`, `macos-26`). Funktioniert es weiter nicht, iOS über EAS Build bauen (6.2).
 - Das Repo ist **öffentlich**: Code und Build-Ergebnisse kann jeder sehen. Dafür sind die Build-Rechner (auch Mac) kostenlos.
 - Die Ordner `apps/mobile/android` und `apps/mobile/ios` werden **nicht eingecheckt**; sie entstehen bei jedem Build neu aus `app.json` (Expo „Continuous Native Generation“). Native Änderungen deshalb immer über `app.json`/Config-Plugins machen, nie direkt in diesen Ordnern.
 
