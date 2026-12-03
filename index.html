@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Theorie-Trainer Klasse B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning, serious and calm: an exam terminal, not a game
+   IDEA German road furniture: a traffic light that turns green when you are ready, sign colours, DIN-like lettering
+   PICTURE the large readiness traffic light on an asphalt band, beside the six readiness criteria
+   COLOUR white / night ground, asphalt band #23262d, sign blue #1d4f9c for actions, signal red, amber, green only for status
+   TYPE Barlow Semi Condensed (DIN-like, as on German signs) + Barlow
+   LAYOUT laptop: band with light left, status + checklist right, topics and sims below; phone: title, light as a row, checklist */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#121418);--ink:light-dark(#16181d,#eceef1);--mute:light-dark(#5b616b,#a3a9b3);
+--line:light-dark(#dfe2e7,#2c3038);--soft:light-dark(#f3f5f8,#1b1e24);--card:light-dark(#ffffff,#181b21);
+--blue:light-dark(#1d4f9c,#7aa7ff);--blueink:light-dark(#ffffff,#0d1524);
+--red:light-dark(#c1121f,#ff6b72);--amber:light-dark(#a36a00,#f6c500);--green:light-dark(#147a46,#3ccf85);
+--redsoft:light-dark(#fdecee,#3a1a1e);--greensoft:light-dark(#e7f6ee,#15301f);--ambersoft:light-dark(#fff6d6,#33290d);
+--asphalt:#23262d;--asphalt2:#2c3038}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Semi Condensed","Arial Narrow",sans-serif;line-height:1.08;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,4.4vw,48px);font-weight:700}
+h2{font-size:26px;font-weight:600}
+h3{font-size:20px;font-weight:600}
+p{margin:0}
+a{color:var(--blue)}
+button,input,textarea{font:inherit;color:inherit}
+.band{padding-block:clamp(24px,4vw,52px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;font:700 20px "Barlow Semi Condensed",sans-serif;white-space:nowrap;color:var(--ink);text-decoration:none}
+.brand svg{width:30px;height:30px;flex:none}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+nav a{flex:none;padding:10px 14px;border-radius:8px;color:var(--mute);text-decoration:none;font-weight:600}
+nav a:hover{background:var(--soft);color:var(--ink)}
+nav a[aria-current=page]{color:var(--ink);background:var(--soft);box-shadow:inset 0 -3px 0 var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);font-weight:600;cursor:pointer;text-decoration:none;color:var(--ink)}
+.btn:hover{border-color:var(--blue)}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:var(--blueink)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.small{min-height:40px;padding:6px 14px;font-size:15px}
+.btn.danger{color:var(--red);border-color:color-mix(in srgb,var(--red) 50%,var(--line))}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+/* hero */
+.hero{background:var(--asphalt);color:#eceef1}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.lightbox{display:flex;justify-content:center}
+.lightbox svg{width:100%;max-width:200px;height:auto}
+.lightrow{display:none}
+.hero h1{color:#fff;margin-bottom:10px}
+.hero .lead{font-size:18px;color:#c9ced6;max-width:60ch}
+.hero .btn{border-color:#4a505a;background:#2f333b;color:#fff}
+.hero .btn.primary{background:#fff;color:#16181d;border-color:#fff}
+.crit{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.crit li{background:var(--asphalt2);border-radius:10px;padding:12px 14px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:start}
+.dot{width:14px;height:14px;border-radius:50%;margin-top:5px;background:#5b616b}
+.crit li.ok .dot{background:#3ccf85;box-shadow:0 0 10px #3ccf8580}
+.crit li.part .dot{background:#f6c500}
+.crit b{font-weight:600;color:#fff}
+.crit .d{grid-column:2;font-size:14px;color:#a9afb9}
+.meter{grid-column:2;height:6px;border-radius:3px;background:#3a3e47;overflow:hidden}
+.meter i{display:block;height:100%;background:#f6c500;border-radius:3px}
+.crit li.ok .meter i{background:#3ccf85}
+.crit label{grid-column:2;display:flex;gap:8px;align-items:center;font-size:14px;color:#dfe3e8;cursor:pointer;min-height:32px}
+.crit input{width:20px;height:20px;accent-color:#3ccf85}
+/* sections */
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px)}
+.panel{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--card)}
+.panel h2{margin-bottom:4px}
+.panel>p.mute{margin-bottom:14px}
+.topics{display:grid;gap:4px}
+.topic{display:grid;grid-template-columns:minmax(0,1fr) minmax(70px,150px) auto;gap:12px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.topic:first-child{border-top:0}
+.topic .n{font-weight:600}
+.topic .s{font-size:14px;color:var(--mute)}
+.bar{height:10px;border-radius:5px;background:var(--soft);overflow:hidden;border:1px solid var(--line)}
+.bar i{display:block;height:100%;background:var(--blue)}
+.bar i.lo{background:var(--red)}.bar i.mid{background:var(--amber)}.bar i.hi{background:var(--green)}
+.pct{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600;text-align:right;min-width:3.2em}
+.sims{display:grid;gap:6px}
+.sim{display:grid;grid-template-columns:4.2em minmax(0,1fr) 4.6em;gap:10px;align-items:center;font-size:15px}
+.simbar{position:relative;height:22px;background:var(--soft);border-radius:4px}
+.simbar i{position:absolute;left:0;top:0;bottom:0;border-radius:4px;background:var(--green)}
+.simbar i.fail{background:var(--red)}
+.simbar .lim{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}
+.empty{padding:18px;border:1.5px dashed var(--line);border-radius:12px;color:var(--mute)}
+/* quiz */
+.qwrap{max-width:860px;margin:0 auto}
+.qhead{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.qhead .t{font:600 20px "Barlow Semi Condensed",sans-serif}
+.prog{height:6px;background:var(--soft);border-radius:3px;overflow:hidden;margin-bottom:18px}
+.prog i{display:block;height:100%;background:var(--blue);transition:width .3s}
+.qcard{border:1px solid var(--line);border-radius:16px;background:var(--card);padding:clamp(18px,3vw,32px)}
+.qmeta{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;font-size:14px}
+.chip{padding:3px 10px;border-radius:999px;background:var(--soft);border:1px solid var(--line);white-space:nowrap}
+.chip.p5{background:var(--redsoft);border-color:transparent;color:var(--red);font-weight:600}
+.qbody{display:grid;gap:20px;align-items:center}
+.qbody.sign{grid-template-columns:150px minmax(0,1fr)}
+.signbox{width:150px;height:150px;display:grid;place-items:center;background:var(--soft);border-radius:12px}
+.signbox svg{width:120px;height:120px}
+.qtext{font:600 clamp(21px,2.6vw,26px)/1.25 "Barlow Semi Condensed",sans-serif}
+.hint{font-size:14px;color:var(--mute);margin:16px 0 10px}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:28px minmax(0,1fr);gap:12px;align-items:start;text-align:left;width:100%;min-height:56px;padding:14px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;font-size:17px;line-height:1.4}
+.opt:hover:not(:disabled){border-color:var(--blue)}
+.box{width:24px;height:24px;border:2px solid var(--mute);border-radius:6px;margin-top:1px;display:grid;place-items:center}
+.opt[aria-checked=true]{border-color:var(--blue);background:color-mix(in srgb,var(--blue) 8%,var(--bg))}
+.opt[aria-checked=true] .box{background:var(--blue);border-color:var(--blue)}
+.opt[aria-checked=true] .box::after{content:"";width:6px;height:11px;border:solid var(--blueink);border-width:0 3px 3px 0;transform:translateY(-1px) rotate(45deg)}
+.opt:disabled{cursor:default}
+.opt.right{border-color:var(--green);background:var(--greensoft)}
+.opt.wrong{border-color:var(--red);background:var(--redsoft)}
+.opt.missed{border-color:var(--green);border-style:dashed}
+.opt .tag{grid-column:2;font-size:13px;font-weight:600}
+.opt.right .tag{color:var(--green)}.opt.wrong .tag{color:var(--red)}.opt.missed .tag{color:var(--green)}
+.num{display:flex;gap:10px;align-items:center;margin-top:6px}
+.num input{width:9em;min-height:52px;padding:8px 14px;font-size:20px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg)}
+.num input:focus{border-color:var(--blue);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 30%,transparent)}
+.num .unit{font-weight:600;font-size:18px}
+.fb{margin-top:18px;border-radius:12px;padding:16px 18px}
+.fb.ok{background:var(--greensoft)}.fb.no{background:var(--redsoft)}
+.fb h3{margin-bottom:6px}
+.fb.ok h3{color:var(--green)}.fb.no h3{color:var(--red)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:20px}
+.kbd{font-size:13px;color:var(--mute)}
+/* exam */
+.qnav{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:5px;margin-bottom:16px}
+.qnav button{min-height:36px;border-radius:6px;border:1.5px solid var(--line);background:var(--bg);font-size:14px;font-variant-numeric:tabular-nums;cursor:pointer;padding:0}
+.qnav button.done{background:var(--soft);border-color:var(--mute)}
+.qnav button.cur{border-color:var(--blue);box-shadow:inset 0 0 0 1.5px var(--blue);font-weight:700}
+.qnav button.z{border-style:dashed}
+.timer{font-variant-numeric:tabular-nums;font-weight:600}
+.verdict{border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:20px;align-items:center}
+.verdict.ok{background:var(--greensoft)}.verdict.no{background:var(--redsoft)}
+.verdict .big{font:700 clamp(48px,8vw,72px)/1 "Barlow Semi Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.verdict.ok .big,.verdict.ok h1{color:var(--green)}.verdict.no .big,.verdict.no h1{color:var(--red)}
+.review{display:grid;gap:12px;margin-top:20px}
+.rv{border:1px solid var(--line);border-radius:12px;padding:16px;background:var(--card)}
+.rv .q{font-weight:600;margin:6px 0}
+.rv ul{margin:6px 0;padding-left:20px}
+.rv .ex{font-size:15px;color:var(--mute);margin-top:6px}
+.modal{position:fixed;inset:0;background:#0009;display:grid;place-items:center;padding:16px;z-index:20}
+.modal .panel{max-width:440px;width:100%}
+.modal p{margin:10px 0 18px}
+.start{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.start .panel{display:flex;flex-direction:column;gap:10px}
+.start .panel .btn{margin-top:auto}
+.rules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.rules div{background:var(--soft);border-radius:12px;padding:14px}
+.rules b{display:block;font:700 30px "Barlow Semi Condensed",sans-serif;font-variant-numeric:tabular-nums}
+.form{display:grid;gap:18px;max-width:720px}
+.form label.f{display:grid;gap:6px;font-weight:600}
+.form input[type=date],textarea{min-height:46px;padding:8px 12px;font-size:16px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);max-width:100%}
+textarea{width:100%;min-height:90px;font-family:ui-monospace,monospace;font-size:13px;overflow-wrap:anywhere}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.check input{width:22px;height:22px;margin-top:2px;flex:none}
+.note{font-size:14px;color:var(--mute);border-left:3px solid var(--line);padding-left:12px}
+footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:900px){.start{grid-template-columns:minmax(0,1fr)}.rules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}.crit{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
+.lightbox{display:none}.lightrow{display:block;margin:4px 0 16px}.lightrow svg{width:190px;height:auto}
+.brand span{display:none}
+.qbody.sign{grid-template-columns:minmax(0,1fr)}
+.signbox{width:120px;height:120px;margin:0 auto}.signbox svg{width:96px;height:96px}
+.qnav{grid-template-columns:repeat(10,minmax(0,1fr))}
+.verdict{grid-template-columns:minmax(0,1fr)}
+.topic{grid-template-columns:minmax(0,1fr) auto}.topic .bar{grid-column:1/-1;grid-row:2}
+.opt{font-size:16px}
+}
+@media(hover:none){.kbd{display:none}}
+@media(max-width:600px){nav a{padding:10px 10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#start"><svg viewBox="0 0 30 30" aria-hidden="true"><rect x="7" y="1" width="16" height="28" rx="5" fill="#23262d"/><circle cx="15" cy="8" r="3.4" fill="#5b616b"/><circle cx="15" cy="15" r="3.4" fill="#5b616b"/><circle cx="15" cy="22" r="3.4" fill="#3ccf85"/></svg><span>Theorie-Trainer B</span></a>
+    <nav aria-label="Bereiche">
+      <a href="#start">Übersicht</a>
+      <a href="#training">Training</a>
+      <a href="#pruefung">Prüfung</a>
+      <a href="#themen">Themen</a>
+      <a href="#einstellungen">Einstellungen</a>
+    </nav>
+  </div>
+</header>
+<main id="app"><section class="band"><div class="wrap"><p class="mute">Lade Fragen …</p></div></section></main>
+<footer class="band"><div class="wrap">
+  <p>Eigene Übungsfragen zur Theorieprüfung Klasse B nach StVO, StVG, FeV und StVZO, Stand Dezember 2026. Dies ist nicht der amtliche Fragenkatalog der TÜV | DEKRA arge tp 21. Bewertet wird nach den bis zur Reform geltenden Regeln: 30 Fragen, höchstens 10 Fehlerpunkte.</p>
+</div></footer>
+<script src="fragen.js"></script>
+<script src="zeichen.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
