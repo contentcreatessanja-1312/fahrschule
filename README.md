@@ -1,36 +1,48 @@
-# Theorie-Trainer Klasse B
+# Fahrschul-App Klasse B
 
-Web-App zur Vorbereitung auf die theoretische Führerscheinprüfung Klasse B (Stand Dezember 2026).
-Einfach `index.html` im Browser öffnen, es braucht keinen Server und keine Installation.
+Lern-App für die theoretische Führerscheinprüfung Klasse B. Sie prüft selbst, erkennt Schwachstellen auf Lernziel-Ebene und gibt erst dann grünes Licht, wenn man wirklich bereit ist. Dazu fühlt sie sich wie ein Lernspiel an: mit Coins, Level, Serie, Abzeichen und Shop.
 
-## Was die App macht
+**Stand:** Inkrement 1. Fertig sind der Domänenkern und die Fragenbank, beide mit Tests. Die App-Oberfläche (Expo, iOS/Android/PWA) folgt im nächsten Schritt.
+Architektur, Tech-Stack und Entscheidungen stehen in [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md).
 
-- **247 Übungsfragen** in 9 Themen (Grundstoff + Zusatzstoff B), jede mit Erklärung und Rechtsgrundlage (StVO, StVG, FeV, StVZO).
-- **Schwächen-Training**: wählt Fragen nach Fehlern, fälligen Wiederholungen, schwachen Themen und 5-Punkte-Fragen.
-  Falsche Fragen kommen in derselben Runde und am nächsten Tag wieder.
-- **Wiederholung nach Leitner-System**: Eine Frage gilt erst als *gefestigt*, wenn sie an einem späteren Tag erneut richtig beantwortet wird (Intervalle 1, 3, 7, 16 Tage).
-- **Prüfungssimulation** nach den geltenden Regeln: 30 Fragen (20 Grundstoff, 10 Zusatzstoff), 2–5 Fehlerpunkte je Frage,
-  bestanden bei höchstens 10 Fehlerpunkten, nicht bestanden bei zwei falschen 5-Punkte-Fragen. Eine Frage ist nur richtig, wenn genau die richtigen Antworten angekreuzt sind.
-- **Prüfungsreife-Ampel**: Grün nur, wenn alle sechs Kriterien erfüllt sind:
-  1. jede Frage mindestens einmal richtig,
-  2. 90 % gefestigt und alle 5-Punkte-Fragen sicher,
-  3. kein Thema unter 85 %,
-  4. 5 Simulationen in Folge bestanden mit Ø höchstens 6 Fehlerpunkten,
-  5. bestandene Simulation in den letzten 3 Tagen und keine offenen Fehlerfragen,
-  6. amtlicher Fragenkatalog inkl. Bild- und Videofragen zusätzlich geübt (Selbstauskunft).
-- **Lernplan** mit Countdown und Tagesziel bis zum Prüfungstermin.
-- Fortschritt wird im Browser gespeichert; als Claude-Artifact zusätzlich im Claude-Konto. Sicherung per Code in den Einstellungen.
+## Schnellstart
+
+```bash
+npm install
+npm run check      # Typprüfung und alle Tests
+```
+
+## Inhalt
+
+| Paket | Inhalt |
+|---|---|
+| `packages/core` | Fragenmodell, Prüfungsbewertung, Spaced Repetition, Schwächenanalyse, Fragenauswahl, Quiz-Engine, Coins/XP/Serie/Abzeichen/Shop, Bereitschafts-Check |
+| `packages/content` | 253 eigene Fragen in 9 Themen und 55 Lernzielen, mit Erklärungen und Quellen, dazu eine redaktionelle Validierung |
+| `prototype/` | Erster lauffähiger Web-Prototyp (einfach `prototype/index.html` öffnen) |
+| `tools/` | Migrationsskript Prototyp → JSON |
+
+## Kurzbeispiel
+
+```ts
+import { bank } from '@fahrschule/content';
+import { newLearnerState, selectQuestions, createSession, SESSION_PRESETS, submitAnswer, recordAnswer, assessReadiness, seededRng } from '@fahrschule/core';
+
+let state = newLearnerState();
+const rng = seededRng(Date.now());
+const questions = selectQuestions(bank, state.progress, { mode: 'adaptive', size: 10, day: today, rng });
+let session = createSession(questions, SESSION_PRESETS.adaptive, rng, Date.now());
+// … Antwort aus der UI:
+const r = submitAnswer(session, questions[0], { kind: 'choice', selected: ['a'] }, Date.now(), rng);
+const outcome = recordAnswer(state, bank, questions[0], r.correct, 4200, today, Date.now());
+state = outcome.state;          // outcome.rewards → Coins/XP-Animation, outcome.unlocked → Abzeichen
+assessReadiness(state, bank, today); // { status: 'not_ready', criteria, recommendations, … }
+```
 
 ## Wichtig
 
-Die Fragen sind eigene Formulierungen, **nicht** der amtliche Fragenkatalog der TÜV | DEKRA arge tp 21.
-Die echte Prüfung stellt die amtlichen Fragen, auch mit Bildern und Videos. Deshalb ist das Üben des amtlichen Katalogs ein eigenes Kriterium der Ampel.
+Die Fragen sind eigene Formulierungen, **nicht** der amtliche Fragenkatalog. In der echten Prüfung kommen die amtlichen Fragen, auch mit Bildern und Videos. Deshalb gehört das zusätzliche Üben des amtlichen Katalogs zum Bereitschafts-Check.
 
-Die geplante Führerscheinreform (jede Frage 1 Punkt, mehr als 3 Fehler = nicht bestanden, kleinerer Fragenkatalog) soll laut Verordnungsentwurf frühestens ab 1. Juli 2027 gelten. Bis dahin gilt das Fehlerpunkte-System, nach dem die App bewertet.
-
-## Dateien
-
-- `index.html` – Oberfläche und Gestaltung
-- `app.js` – Lernlogik, Simulation, Ampel, Speicherung
-- `fragen.js` – Fragenkatalog (neue Fragen einfach anhängen; Antworten mit `+` sind richtig)
-- `zeichen.js` – Verkehrszeichen als SVG
+Bewertet wird nach dem Fehlerpunkte-System, das bis zur geplanten Reform gilt (frühestens 1.7.2027):
+- 30 Fragen
+- höchstens 10 Fehlerpunkte
+- zwei falsche 5-Punkte-Fragen bedeuten „nicht bestanden“

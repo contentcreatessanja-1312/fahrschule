@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "VER-001",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fahrstreifen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wo müssen Sie grundsätzlich fahren?",
+    "explanation": "§ 2 Abs. 2 StVO: Es ist möglichst weit rechts zu fahren, nicht nur bei Gegenverkehr, beim Überholtwerden, an Kuppen, in Kurven oder bei Unübersichtlichkeit.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 2 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Möglichst weit rechts",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "In der Mitte des Fahrstreifens, um Abstand zu Radfahrern zu halten",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Auf dem linken Fahrstreifen, wenn er frei ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-002",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fahrstreifen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Innerorts gibt es für Ihre Richtung mehrere markierte Fahrstreifen. Was gilt für einen Pkw?",
+    "explanation": "§ 7 Abs. 3 StVO: Innerorts dürfen Kraftfahrzeuge bis 3,5 t auf Fahrbahnen mit mehreren markierten Fahrstreifen für eine Richtung den Fahrstreifen frei wählen. Dann darf rechts schneller gefahren werden als links.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 7 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Er darf den Fahrstreifen frei wählen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Er darf dann auch rechts schneller fahren als Fahrzeuge links",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Er muss stets den rechten Fahrstreifen benutzen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-003",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fahrstreifen"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Ein Fahrstreifen endet, der Verkehr fließt nur noch einspurig weiter. Wann wechseln Sie beim Reißverschlussverfahren?",
+    "explanation": "§ 7 Abs. 4 StVO: Der Wechsel erfolgt abwechselnd, und zwar unmittelbar vor Beginn der Verengung.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 7 Abs. 4"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unmittelbar vor Beginn der Verengung",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "So früh wie möglich, sobald das Hinweisschild kommt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Erst nach der Verengung auf dem Seitenstreifen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-004",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fahrstreifen"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wie müssen Sie sich bei einer Rettungsgasse auf einer Straße mit drei Fahrstreifen für Ihre Richtung verhalten?",
+    "explanation": "§ 11 Abs. 2 StVO: Auf Autobahnen und Außerortsstraßen mit mindestens zwei Fahrstreifen pro Richtung wird die Rettungsgasse zwischen dem äußerst linken und dem rechts daneben liegenden Fahrstreifen gebildet, sobald der Verkehr stockt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 11 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Gasse zwischen dem linken und dem mittleren Fahrstreifen bilden",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Schon bei Schrittgeschwindigkeit oder Stillstand bilden, nicht erst beim Martinshorn",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Gasse zwischen dem mittleren und dem rechten Fahrstreifen bilden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-005",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fahrstreifen"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Die Ampel zeigt Grün, aber hinter der Kreuzung staut sich der Verkehr. Was tun Sie?",
+    "explanation": "§ 11 Abs. 1 StVO: Auch bei Grün darf nicht in die Kreuzung eingefahren werden, wenn man dort im Stau warten müsste.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 11 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vor der Kreuzung warten, bis ich sie zügig räumen kann",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "In die Kreuzung einfahren, weil ich Grün habe",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Einfahren und auf der Kreuzung warten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-006",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Ab wie vielen Minuten Halten parken Sie, auch wenn Sie im Fahrzeug bleiben?",
+    "explanation": "§ 12 Abs. 2 StVO: Wer sein Fahrzeug verlässt oder länger als drei Minuten hält, der parkt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 12 Abs. 2"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 3,
+      "unit": "Minuten"
+    }
+  },
+  {
+    "id": "VER-007",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was versteht man unter „Halten“?",
+    "explanation": "Wer an der Ampel oder im Stau steht, hält nicht im Sinne der StVO. Halten ist eine freiwillige Unterbrechung der Fahrt.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eine gewollte Fahrtunterbrechung, die nicht durch die Verkehrslage oder eine Anordnung veranlasst ist",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Jedes Anhalten an einer roten Ampel",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Das Stehen im Stau",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-008",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Bis zu wie vielen Metern vor und hinter Kreuzungen und Einmündungen ist Parken grundsätzlich verboten (gemessen ab Schnittpunkt der Fahrbahnkanten)?",
+    "explanation": "§ 12 Abs. 3 Nr. 1 StVO: 5 m vor und hinter Kreuzungen und Einmündungen. Ist rechts ein Radweg baulich angelegt, gilt vor der Kreuzung oder Einmündung 8 m.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 12 Abs. 3 Nr. 1"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 5,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "VER-009",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Rechts neben der Fahrbahn verläuft ein baulich angelegter Radweg. Wie weit vor einer Kreuzung dürfen Sie nicht parken?",
+    "explanation": "§ 12 Abs. 3 Nr. 1 StVO: Mit baulich angelegtem Radweg in Fahrtrichtung rechts gilt vor Kreuzungen und Einmündungen ein Parkverbot von 8 m, damit Radfahrende gesehen werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 12 Abs. 3 Nr. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "8 m",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "5 m",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "15 m",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-010",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Bis zu wie vielen Metern vor und hinter einem Haltestellenschild für Busse ist Parken verboten?",
+    "explanation": "Erläuterung zu Zeichen 224 (Haltestelle): Bis zu je 15 m vor und hinter dem Zeichen darf nicht geparkt werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 224"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 15,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "VER-011",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wo ist das Halten verboten?",
+    "explanation": "§ 12 Abs. 1 StVO nennt u. a. enge und unübersichtliche Stellen, scharfe Kurven, Bahnübergänge, Feuerwehrzufahrten und Schutzstreifen für den Radverkehr. Vor Grundstückseinfahrten ist nur das Parken verboten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 12 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "An engen und unübersichtlichen Straßenstellen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Im Bereich scharfer Kurven",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Auf markierten Schutzstreifen für den Radverkehr",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Vor einer Grundstückseinfahrt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-012",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wo ist das Parken verboten?",
+    "explanation": "§ 12 Abs. 3 StVO: Parkverbote u. a. vor Grundstücksein- und -ausfahrten, auf schmalen Fahrbahnen auch gegenüber, und über Schachtdeckeln, wenn auf dem Gehweg geparkt werden darf.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 12 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vor Grundstücksein- und -ausfahrten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Über Schachtdeckeln, wenn das Parken auf Gehwegen erlaubt ist",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Auf einem Parkplatz mit Zeichen 314",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-013",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Bis zu wie vielen Metern vor einem Fußgängerüberweg (Zebrastreifen) dürfen Sie nicht halten?",
+    "explanation": "Erläuterung zu Zeichen 293: Auf dem Fußgängerüberweg sowie bis zu 5 m davor darf nicht gehalten werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 293"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 5,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "VER-014",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fussgaenger_ruecksicht"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was gilt an einem Fußgängerüberweg (Zebrastreifen)?",
+    "explanation": "§ 26 StVO: Fahrzeuge müssen Fußgängern das Überqueren ermöglichen, mäßig heranfahren und wenn nötig warten. Überholen ist an Fußgängerüberwegen verboten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 26"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fußgängern, die erkennbar überqueren wollen, muss das Überqueren ermöglicht werden",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Man darf nur mit mäßiger Geschwindigkeit heranfahren",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Auf dem Überweg darf nicht überholt werden",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "VER-015",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fussgaenger_ruecksicht"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Der Verkehr stockt so, dass Sie auf einem Fußgängerüberweg warten müssten. Was tun Sie?",
+    "explanation": "§ 26 Abs. 2 StVO: Stockt der Verkehr, darf man nicht auf den Überweg fahren, wenn man dort warten müsste.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 26 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vor dem Überweg warten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Auf den Überweg fahren, Fußgänger können um das Auto herumgehen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Den Überweg zum Wenden nutzen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-016",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Sie kommen um 9:10 Uhr an einem Parkplatz mit Parkscheibenpflicht an. Wie stellen Sie die Parkscheibe ein?",
+    "explanation": "§ 13 Abs. 2 StVO: Die Parkscheibe wird auf den Strich der halben Stunde eingestellt, die der Ankunftszeit folgt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 13 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Auf 9:30 Uhr",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Auf 9:00 Uhr",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Auf 9:10 Uhr",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-017",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wann dürfen Sie auf der linken Straßenseite parken?",
+    "explanation": "§ 12 Abs. 4 StVO: Grundsätzlich wird rechts gehalten und geparkt. Links nur in Einbahnstraßen oder wenn rechts Schienen liegen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 12 Abs. 4"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "In Einbahnstraßen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Wenn rechts Schienen liegen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Immer, wenn links mehr Platz ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-018",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.abbiegen_anfahren"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie fahren vom Fahrbahnrand an. Was müssen Sie beachten?",
+    "explanation": "§ 10 StVO: Wer vom Fahrbahnrand anfährt, muss sich so verhalten, dass eine Gefährdung anderer ausgeschlossen ist, und das Anfahren ankündigen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 10"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Den Fahrtrichtungsanzeiger setzen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Eine Gefährdung anderer muss ausgeschlossen sein, daher Spiegel und Schulterblick",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Der fließende Verkehr muss mich einordnen lassen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-019",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.abbiegen_anfahren"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was gilt für das Rückwärtsfahren?",
+    "explanation": "§ 9 Abs. 5 StVO: Beim Rückwärtsfahren, Wenden sowie beim Ein- und Ausfahren muss die Gefährdung anderer ausgeschlossen sein; wenn nötig, einweisen lassen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 5"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eine Gefährdung anderer muss ausgeschlossen sein",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Wenn nötig, muss man sich einweisen lassen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Fußgänger müssen auf Rückwärtsfahrende achten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-020",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.licht_signale"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wann dürfen Sie innerorts hupen?",
+    "explanation": "§ 16 Abs. 1 StVO: Schallzeichen nur, wer außerorts überholt oder wer sich oder andere gefährdet sieht.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 16 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wenn ich mich oder andere gefährdet sehe",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Um langsamere Fahrer zum Weiterfahren aufzufordern",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Zur Begrüßung von Bekannten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-021",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.licht_signale"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie dürfen Sie außerorts ein Überholen ankündigen?",
+    "explanation": "§ 16 Abs. 1 StVO: Außerorts darf das Überholen mit Schall- oder Leuchtzeichen angekündigt werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 16 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mit kurzem Hupen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mit kurzer Lichthupe",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Mit Dauerhupe",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-022",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.licht_signale"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wann müssen Sie auch am Tag mit Abblendlicht fahren?",
+    "explanation": "§ 17 Abs. 3 StVO und Zeichen 327 (Tunnel): Bei erheblicher Sichtbehinderung und in Tunneln ist Abblendlicht einzuschalten. Tagfahrlicht reicht dann nicht.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 17 Abs. 3"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 327"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wenn Nebel, Schneefall oder Regen die Sicht erheblich behindern",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "In Tunneln",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Nur auf Autobahnen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-023",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.licht_signale"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wann dürfen Sie die Nebelschlussleuchte einschalten?",
+    "explanation": "§ 17 Abs. 3 StVO: Nebelschlussleuchten nur bei Nebel mit Sichtweite unter 50 m. Bei Regen blenden sie Nachfolgende.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 17 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nur wenn durch Nebel die Sichtweite unter 50 m liegt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Bei jedem starken Regen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Immer in der Dämmerung",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-024",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.licht_signale"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Dürfen Sie nur mit Standlicht fahren?",
+    "explanation": "§ 17 Abs. 2 StVO: Mit Begrenzungsleuchten (Standlicht) allein darf nicht gefahren werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 17 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nein, Standlicht reicht zum Fahren nicht",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ja, innerorts bei Straßenbeleuchtung",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ja, bei Nebel",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-025",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.licht_signale"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wann müssen Sie vom Fernlicht abblenden?",
+    "explanation": "§ 17 Abs. 2 StVO: Abzublenden ist rechtzeitig, wenn ein Fahrzeug entgegenkommt oder mit geringem Abstand vorausfährt und wenn andere geblendet würden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 17 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bei Gegenverkehr",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Wenn ich dicht hinter einem anderen Fahrzeug fahre",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Wenn Fußgänger oder Radfahrer auf der Fahrbahn geblendet würden",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "VER-026",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.ablenkung_sicherung"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Was gilt für die Benutzung eines Smartphones während der Fahrt?",
+    "explanation": "§ 23 Abs. 1a StVO. Ausnahme nur bei stehendem Fahrzeug mit vollständig ausgeschaltetem Motor. Das Abschalten durch Start-Stopp-Automatik zählt ausdrücklich nicht.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 23 Abs. 1a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es darf weder aufgenommen noch gehalten werden",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Eine Bedienung ist nur per Sprachsteuerung oder mit kurzer Blickzuwendung erlaubt, wenn es in einer Halterung steckt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Beim Halt an der Ampel mit Start-Stopp-Automatik darf es in die Hand genommen werden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-027",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.ablenkung_sicherung"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Bis zu welchem Alter bzw. welcher Größe müssen Kinder im Auto in einem geeigneten Kindersitz gesichert werden?",
+    "explanation": "§ 21 Abs. 1a StVO: Kinder unter 12 Jahren, die kleiner als 150 cm sind, dürfen nur mit geeigneter Rückhalteeinrichtung befördert werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 21 Abs. 1a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bis zum vollendeten 12. Lebensjahr, wenn sie kleiner als 150 cm sind",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Bis zum 6. Geburtstag",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nur bis 100 cm Körpergröße",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-028",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.ablenkung_sicherung"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie wollen einen rückwärtsgerichteten Kindersitz auf dem Beifahrersitz befestigen. Was ist Voraussetzung?",
+    "explanation": "§ 21 Abs. 1a StVO: Rückwärtsgerichtete Kindersitze dürfen auf Sitzen mit aktivem Frontairbag nicht verwendet werden. Der auslösende Airbag kann das Kind tödlich verletzen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 21 Abs. 1a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Beifahrerairbag muss deaktiviert sein",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Sitz muss ganz nach vorne geschoben sein",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nichts, Airbags schützen auch Kinder",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-029",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.unfall_hilfe"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie haben einen Unfall mit Sachschaden verursacht. Was müssen Sie tun?",
+    "explanation": "§ 34 StVO und § 142 StGB: Wer sich unerlaubt vom Unfallort entfernt, macht sich strafbar. Ist niemand da, muss man angemessen warten und den Unfall sonst unverzüglich melden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 34"
+      },
+      {
+        "law": "StGB",
+        "ref": "§ 142"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anhalten und die Unfallstelle absichern",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Feststellungen zu meiner Person und meinem Fahrzeug ermöglichen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Weiterfahren, wenn der Schaden gering erscheint",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-030",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.unfall_hilfe"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wie sichern Sie eine Unfall- oder Pannenstelle innerorts ab?",
+    "explanation": "Als Richtwerte gelten: innerorts etwa 50 m, außerorts etwa 100 m, auf Autobahnen etwa 200 m. Vor Kurven und Kuppen früher aufstellen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Warnblinklicht einschalten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Warnweste anziehen und Warndreieck etwa 50 m vorher aufstellen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Das Warndreieck direkt hinter das Fahrzeug stellen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-031",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.abbiegen_anfahren"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was müssen Sie vor dem Abbiegen tun?",
+    "explanation": "§ 9 Abs. 1 StVO: Abbiegen ist rechtzeitig und deutlich anzukündigen. Vor dem Einordnen und nochmals vor dem Abbiegen ist auf den nachfolgenden Verkehr zu achten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rechtzeitig und deutlich blinken",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Rechtzeitig einordnen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Unmittelbar vor dem Abbiegen auf den nachfolgenden Verkehr achten (Spiegel, Schulterblick)",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "VER-032",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.abbiegen_anfahren"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wie biegen Sie nach links ab, wenn kein Fahrstreifen dafür markiert ist?",
+    "explanation": "§ 9 Abs. 1 StVO: Linksabbieger ordnen sich bis zur Mitte ein, auf Einbahnstraßen möglichst weit links.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich ordne mich bis zur Mitte bzw. zur Fahrstreifenbegrenzung ein",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich bleibe ganz rechts und biege aus dem Stand ab",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich fahre auf die Gegenfahrbahn vor",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-033",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.abbiegen_anfahren"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Ein entgegenkommendes Fahrzeug will ebenfalls links abbiegen. Wie biegen Sie in der Regel ab?",
+    "explanation": "§ 9 Abs. 4 StVO: Einander entgegenkommende Linksabbieger biegen voreinander ab, außer die Verkehrslage oder die Kreuzung erfordert es anders.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 4"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Voreinander (tangential), sofern die Kreuzung oder Verkehrslage nichts anderes erfordert",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Hintereinander, erst nachdem wir aneinander vorbeigefahren sind",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Wer zuerst blinkt, darf zuerst fahren, der andere wartet",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-034",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.abbiegen_anfahren"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Wann dürfen Sie wenden?",
+    "explanation": "§ 9 Abs. 5 StVO: Beim Wenden muss die Gefährdung anderer ausgeschlossen sein. Auf Autobahnen und Kraftfahrstraßen ist Wenden verboten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 5"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wenn eine Gefährdung anderer Verkehrsteilnehmer ausgeschlossen ist",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Immer, wenn eine durchgezogene Linie fehlt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Auf der Autobahn, wenn kein Verkehr ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-035",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.sonderwege"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie gehen Sie mit einem Fahrradfahrer um, der in einer Fahrradstraße fährt?",
+    "explanation": "Zeichen 244.1: Anderer Fahrzeugverkehr nur mit Zusatzzeichen, höchstens 30 km/h, Radverkehr darf weder gefährdet noch behindert werden, Nebeneinanderfahren ist erlaubt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 244.1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kraftfahrzeuge dürfen die Fahrradstraße nur benutzen, wenn ein Zusatzzeichen es erlaubt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Es gilt höchstens 30 km/h und Radfahrende dürfen nebeneinander fahren",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Radfahrende müssen auf Kraftfahrzeuge Rücksicht nehmen und rechts fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-036",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.sonderwege"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie wollen einen Schutzstreifen für Radfahrer (gestrichelte Linie) befahren. Was gilt?",
+    "explanation": "Schutzstreifen (Zeichen 340) dürfen Kraftfahrzeuge nur bei Bedarf überfahren, Radverkehr darf nicht gefährdet werden. Seit 2020 gilt dort ein Halteverbot.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 340"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nur bei Bedarf, ohne Radfahrende zu gefährden",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Halten auf dem Schutzstreifen ist verboten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Er ist für Autos ein normaler Parkstreifen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-037",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.sonderwege"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was gilt in einem verkehrsberuhigten Bereich (Zeichen 325.1)?",
+    "explanation": "Erläuterung zu Zeichen 325.1: Schrittgeschwindigkeit, Fußgänger dürfen weder gefährdet noch behindert werden, wenn nötig ist zu warten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 325.1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Schrittgeschwindigkeit",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Fußgänger dürfen die Straße in ganzer Breite benutzen, Kinderspiele sind erlaubt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Parken nur auf gekennzeichneten Flächen, außer zum Ein- und Aussteigen oder Be- und Entladen",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Fußgänger müssen Fahrzeugen Platz machen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-038",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.unfall_hilfe"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Ein Rettungsdienst hält mit Blaulicht am Fahrbahnrand. Was ist richtig?",
+    "explanation": "Blaulicht ohne Horn warnt vor einer Einsatzstelle. Gaffen und Fotografieren behindern die Rettung und sind strafbar, wenn Hilfe behindert wird.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Langsam und mit großem Abstand vorbeifahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mit Personen auf der Fahrbahn rechnen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Anhalten, um zu filmen, falls Hilfe gebraucht wird",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-039",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fussgaenger_ruecksicht"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wie verhalten Sie sich an einer Straßenbahnhaltestelle ohne Verkehrsinsel, an der Fahrgäste ein- und aussteigen?",
+    "explanation": "§ 20 Abs. 2 StVO: An Haltestellen ohne Insel, an denen Fahrgäste ein- oder aussteigen, darf rechts nur mit Schrittgeschwindigkeit und so vorbeigefahren werden, dass Fahrgäste nicht gefährdet werden. Wenn nötig: warten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 20 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rechts nur mit Schrittgeschwindigkeit und mit ausreichendem Abstand vorbeifahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Wenn nötig warten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Zügig links vorbeifahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-040",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fussgaenger_ruecksicht"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie müssen Sie sich gegenüber Reitern und Tieren auf der Straße verhalten?",
+    "explanation": "Tiere reagieren schreckhaft und unberechenbar. Lärm und knappe Abstände sind gefährlich.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Langsam und mit großem Abstand vorbeifahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nicht hupen, um die Tiere nicht zu erschrecken",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Möglichst schnell vorbeifahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-041",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fussgaenger_ruecksicht"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Sie wollen in eine Grundstückseinfahrt einbiegen und müssen dabei einen Gehweg überqueren. Was gilt?",
+    "explanation": "§ 9 Abs. 5 und § 10 StVO: Beim Ein- und Ausfahren aus Grundstücken muss eine Gefährdung anderer ausgeschlossen sein. Fußgänger auf dem Gehweg gehen vor.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 10"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fußgänger auf dem Gehweg haben Vorrang",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich habe Vorrang, weil ich auf der Fahrbahn komme",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Fußgänger müssen stehen bleiben, sobald ich blinke",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-042",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.unfall_hilfe"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie haben einen Unfall beobachtet, Menschen sind verletzt. Was ist Ihre Pflicht?",
+    "explanation": "Unterlassene Hilfeleistung ist strafbar (§ 323c StGB). Reihenfolge: absichern, Notruf, Erste Hilfe.",
+    "sources": [
+      {
+        "law": "StGB",
+        "ref": "§ 323c"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Erste Hilfe leisten, soweit zumutbar",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Den Notruf 112 wählen oder wählen lassen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Weiterfahren, weil schon andere angehalten haben",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VER-043",
+    "rev": 1,
+    "topic": "ver",
+    "objectives": [
+      "ver.fussgaenger_ruecksicht",
+      "ver.abbiegen_anfahren"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Wie verhalten Sie sich?",
+    "media": {
+      "kind": "scene",
+      "description": "Sie biegen an einer Kreuzung nach rechts ab. Direkt hinter der Kreuzung liegt ein Fußgängerüberweg (Zebrastreifen). Am Bordstein steht eine Frau mit Kinderwagen und schaut auf die Fahrbahn."
+    },
+    "explanation": "An Fußgängerüberwegen muss man Fußgängern, die erkennbar die Fahrbahn überqueren wollen, das Überqueren ermöglichen und wenn nötig warten (§ 26 Abs. 1 StVO). Beim Abbiegen ist auf Fußgänger besondere Rücksicht zu nehmen (§ 9 Abs. 3 StVO).",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 26 Abs. 1"
+      },
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anhalten und die Frau die Fahrbahn überqueren lassen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Zügig abbiegen, solange sie noch am Rand steht",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Hupen, damit sie wartet",
+        "correct": false
+      }
+    ]
+  }
+]

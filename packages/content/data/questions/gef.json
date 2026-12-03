@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "GEF-001",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.kinder_schwaechere"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Am Fahrbahnrand spielen Kinder mit einem Ball. Womit müssen Sie rechnen?",
+    "explanation": "Kinder schätzen Geschwindigkeiten und Entfernungen schlecht ein und handeln spontan. Gegenüber Kindern gilt besondere Vorsicht: Geschwindigkeit verringern und bremsbereit sein (§ 3 Abs. 2a StVO).",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 2a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ein Kind läuft unvermittelt auf die Fahrbahn",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Ball rollt auf die Straße und ein Kind rennt hinterher",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Kinder achten auf den Verkehr und bleiben stehen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-002",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.kinder_schwaechere"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Vor Ihnen rollt plötzlich ein Ball auf die Fahrbahn. Was tun Sie?",
+    "explanation": "Hinter einem Ball folgt oft ein Kind. Bremsen und anhaltebereit bleiben ist die einzige sichere Reaktion.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sofort bremsen und mit einem nachlaufenden Kind rechnen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Hupen und mit gleicher Geschwindigkeit weiterfahren",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Dem Ball ausweichen, ohne langsamer zu werden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-003",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.bus_haltestelle"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Ein Schulbus hält mit eingeschaltetem Warnblinklicht an einer Haltestelle. Wie verhalten Sie sich?",
+    "explanation": "§ 20 Abs. 4 StVO: An Linien- und Schulbussen, die an Haltestellen mit Warnblinklicht halten, darf nur mit Schrittgeschwindigkeit und so vorbeigefahren werden, dass Fahrgäste nicht gefährdet werden. Wenn nötig, muss man warten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 20 Abs. 4"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nur mit Schrittgeschwindigkeit vorbeifahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "So viel Abstand halten, dass Fahrgäste nicht gefährdet werden, und wenn nötig warten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Zügig mit 30 km/h vorbeifahren, damit die Stelle schnell frei ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-004",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.bus_haltestelle"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Auf der Gegenseite derselben Fahrbahn hält ein Linienbus mit Warnblinklicht an einer Haltestelle. Was gilt für Sie?",
+    "explanation": "Die Schrittgeschwindigkeit an haltenden Bussen mit Warnblinklicht gilt ausdrücklich auch für den Gegenverkehr auf derselben Fahrbahn (§ 20 Abs. 4 StVO).",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 20 Abs. 4"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Auch ich darf nur mit Schrittgeschwindigkeit vorbeifahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich muss mit Fahrgästen rechnen, die vor oder hinter dem Bus die Fahrbahn überqueren",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Für den Gegenverkehr gilt keine besondere Regel",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-005",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.bus_haltestelle"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Ein Linienbus nähert sich mit eingeschaltetem Warnblinklicht einer Haltestelle. Was ist richtig?",
+    "explanation": "§ 20 Abs. 3 StVO: Linien- und Schulbusse, die sich mit eingeschaltetem Warnblinklicht einer Haltestelle nähern, dürfen nicht überholt werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 20 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sie dürfen ihn nicht überholen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Sie dürfen ihn überholen, wenn Sie dabei zügig fahren",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Sie müssen hinter ihm sofort anhalten, auch wenn er noch fährt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-006",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.bus_haltestelle"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Innerorts will ein Linienbus von einer gekennzeichneten Haltestelle abfahren und blinkt. Was müssen Sie tun?",
+    "explanation": "§ 20 Abs. 5 StVO: Linien- und Schulbussen ist das Abfahren von gekennzeichneten Haltestellen zu ermöglichen. Wenn nötig, müssen andere warten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 20 Abs. 5"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ihm das Abfahren ermöglichen und wenn nötig warten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Zügig vorbeifahren, da der fließende Verkehr Vorrang hat",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Hupen, um auf sich aufmerksam zu machen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-007",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.kinder_schwaechere"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Eine ältere Person überquert langsam die Fahrbahn vor Ihnen. Wie verhalten Sie sich?",
+    "explanation": "Ältere Menschen sehen, hören oder reagieren oft langsamer. Gegenüber älteren und hilfsbedürftigen Menschen gilt dieselbe besondere Vorsicht wie gegenüber Kindern (§ 3 Abs. 2a StVO).",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 2a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geduldig warten, bis sie die Fahrbahn verlassen hat",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Damit rechnen, dass sie unsicher reagiert oder stehen bleibt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Durch Hupen zur Eile auffordern",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-008",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.zweirad"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Welchen seitlichen Abstand müssen Sie innerorts mindestens einhalten, wenn Sie einen Radfahrer überholen?",
+    "explanation": "§ 5 Abs. 4 StVO: Beim Überholen von Radfahrenden, zu Fuß Gehenden und Elektrokleinstfahrzeugen (E-Scooter) gilt innerorts ein Mindestabstand von 1,5 m.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 5 Abs. 4"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 1.5,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "GEF-009",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.zweirad"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Welchen seitlichen Abstand müssen Sie außerorts mindestens einhalten, wenn Sie einen E-Scooter überholen?",
+    "explanation": "§ 5 Abs. 4 StVO: Außerorts beträgt der Mindestabstand beim Überholen von Radfahrenden, zu Fuß Gehenden und E-Scootern 2 m.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 5 Abs. 4"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 2,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "GEF-010",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.zweirad"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Sie können einen Radfahrer wegen Gegenverkehrs nicht mit dem vorgeschriebenen Seitenabstand überholen. Was tun Sie?",
+    "explanation": "Der Mindestabstand ist Pflicht. Reicht der Platz nicht, darf nicht überholt werden.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hinter dem Radfahrer bleiben, bis ausreichend Platz ist",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mit knappem Abstand überholen, wenn der Radfahrer weit rechts fährt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Hupen, damit der Radfahrer Platz macht",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-011",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.zweirad"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Ein Radfahrer vor Ihnen fährt auf ein parkendes Auto zu. Womit müssen Sie rechnen?",
+    "explanation": "Radfahrende müssen Hindernissen ausweichen. Rechnen Sie damit, halten Sie Abstand und überholen Sie nur mit dem vorgeschriebenen Seitenabstand.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Er weicht nach links aus, möglicherweise ohne Handzeichen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Eine Autotür des parkenden Fahrzeugs könnte sich öffnen und er muss ausweichen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Er hält an, bis der Weg frei ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-012",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.zweirad"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie haben am rechten Fahrbahnrand geparkt und wollen aussteigen. Was ist richtig?",
+    "explanation": "§ 14 Abs. 1 StVO: Beim Ein- und Aussteigen muss eine Gefährdung anderer ausgeschlossen sein. Der „holländische Griff“ dreht den Oberkörper automatisch zum Schulterblick.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 14 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vor dem Öffnen der Tür in den Spiegel und über die Schulter nach hinten schauen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Die Tür mit der rechten Hand öffnen, das erleichtert den Schulterblick",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Tür zügig öffnen, Radfahrer müssen ausweichen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-013",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.anhalteweg"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was verlängert Ihre Reaktionszeit?",
+    "explanation": "Die Reaktionszeit beträgt im Normalfall etwa 1 Sekunde. Müdigkeit, Alkohol, Drogen, Medikamente und Ablenkung verlängern sie deutlich.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Müdigkeit",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Alkohol und Medikamente",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ablenkung, zum Beispiel durch Bedienen des Navis",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Das Anlegen des Sicherheitsgurtes",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-014",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.anhalteweg"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was ist der Reaktionsweg?",
+    "explanation": "Reaktionsweg: Weg während der Reaktionszeit, ungebremst. Bremsweg: ab Bremsbeginn bis Stillstand. Anhalteweg = Reaktionsweg + Bremsweg.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Strecke, die das Fahrzeug zurücklegt, bevor die Bremse wirkt, also während der Reaktionszeit",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Die Strecke vom Beginn der Bremswirkung bis zum Stillstand",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Reaktionsweg und Bremsweg zusammen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-015",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.anhalteweg"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie lang ist nach der Faustformel der Reaktionsweg bei 70 km/h?",
+    "explanation": "Faustformel Reaktionsweg: (Geschwindigkeit ÷ 10) × 3. Bei 70 km/h: 7 × 3 = 21 m.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 21,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "GEF-016",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.anhalteweg"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie lang ist nach der Faustformel der normale Bremsweg bei 80 km/h?",
+    "explanation": "Faustformel normaler Bremsweg: (Geschwindigkeit ÷ 10) × (Geschwindigkeit ÷ 10). Bei 80 km/h: 8 × 8 = 64 m.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 64,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "GEF-017",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.anhalteweg"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie lang ist nach der Faustformel der Anhalteweg bei 50 km/h und normaler Bremsung?",
+    "explanation": "Reaktionsweg 5 × 3 = 15 m, Bremsweg 5 × 5 = 25 m. Anhalteweg = 15 m + 25 m = 40 m.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 40,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "GEF-018",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.anhalteweg"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie lang ist nach der Faustformel der Bremsweg bei einer Gefahrbremsung aus 100 km/h?",
+    "explanation": "Bremsweg bei Gefahrbremsung: (Geschwindigkeit ÷ 10)² ÷ 2. Bei 100 km/h: 10 × 10 ÷ 2 = 50 m.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 50,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "GEF-019",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.anhalteweg"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie lang ist nach der Faustformel der Anhalteweg bei 100 km/h und Gefahrbremsung?",
+    "explanation": "Reaktionsweg 10 × 3 = 30 m plus Bremsweg bei Gefahrbremsung 10 × 10 ÷ 2 = 50 m ergibt 80 m.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 80,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "GEF-020",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.anhalteweg"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Wie verändert sich der Bremsweg, wenn Sie die Geschwindigkeit verdoppeln?",
+    "explanation": "Der Bremsweg wächst mit dem Quadrat der Geschwindigkeit: doppelte Geschwindigkeit ergibt vierfachen Bremsweg.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Er wird etwa viermal so lang",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Er wird etwa doppelt so lang",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Er bleibt gleich, nur der Reaktionsweg wächst",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-021",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.geschwindigkeit_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Wie schnell dürfen Sie grundsätzlich höchstens fahren?",
+    "explanation": "§ 3 Abs. 1 StVO (Sichtfahrgebot): Man darf nur so schnell fahren, dass man innerhalb der übersehbaren Strecke halten kann. Höchstgeschwindigkeiten sind Obergrenzen, keine Sollwerte.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nur so schnell, dass ich innerhalb der überschaubaren Strecke anhalten kann",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "So schnell, wie es das Schild erlaubt, unabhängig von der Sicht",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "So schnell, dass ich innerhalb der doppelten überschaubaren Strecke anhalten kann",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-022",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.geschwindigkeit_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Sie fahren auf einer schmalen Straße, auf der Gegenverkehr Sie gefährden könnte. Innerhalb welcher Strecke müssen Sie anhalten können?",
+    "explanation": "§ 3 Abs. 1 StVO: Auf Fahrbahnen, die so schmal sind, dass entgegenkommende Fahrzeuge gefährdet werden könnten, muss man innerhalb der Hälfte der übersehbaren Strecke halten können.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Innerhalb der Hälfte der übersehbaren Strecke",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Innerhalb der gesamten übersehbaren Strecke",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Innerhalb des Reaktionswegs",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-023",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.witterung"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "An welchen Stellen müssen Sie bei Temperaturen um den Gefrierpunkt besonders mit Glätte rechnen?",
+    "explanation": "Brücken kühlen von unten und oben aus und frieren früher. Schattige Stellen und Waldschneisen tauen später auf.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Auf Brücken",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "In Waldschneisen und an schattigen Stellen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "In gut besonnten Ortsdurchfahrten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-024",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.witterung"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Ihr Fahrzeug gerät auf nasser Fahrbahn ins Aufschwimmen (Aquaplaning). Wie reagieren Sie?",
+    "explanation": "Bei Aquaplaning haben die Reifen keinen Kontakt zur Fahrbahn. Bremsen oder Lenken wirkt nicht und kann beim Wiederaufsetzen zum Schleudern führen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Auskuppeln bzw. Fuß vom Gas",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das Lenkrad gerade halten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Kräftig bremsen und gegenlenken",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-025",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.witterung"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was begünstigt Aquaplaning?",
+    "explanation": "Je schneller, je flacher das Profil und je mehr Wasser auf der Fahrbahn steht, desto eher schwimmt der Reifen auf.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hohe Geschwindigkeit",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Geringe Profiltiefe",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Wassergefüllte Spurrillen",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ein hoher Reifendruck nach Herstellerangabe",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-026",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.witterung"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie schnell dürfen Sie höchstens fahren, wenn die Sichtweite durch Nebel weniger als 50 m beträgt?",
+    "explanation": "§ 3 Abs. 1 StVO: Bei Sichtweite unter 50 m durch Nebel, Schneefall oder Regen höchstens 50 km/h, wenn nicht eine geringere Geschwindigkeit geboten ist. Das gilt auch auf der Autobahn.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 1"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 50,
+      "unit": "km/h"
+    }
+  },
+  {
+    "id": "GEF-027",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.witterung"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie groß ist normalerweise der Abstand zwischen zwei Leitpfosten?",
+    "explanation": "Leitpfosten stehen in der Regel alle 50 m. Sie helfen, die Sichtweite bei Nebel einzuschätzen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 50,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "GEF-028",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.nacht_wild"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Nachts steht ein Reh am Fahrbahnrand. Was tun Sie?",
+    "explanation": "Geblendetes Wild bleibt oft orientierungslos stehen oder läuft ins Licht. Abblenden und Hupen geben ihm die Chance zu fliehen. Wild tritt häufig in Gruppen auf.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abblenden, hupen und bremsbereit langsamer fahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mit weiteren Tieren rechnen, die folgen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Fernlicht eingeschaltet lassen, damit das Tier geblendet stehen bleibt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-029",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.nacht_wild"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Ein Zusammenstoß mit einem großen Wildtier ist nicht mehr zu vermeiden. Was ist richtig?",
+    "explanation": "Riskante Ausweichmanöver führen oft zu schwereren Unfällen mit Gegenverkehr oder Bäumen. Geradeaus bremsen ist sicherer.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kräftig bremsen und das Lenkrad festhalten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ruckartig ausweichen, notfalls auf die Gegenfahrbahn",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Gas geben, damit das Tier schneller über die Motorhaube rutscht",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-030",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.nacht_wild"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Sie werden nachts vom Gegenverkehr geblendet. Wie verhalten Sie sich?",
+    "explanation": "Wer geblendet ist, fährt praktisch blind. Langsamer werden, notfalls anhalten. Der Blick zum rechten Fahrbahnrand hilft, die Spur zu halten.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geschwindigkeit verringern und den Blick auf den rechten Fahrbahnrand richten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Selbst Fernlicht einschalten, um den anderen zu warnen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Schneller fahren, damit die Blendung kürzer dauert",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-031",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.geschwindigkeit_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wie durchfahren Sie eine Kurve richtig?",
+    "explanation": "Bremsen in der Kurve kann das Fahrzeug ausbrechen lassen, weil die Reifen nur begrenzt Kraft übertragen können.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vor der Kurve die Geschwindigkeit verringern",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "In der Kurve nicht bremsen, sondern gleichmäßig fahren",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Erst in der Kurve kräftig bremsen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-032",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.nacht_wild"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Warum sind Fußgänger in der Dunkelheit besonders gefährdet?",
+    "explanation": "Ein Scheinwerfer ist für Fußgänger gut sichtbar, sie selbst sind es oft nicht. Rechnen Sie nachts mit schlecht erkennbaren Personen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dunkel gekleidete Fußgänger werden oft erst sehr spät erkannt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Fußgänger glauben oft, sie würden gesehen, weil sie das Scheinwerferlicht sehen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Fußgänger dürfen nachts nicht auf der Fahrbahn gehen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-033",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.zweirad"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Vor Ihnen blinkt ein Lkw rechts und holt dafür nach links aus. Wie verhalten Sie sich?",
+    "explanation": "Lange Fahrzeuge brauchen Platz zum Abbiegen. Rechts daneben geraten Sie in den toten Winkel und können eingeklemmt werden.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nicht rechts an ihm vorbeifahren, sondern abwarten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Schnell rechts vorbeifahren, bevor er abbiegt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Hupen, damit er rechts bleibt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-034",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.zweirad"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Warum werden Motorräder im Verkehr leicht übersehen oder falsch eingeschätzt?",
+    "explanation": "Vor dem Abbiegen und Einfahren genau auf Zweiräder achten, auch im Spiegel und mit Schulterblick.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ihre schmale Silhouette lässt Entfernung und Geschwindigkeit schwer einschätzen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Sie können durch andere Fahrzeuge oder Fahrzeugsäulen verdeckt sein",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Motorräder dürfen nur mit Fernlicht fahren und blenden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-035",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.ueberholen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Wann ist Überholen unzulässig?",
+    "explanation": "§ 5 StVO: Überholen nur, wenn eine Behinderung des Gegenverkehrs ausgeschlossen ist, nie bei unklarer Verkehrslage. Wer gerade selbst überholt wird oder hinter einem Überholenden fährt, darf nicht ausscheren.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 5"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bei unklarer Verkehrslage",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Wenn entgegenkommender Verkehr behindert werden könnte",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Wenn das vorausfahrende Fahrzeug selbst überholt",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Wenn das vorausfahrende Fahrzeug langsamer als erlaubt fährt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-036",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.ueberholen"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Sie werden überholt. Was müssen Sie tun?",
+    "explanation": "§ 5 Abs. 6 StVO: Wer überholt wird, darf seine Geschwindigkeit nicht erhöhen. Bei Bedarf muss man langsamer werden, um das Wiedereinordnen zu ermöglichen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 5 Abs. 6"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich darf meine Geschwindigkeit nicht erhöhen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich muss stark bremsen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich muss sofort auf den Seitenstreifen ausweichen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-037",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.ueberholen"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wann darf rechts überholt werden?",
+    "explanation": "§ 5 Abs. 1 und 7 StVO: Grundsätzlich wird links überholt. Wer sich zum Linksabbiegen eingeordnet hat, ist rechts zu überholen; ebenso Schienenfahrzeuge (Ausnahmen u. a. in Einbahnstraßen).",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ein Fahrzeug, das sich zum Linksabbiegen eingeordnet und das Abbiegen angekündigt hat",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Schienenfahrzeuge, wenn die Schienen in der Fahrbahnmitte liegen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Jedes Fahrzeug, das auf der Landstraße zu langsam fährt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-038",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.sonderrechte"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Bei stockendem Verkehr auf einer Autobahn nähern sich Fahrzeuge mit Blaulicht und Einsatzhorn. Was müssen Sie tun?",
+    "explanation": "§ 38 Abs. 1 StVO: Blaues Blinklicht zusammen mit Einsatzhorn ordnet an, sofort freie Bahn zu schaffen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 38 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sofort freie Bahn schaffen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Erst weiterfahren, wenn die Einsatzfahrzeuge vorbei sind und keine weiteren folgen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Rettungsgasse erst bilden, wenn das Einsatzfahrzeug direkt hinter mir ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-039",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.sonderrechte"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Was bedeutet blaues Blinklicht allein, ohne Einsatzhorn?",
+    "explanation": "§ 38 Abs. 2 StVO: Blaues Blinklicht allein warnt, etwa an Unfall- und Einsatzstellen oder bei geschlossenen Verbänden. Freie Bahn ist nur bei Blaulicht mit Einsatzhorn zu schaffen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 38 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es warnt vor einer Unfall- oder Gefahrenstelle oder einem geschlossenen Verband",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Sie müssen sofort rechts anhalten",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Es hat keine Bedeutung für andere",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-040",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.sonderrechte"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wovor warnt gelbes Blinklicht, zum Beispiel an einem Müllfahrzeug oder Pannenfahrzeug?",
+    "explanation": "§ 38 Abs. 3 StVO: Gelbes Blinklicht warnt vor Gefahren. Es gibt keine Sonderrechte.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 38 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vor Gefahren, etwa durch arbeitende Personen oder langsame Fahrzeuge",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Es gibt dem Fahrzeug Vorfahrt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Es kündigt Blaulichtfahrzeuge an",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-041",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.witterung"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Im Herbst liegt nasses Laub auf der Fahrbahn. Was müssen Sie beachten?",
+    "explanation": "Nasses Laub wirkt wie Schmierseife. Gleiches gilt für Erde, die landwirtschaftliche Fahrzeuge auf die Straße tragen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Bremsweg kann sich erheblich verlängern",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Vorsichtig fahren, besonders in Kurven",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Laub verbessert die Haftung der Reifen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-042",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.witterung"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Es beginnt nach längerer Trockenheit zu regnen. Womit müssen Sie rechnen?",
+    "explanation": "Der erste Regen löst Staub, Öl und Gummiabrieb zu einem rutschigen Film. Abstand vergrößern und langsamer fahren.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mit sehr glatter Fahrbahn durch eine Schmierschicht aus Staub, Gummiabrieb und Wasser",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mit besserer Haftung, weil die Fahrbahn gereinigt wird",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Mit keinem Unterschied zur trockenen Fahrbahn",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-043",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.kinder_schwaechere"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie fahren an einer Reihe parkender Autos vorbei, zwischen denen Kinder stehen. Wie verhalten Sie sich?",
+    "explanation": "Zwischen parkenden Autos sind Kinder kaum zu sehen. Mehr Abstand verlängert die Zeit, die Ihnen bleibt, wenn ein Kind hervortritt.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geschwindigkeit verringern und bremsbereit sein",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Möglichst viel Seitenabstand zu den parkenden Fahrzeugen halten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hupen und weiterfahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-044",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.kinder_schwaechere"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Ein Kind mit gelber Armbinde und drei schwarzen Punkten steht am Straßenrand. Was bedeutet das?",
+    "explanation": "Gelbe Armbinde mit drei schwarzen Punkten oder ein weißer Langstock kennzeichnen blinde oder sehbehinderte Menschen. Besondere Rücksicht ist Pflicht.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Das Kind ist blind oder sehbehindert",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das Kind ist Schülerlotse",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Das Kind darf die Fahrbahn nicht betreten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-045",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.geschwindigkeit_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was ist bei Fahrten mit hoher Geschwindigkeit zu beachten?",
+    "explanation": "Mit steigender Geschwindigkeit nimmt das wahrgenommene Gesichtsfeld ab. Der Anhalteweg wächst überproportional.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Das Blickfeld wird enger (Tunnelblick)",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Anhalteweg verlängert sich stark",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Gefahren am Fahrbahnrand werden leichter erkannt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-046",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.kinder_schwaechere"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Womit müssen Sie rechnen und wie verhalten Sie sich?",
+    "media": {
+      "kind": "scene",
+      "description": "Wohnstraße mit parkenden Autos auf beiden Seiten. Rechts hält ein Eiswagen, davor stehen mehrere Kinder. Auf der linken Straßenseite winkt ein Kind zu den anderen hinüber."
+    },
+    "explanation": "Kinder lassen sich von einem Eiswagen oder von Freunden auf der anderen Seite leicht ablenken. Gegenüber Kindern gilt: Geschwindigkeit verringern und bremsbereit sein, damit eine Gefährdung ausgeschlossen ist (§ 3 Abs. 2a StVO).",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 2a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geschwindigkeit deutlich verringern und bremsbereit sein",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ein Kind kann plötzlich zwischen den parkenden Autos über die Straße laufen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hupen, damit die Kinder stehen bleiben, und das Tempo halten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "GEF-047",
+    "rev": 1,
+    "topic": "gef",
+    "objectives": [
+      "gef.nacht_wild",
+      "gef.geschwindigkeit_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wie verhalten Sie sich?",
+    "media": {
+      "kind": "scene",
+      "description": "Nacht auf einer unbeleuchteten Landstraße. Ein entgegenkommendes Auto blendet Sie. Am rechten Fahrbahnrand gehen zwei dunkel gekleidete Fußgänger in Ihre Richtung."
+    },
+    "explanation": "Bei Blendung sieht man kaum etwas. Wer nur so schnell fährt, dass er innerhalb der überblickbaren Strecke halten kann (§ 3 Abs. 1 StVO), und auf den rechten Rand schaut, erkennt dunkel gekleidete Menschen rechtzeitig. Fernlicht muss bei Gegenverkehr abgeblendet werden (§ 17 Abs. 2a StVO).",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 1"
+      },
+      {
+        "law": "StVO",
+        "ref": "§ 17 Abs. 2a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geschwindigkeit verringern",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Den Blick zum rechten Fahrbahnrand richten, nicht in die Scheinwerfer",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Fernlicht einschalten, damit der Gegenverkehr abblendet",
+        "correct": false
+      }
+    ]
+  }
+]

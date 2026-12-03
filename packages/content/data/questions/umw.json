@@ -1,0 +1,451 @@
+[
+  {
+    "id": "UMW-001",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.motor_laerm"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was ist beim Starten eines kalten Motors richtig?",
+    "explanation": "§ 30 Abs. 1 StVO: Unnötiges Laufenlassen von Motoren, auch das Warmlaufenlassen im Stand, ist verboten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 30 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sofort losfahren, nicht im Stand warmlaufen lassen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Den Motor einige Minuten im Stand warmlaufen lassen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Den Motor mehrmals hochdrehen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-002",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.spritsparen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie fahren Sie kraftstoffsparend?",
+    "explanation": "Rollen mit eingelegtem Gang nutzt die Schubabschaltung: Der Motor verbraucht dann keinen Kraftstoff. Im Leerlauf verbraucht er weiter.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Frühzeitig hochschalten und niedertourig fahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Vorausschauend fahren und unnötiges Bremsen vermeiden",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Im Leerlauf rollen statt mit eingelegtem Gang",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-003",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.spritsparen"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 2,
+    "stem": "Welche Faktoren erhöhen den Kraftstoffverbrauch?",
+    "explanation": "Rollwiderstand, Luftwiderstand und Zusatzverbraucher erhöhen den Verbrauch. Dachträger nach Gebrauch abbauen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zu niedriger Reifendruck",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ein nicht benötigter Dachgepäckträger",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Eine eingeschaltete Klimaanlage",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Gleichmäßiges Fahren im höchsten möglichen Gang",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-004",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.motor_laerm"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was ist bei längeren Wartezeiten, etwa vor einer geschlossenen Bahnschranke, umweltbewusst?",
+    "explanation": "Bei absehbar längerem Warten den Motor abstellen. Das spart Kraftstoff und vermeidet Lärm und Abgase.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Den Motor ausschalten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Den Motor laufen lassen, damit er warm bleibt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Den Motor im Leerlauf hochdrehen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-005",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.motor_laerm"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 2,
+    "stem": "Warum belasten Kurzstrecken die Umwelt besonders?",
+    "explanation": "Ein kalter Motor verbraucht mehr und verschleißt stärker, der Katalysator braucht Betriebstemperatur.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der kalte Motor verbraucht überdurchschnittlich viel Kraftstoff",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Katalysator arbeitet bei kaltem Motor noch nicht voll",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Weil kurze Strecken immer mit Vollgas gefahren werden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-006",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.entsorgung_zonen"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 1,
+    "stem": "Wo dürfen Sie Ihr Auto mit Reinigungsmitteln waschen?",
+    "explanation": "Öl- und Schmutzreste dürfen nicht in Boden oder Kanalisation gelangen. Waschanlagen haben Ölabscheider.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "In einer Waschanlage oder auf dafür vorgesehenen Waschplätzen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Am Straßenrand vor dem Haus",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "An jedem Ufer, wenn ich biologisch abbaubares Mittel nutze",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-007",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.entsorgung_zonen"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 1,
+    "stem": "Wie entsorgen Sie Altöl richtig?",
+    "explanation": "Verkaufsstellen für Motoröl sind zur Rücknahme verpflichtet. Schon ein Liter Öl kann große Mengen Trinkwasser verunreinigen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bei einer Altöl-Annahmestelle, zum Beispiel dort, wo Motoröl verkauft wird",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Im Hausmüll in einer verschlossenen Flasche",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "In den Gully, wenn es nur wenig ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-008",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.motor_laerm"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was verursacht unnötigen Lärm und ist verboten?",
+    "explanation": "§ 30 Abs. 1 StVO verbietet vermeidbare Abgas- und Lärmbelästigungen sowie unnützes Hin- und Herfahren innerorts.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 30 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Unnötiges Hin- und Herfahren innerhalb geschlossener Ortschaften",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Laufenlassen des Motors im Stand ohne Grund",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Gleichmäßiges Fahren im passenden Gang",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-009",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.entsorgung_zonen"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 1,
+    "stem": "Was bedeutet die grüne Plakette an der Windschutzscheibe?",
+    "explanation": "Umweltzonen erlauben nur Fahrzeuge mit passender Feinstaubplakette. Ohne Plakette drohen Bußgelder.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Das Fahrzeug darf in Umweltzonen fahren, die grüne Plaketten erlauben",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das Fahrzeug hat die Hauptuntersuchung bestanden",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Das Fahrzeug ist ein Elektroauto",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-010",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.spritsparen"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 1,
+    "stem": "Wie beeinflusst die Geschwindigkeit den Verbrauch auf der Autobahn?",
+    "explanation": "Der Luftwiderstand wächst mit dem Quadrat der Geschwindigkeit. Wer 130 statt 160 km/h fährt, spart deutlich Kraftstoff.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Luftwiderstand steigt stark mit der Geschwindigkeit, der Verbrauch deutlich",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Verbrauch bleibt ab 100 km/h gleich",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Hohe Geschwindigkeit senkt den Verbrauch, weil man schneller ankommt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-011",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.spritsparen"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 1,
+    "stem": "Was ist bei einem Elektroauto für eine umweltschonende Fahrweise sinnvoll?",
+    "explanation": "Rekuperation wandelt Bremsenergie in Strom. Starkes Beschleunigen und hohe Geschwindigkeit kosten auch beim E-Auto viel Energie.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vorausschauend fahren und die Rekuperation (Energierückgewinnung) nutzen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Häufig stark beschleunigen, weil Strom sauber ist",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Möglichst oft mit Schnellladern auf 100 % laden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "UMW-012",
+    "rev": 1,
+    "topic": "umw",
+    "objectives": [
+      "umw.spritsparen"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 1,
+    "stem": "Warum sollten Sie unnötige Lasten aus dem Kofferraum entfernen?",
+    "explanation": "Jedes Kilogramm muss beim Beschleunigen und bergauf mitbewegt werden.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zusätzliches Gewicht erhöht den Verbrauch, besonders beim Beschleunigen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Weil der Kofferraum sonst nicht schließt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Das hat keinen Einfluss auf den Verbrauch",
+        "correct": false
+      }
+    ]
+  }
+]

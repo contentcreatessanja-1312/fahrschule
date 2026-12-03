@@ -1,0 +1,11 @@
+{
+  "name": "@fahrschule/content",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Eigene Fragenbank Klasse B mit Themen, Lernzielen und Quellen.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": { ".": "./src/index.ts" },
+  "dependencies": { "@fahrschule/core": "0.1.0" }
+}

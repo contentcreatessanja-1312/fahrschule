@@ -1,0 +1,744 @@
+[
+  {
+    "id": "EIG-001",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.alkohol"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie sind in der Probezeit. Wie viel Alkohol darf Ihr Blut beim Fahren enthalten?",
+    "explanation": "§ 24c StVG: Absolutes Alkoholverbot in der Probezeit und für alle unter 21 Jahren. Schon ein Glas ist ein Verstoß.",
+    "sources": [
+      {
+        "law": "StVG",
+        "ref": "§ 24c"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "0,0 Promille, ich darf keinen Alkohol trinken",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "0,3 Promille",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "0,5 Promille",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-002",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.alkohol"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie sind 22 Jahre alt und nicht mehr in der Probezeit. Ab welchem Wert begehen Sie auch ohne Ausfallerscheinungen eine Ordnungswidrigkeit?",
+    "explanation": "§ 24a StVG: Ab 0,5 Promille (bzw. 0,25 mg/l Atemalkohol) liegt eine Ordnungswidrigkeit vor, mit Bußgeld, Punkten und Fahrverbot.",
+    "sources": [
+      {
+        "law": "StVG",
+        "ref": "§ 24a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ab 0,5 Promille",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ab 0,8 Promille",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ab 1,1 Promille",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-003",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.alkohol"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie haben 0,4 Promille und fahren in Schlangenlinien. Was gilt?",
+    "explanation": "§ 316 StGB: Ab 0,3 Promille mit Fahrfehlern oder Ausfallerscheinungen liegt relative Fahruntüchtigkeit vor. Das ist eine Straftat, der Führerschein kann entzogen werden.",
+    "sources": [
+      {
+        "law": "StGB",
+        "ref": "§ 316"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich mache mich strafbar, weil schon ab 0,3 Promille mit Ausfallerscheinungen eine Straftat vorliegt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nichts, weil ich unter 0,5 Promille bin",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich bekomme nur eine Verwarnung",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-004",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.alkohol"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Ab wie viel Promille gilt ein Autofahrer als absolut fahruntüchtig, auch wenn er keine Ausfallerscheinungen zeigt?",
+    "explanation": "Ab 1,1 Promille besteht nach der Rechtsprechung absolute Fahruntüchtigkeit. Fahren ist dann immer eine Straftat (§ 316 StGB).",
+    "sources": [
+      {
+        "law": "StGB",
+        "ref": "§ 316"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 1.1,
+      "unit": "Promille"
+    }
+  },
+  {
+    "id": "EIG-005",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.alkohol"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Wie schnell baut der Körper Alkohol etwa ab?",
+    "explanation": "Der Abbau lässt sich nicht beschleunigen. Wer nachts viel getrunken hat, kann morgens noch erheblich Restalkohol haben.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Etwa 0,1 Promille pro Stunde",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Etwa 0,5 Promille pro Stunde",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Etwa 1 Promille pro Stunde",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-006",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.alkohol"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Was beschleunigt den Abbau von Alkohol im Blut?",
+    "explanation": "Kaffee oder frische Luft machen höchstens wacher, senken aber nicht den Promillewert.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nichts davon, nur Zeit hilft",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Starker Kaffee",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Kalte Dusche und frische Luft",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-007",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.alkohol"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Wie wirkt sich schon wenig Alkohol auf das Fahren aus?",
+    "explanation": "Bereits ab etwa 0,3 Promille lassen Konzentration und Sehleistung nach, während man sich selbst überschätzt.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Risikobereitschaft steigt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Entfernungen und Geschwindigkeiten werden falsch eingeschätzt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Das Blickfeld wird enger",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Die Reaktion wird schneller",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-008",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.drogen_medikamente"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Welcher THC-Grenzwert gilt für Fahrer, die nicht mehr in der Probezeit und mindestens 21 Jahre alt sind?",
+    "explanation": "§ 24a Abs. 1a StVG (seit August 2024): Ab 3,5 ng/ml THC im Blutserum ist Fahren eine Ordnungswidrigkeit. Mit Ausfallerscheinungen ist auch darunter eine Straftat möglich.",
+    "sources": [
+      {
+        "law": "StVG",
+        "ref": "§ 24a Abs. 1a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "3,5 ng/ml THC im Blutserum",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "1,0 ng/ml THC im Blutserum",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Es gibt keinen Grenzwert, Cannabis ist erlaubt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-009",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.drogen_medikamente"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie sind 19 Jahre alt und in der Probezeit. Was gilt für Cannabis?",
+    "explanation": "§ 24c StVG: Für Fahranfänger in der Probezeit und unter 21 Jahren gilt neben dem Alkoholverbot auch ein Cannabisverbot am Steuer.",
+    "sources": [
+      {
+        "law": "StVG",
+        "ref": "§ 24c"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich darf nicht unter der Wirkung von Cannabis fahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Für mich gilt ebenfalls nur der Grenzwert von 3,5 ng/ml",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Für Fahranfänger gilt bei Cannabis nichts Besonderes",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-010",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.drogen_medikamente"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Was gilt beim gleichzeitigen Konsum von Cannabis und Alkohol vor einer Fahrt?",
+    "explanation": "§ 24a StVG: Für den Mischkonsum gilt ein strengeres Verbot mit höherem Bußgeld. Die Effekte addieren sich nicht nur, sie verstärken sich.",
+    "sources": [
+      {
+        "law": "StVG",
+        "ref": "§ 24a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Wirkungen verstärken sich gegenseitig, die Fahrtüchtigkeit sinkt stark",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mischkonsum am Steuer ist verboten und wird strenger geahndet",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Wer unter 0,5 Promille bleibt, darf auch mit THC fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-011",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.drogen_medikamente"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie nehmen ein Medikament ein. Was sollten Sie vor dem Fahren tun?",
+    "explanation": "Auch rezeptfreie Mittel, etwa gegen Allergien oder Erkältung, können müde machen. Zusammen mit Alkohol ist die Wirkung oft stärker.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Den Beipackzettel lesen und auf Hinweise zur Fahrtüchtigkeit achten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Im Zweifel Arzt oder Apotheke fragen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Nichts, rezeptfreie Medikamente sind unbedenklich",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-012",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.muedigkeit_emotion"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Woran erkennen Sie zunehmende Müdigkeit am Steuer?",
+    "explanation": "Das sind Warnzeichen für Sekundenschlaf. Nur eine Pause mit Schlaf hilft. Musik oder offenes Fenster helfen nicht dauerhaft.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Häufiges Gähnen und brennende Augen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich kann mich an die letzten Kilometer nicht erinnern",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich komme von der Spur ab",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ich fahre besonders konzentriert",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-013",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.muedigkeit_emotion"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Sie bemerken auf einer langen Fahrt Anzeichen von Müdigkeit. Was tun Sie?",
+    "explanation": "Empfohlen wird spätestens alle zwei Stunden eine Pause. Sekundenschlaf kann bei 100 km/h eine Fahrt von über 25 m „blind“ bedeuten.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Möglichst bald eine Pause einlegen und, wenn nötig, kurz schlafen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Lautere Musik einschalten und weiterfahren",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Schneller fahren, um früher anzukommen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-014",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.probezeit_punkte"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Wie lange dauert die Probezeit für Fahranfänger grundsätzlich?",
+    "explanation": "§ 2a StVG: Die Probezeit dauert zwei Jahre ab Erteilung der Fahrerlaubnis.",
+    "sources": [
+      {
+        "law": "StVG",
+        "ref": "§ 2a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zwei Jahre",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ein Jahr",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Drei Jahre",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-015",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.probezeit_punkte"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Sie begehen in der Probezeit eine schwerwiegende Zuwiderhandlung (A-Verstoß), etwa Rotlichtverstoß. Was folgt?",
+    "explanation": "§ 2a StVG: Ein A-Verstoß oder zwei B-Verstöße führen zum Aufbauseminar und zur Verlängerung der Probezeit um zwei Jahre.",
+    "sources": [
+      {
+        "law": "StVG",
+        "ref": "§ 2a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Teilnahme an einem Aufbauseminar wird angeordnet",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Die Probezeit verlängert sich auf insgesamt vier Jahre",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Fahrerlaubnis wird sofort für immer entzogen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-016",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.probezeit_punkte"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Bei wie vielen Punkten im Fahreignungsregister wird die Fahrerlaubnis entzogen?",
+    "explanation": "§ 4 StVG: Bei 8 oder mehr Punkten gilt man als ungeeignet und die Fahrerlaubnis wird entzogen. Vorstufen sind Ermahnung (4–5) und Verwarnung (6–7).",
+    "sources": [
+      {
+        "law": "StVG",
+        "ref": "§ 4"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ab 8 Punkten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ab 18 Punkten",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ab 5 Punkten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-017",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.muedigkeit_emotion"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie sind wütend oder gestresst. Wie wirkt sich das auf das Fahren aus?",
+    "explanation": "Starke Gefühle lenken ab. Wer aufgewühlt ist, sollte sich erst beruhigen oder nicht fahren.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich fahre eher riskant und aggressiv",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Meine Aufmerksamkeit für den Verkehr sinkt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich reagiere besonders aufmerksam",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-018",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.probezeit_punkte"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was gilt beim Begleiteten Fahren ab 17 für die Begleitperson?",
+    "explanation": "§ 48a FeV: Begleitperson mindestens 30 Jahre alt, seit fünf Jahren Klasse B, nicht mehr als ein Punkt, und sie darf selbst nicht unter Alkohol (0,5 Promille) oder Drogen stehen.",
+    "sources": [
+      {
+        "law": "FeV",
+        "ref": "§ 48a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sie muss mindestens 30 Jahre alt sein",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Sie muss seit mindestens fünf Jahren die Klasse B besitzen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Sie darf höchstens einen Punkt im Fahreignungsregister haben",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Sie muss eine Fahrlehrererlaubnis haben",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-019",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.muedigkeit_emotion"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Wer ist für die Fahrtüchtigkeit des Fahrers verantwortlich?",
+    "explanation": "§ 2 FeV: Wer sich infolge körperlicher oder geistiger Beeinträchtigung nicht sicher im Verkehr bewegen kann, darf nicht fahren. Die Verantwortung liegt beim Fahrer.",
+    "sources": [
+      {
+        "law": "FeV",
+        "ref": "§ 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Fahrer selbst",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nur der Fahrzeughalter",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Der Beifahrer",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "EIG-020",
+    "rev": 1,
+    "topic": "eig",
+    "objectives": [
+      "eig.muedigkeit_emotion"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Wie wirkt sich Gruppendruck von Mitfahrern auf junge Fahrer aus?",
+    "explanation": "Junge Fahrer verunglücken überdurchschnittlich häufig, besonders nachts und mit Gleichaltrigen an Bord. Klare Ansagen und eigene Grenzen helfen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sie lassen sich leichter zu riskantem Fahren verleiten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Er macht das Fahren sicherer, weil mehr Leute aufpassen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Er hat keinen Einfluss",
+        "correct": false
+      }
+    ]
+  }
+]

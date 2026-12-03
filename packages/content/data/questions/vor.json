@@ -1,0 +1,1265 @@
+[
+  {
+    "id": "VOR-001",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.rechts_vor_links"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie nähern sich einer Kreuzung mit diesem Zeichen. Was gilt?",
+    "media": {
+      "kind": "sign",
+      "code": "z102"
+    },
+    "explanation": "Zeichen 102 kündigt eine Kreuzung oder Einmündung mit Vorfahrt von rechts an (§ 8 Abs. 1 StVO).",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 8 Abs. 1"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 102"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fahrzeuge, die von rechts kommen, haben Vorfahrt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich habe Vorfahrt vor allen anderen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Wer zuerst an der Kreuzung ist, fährt zuerst",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-002",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.rechts_vor_links"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "An einer Kreuzung ohne Verkehrszeichen und ohne Ampel kommt von rechts ein Fahrzeug. Was gilt?",
+    "explanation": "§ 8 Abs. 1 StVO: An Kreuzungen und Einmündungen hat Vorfahrt, wer von rechts kommt. Die Breite oder der Belag der Straße spielt keine Rolle.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 8 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es hat Vorfahrt, ich muss warten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich habe Vorfahrt, weil ich auf der breiteren Straße fahre",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich habe Vorfahrt, weil ich schneller bin",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-003",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.rechts_vor_links"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Gilt „rechts vor links“ auch an einer Einmündung (T-Kreuzung) ohne Verkehrszeichen?",
+    "explanation": "§ 8 Abs. 1 StVO gilt für Kreuzungen und Einmündungen gleichermaßen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 8 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ja, auch an Einmündungen hat Vorfahrt, wer von rechts kommt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nein, an Einmündungen hat immer die durchgehende Straße Vorfahrt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nur, wenn die einmündende Straße asphaltiert ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-004",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.rechts_vor_links"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie kommen aus einem Feldweg und wollen in eine Straße einbiegen. Was gilt?",
+    "explanation": "§ 8 Abs. 1 StVO: Wer aus einem Feld- oder Waldweg auf eine andere Straße kommt, hat keine Vorfahrt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 8 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich muss allen auf der Straße die Vorfahrt lassen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Rechts vor links gilt auch für mich",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich habe Vorfahrt, wenn ich von rechts komme",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-005",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.einfahren_p10"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Sie fahren aus einer Grundstücksausfahrt oder von einem Parkplatz auf die Straße. Was gilt?",
+    "explanation": "§ 10 StVO: Wer aus einem Grundstück, einem Parkplatz, einem verkehrsberuhigten Bereich oder über einen abgesenkten Bordstein einfährt, muss die Gefährdung anderer ausschließen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 10"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich muss mich so verhalten, dass eine Gefährdung anderer ausgeschlossen ist",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich muss auch Fußgänger auf dem Gehweg durchgehen lassen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Rechts vor links gilt, wenn ich von rechts komme",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-006",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.einfahren_p10"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie verlassen einen verkehrsberuhigten Bereich. Wer hat Vorrang?",
+    "explanation": "§ 10 StVO: Beim Ausfahren aus einem verkehrsberuhigten Bereich ist eine Gefährdung anderer auszuschließen. Rechts vor links gilt nicht.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 10"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Verkehr auf der Straße, auf die ich einfahre",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich, wenn ich von rechts komme",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Wer zuerst da war",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-007",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.zeichen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z205"
+    },
+    "explanation": "Zeichen 205: Vorfahrt gewähren. Ein vollständiges Anhalten ist nur nötig, wenn Verkehr auf der Vorfahrtstraße kommt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 205"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vorfahrt gewähren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich darf nur weiterfahren, wenn ich den Verkehr auf der Vorfahrtstraße nicht gefährde oder behindere",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich muss in jedem Fall anhalten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-008",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.zeichen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Was müssen Sie an diesem Zeichen tun?",
+    "media": {
+      "kind": "sign",
+      "code": "z206"
+    },
+    "explanation": "Zeichen 206: Halt. Vorfahrt gewähren. Angehalten wird an der Haltlinie, fehlt sie, dort, wo die Straße eingesehen werden kann.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 206"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anhalten, auch wenn die Straße frei ist",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Vorfahrt gewähren",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Nur anhalten, wenn Verkehr kommt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-009",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.zeichen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z301"
+    },
+    "explanation": "Zeichen 301: Vorfahrt an der nächsten Kreuzung oder Einmündung. Danach gelten wieder die allgemeinen Regeln.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 301"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich habe an der nächsten Kreuzung oder Einmündung Vorfahrt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich habe ab hier auf der ganzen Straße Vorfahrt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich muss an der nächsten Kreuzung Vorfahrt gewähren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-010",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.zeichen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z306"
+    },
+    "explanation": "Zeichen 306: Vorfahrtstraße. Sie gilt bis Zeichen 307 oder bis eine Ampel oder ein anderes Vorfahrtszeichen sie unterbricht.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 306"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 307"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich befinde mich auf einer Vorfahrtstraße",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich habe an den folgenden Kreuzungen Vorfahrt, bis ein anderes Zeichen etwas anderes regelt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "An der nächsten Kreuzung gilt rechts vor links",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-011",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.zeichen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z307"
+    },
+    "explanation": "Zeichen 307: Ende der Vorfahrtstraße. Danach gelten wieder die allgemeinen Vorfahrtregeln, wenn nichts anderes beschildert ist.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 307"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Vorfahrtstraße endet",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich habe ab hier immer Vorfahrt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ab hier gilt ein Überholverbot",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-012",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.zeichen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Sie fahren auf einer Vorfahrtstraße, die nach links abknickt, und folgen ihr. Was müssen Sie tun?",
+    "explanation": "Wer dem Verlauf einer abknickenden Vorfahrtstraße folgt, muss die Richtungsänderung anzeigen (Zusatzzeichen zu Zeichen 306).",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 306"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Den Fahrtrichtungsanzeiger nach links setzen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Auf Fußgänger achten, die die Straße überqueren",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Nicht blinken, weil ich der Straße nur folge",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-013",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.abbiegen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie wollen links abbiegen, ein entgegenkommendes Fahrzeug fährt geradeaus. Wer muss warten?",
+    "explanation": "§ 9 Abs. 3 StVO: Wer abbiegen will, muss entgegenkommende Fahrzeuge durchfahren lassen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich muss das entgegenkommende Fahrzeug durchfahren lassen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das entgegenkommende Fahrzeug muss warten",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Wer zuerst die Kreuzung erreicht, darf fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-014",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.abbiegen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Sie wollen rechts abbiegen. Neben Ihnen fährt auf einem Radweg ein Radfahrer geradeaus. Was gilt?",
+    "explanation": "§ 9 Abs. 3 StVO: Abbiegende müssen Radfahrende auf oder neben der Fahrbahn in gleicher Richtung durchfahren lassen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Radfahrer hat Vorrang",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich muss vor dem Abbiegen in den Spiegel und über die Schulter schauen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich habe Vorrang, weil ich auf der Fahrbahn fahre",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-015",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.abbiegen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie biegen rechts ab. Fußgänger überqueren die Straße, in die Sie einbiegen. Was müssen Sie tun?",
+    "explanation": "§ 9 Abs. 3 StVO: Auf zu Fuß Gehende ist beim Abbiegen besondere Rücksicht zu nehmen; wenn nötig, muss gewartet werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Besondere Rücksicht nehmen und wenn nötig warten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Hupen, damit sie schneller gehen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Zwischen den Fußgängern durchfahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-016",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.abbiegen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie wollen links abbiegen. In gleicher Richtung neben Ihnen fährt eine Straßenbahn. Was gilt?",
+    "explanation": "§ 9 Abs. 3 StVO: Schienenfahrzeuge in gleicher Richtung müssen Abbiegende durchfahren lassen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich muss die Straßenbahn durchfahren lassen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Die Straßenbahn muss warten, weil ich zuerst abbiege",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich darf vor der Straßenbahn abbiegen, wenn ich blinke",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-017",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.polizei_ampel"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "An einer Kreuzung regelt ein Polizeibeamter den Verkehr, obwohl die Ampel in Betrieb ist. Wonach richten Sie sich?",
+    "explanation": "§ 36 und § 37 StVO: Weisungen von Polizeibeamten gehen allen anderen Anordnungen und Regeln vor. Danach folgen Ampeln, dann Verkehrszeichen, dann die allgemeinen Regeln.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 37"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nach den Zeichen des Polizeibeamten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nach der Ampel",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nach den Vorfahrtschildern",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-018",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.polizei_ampel"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Ein Polizeibeamter zeigt Ihnen die Brust oder den Rücken. Was bedeutet das?",
+    "explanation": "§ 36 StVO: Wer dem Beamten frontal oder vom Rücken her gegenübersteht, muss halten. Wer ihn seitlich sieht, darf fahren.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 36"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Halt, so wie bei Rot",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Freie Fahrt, so wie bei Grün",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Achtung, so wie bei Gelb",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-019",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.polizei_ampel"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Ein Polizeibeamter hebt einen Arm senkrecht nach oben. Was bedeutet das?",
+    "explanation": "§ 36 Abs. 2 StVO: Das Hochheben eines Arms bedeutet „Vor der Kreuzung auf das nächste Zeichen warten“. Wer schon in der Kreuzung ist, fährt weiter.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 36 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vor der Kreuzung auf das nächste Zeichen warten, wie bei Gelb",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Alle dürfen weiterfahren",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nur Linksabbieger dürfen fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-020",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.polizei_ampel"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "An einer Kreuzung ist die Ampel ausgefallen. Was gilt?",
+    "explanation": "Ist eine Lichtzeichenanlage aus oder blinkt nur gelb, gelten die Vorfahrtszeichen. Gibt es keine, gilt § 8 Abs. 1 StVO: rechts vor links.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 8 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die dort aufgestellten Verkehrszeichen regeln die Vorfahrt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Sind keine Zeichen vorhanden, gilt rechts vor links",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Wer auf der breiteren Straße fährt, hat Vorfahrt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-021",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.polizei_ampel"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "An der Ampel leuchtet Rot. Rechts daneben ist dieses Schild angebracht. Was gilt?",
+    "media": {
+      "kind": "sign",
+      "code": "z720"
+    },
+    "explanation": "Grünpfeil (Zeichen 720, § 37 Abs. 2 StVO): Erst anhalten, dann rechts abbiegen, nur aus dem rechten Fahrstreifen. Fußgänger und Fahrzeuge der freigegebenen Richtungen dürfen weder behindert noch gefährdet werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 37 Abs. 2"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 720"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich darf nach dem Anhalten rechts abbiegen, wenn eine Behinderung oder Gefährdung anderer ausgeschlossen ist",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich muss vorher an der Haltlinie anhalten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich darf ohne anzuhalten rechts abbiegen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-022",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.kreisverkehr"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Was gilt für Fahrzeuge im Kreisverkehr, der mit „Kreisverkehr“ (Zeichen 215) und „Vorfahrt gewähren“ (Zeichen 205) beschildert ist?",
+    "explanation": "§ 9a StVO: Im Kreisverkehr ist das Halten auf der Kreisfahrbahn verboten, das Blinken beim Einfahren unzulässig und beim Ausfahren Pflicht.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Verkehr auf der Kreisfahrbahn hat Vorfahrt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Beim Hineinfahren wird nicht geblinkt, beim Hinausfahren muss geblinkt werden",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Auf der Kreisfahrbahn darf gehalten werden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-023",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.bahnuebergang"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z201"
+    },
+    "explanation": "Zeichen 201 (Andreaskreuz): Bahnübergang. Schienenfahrzeuge haben Vorrang (§ 19 StVO). Man muss sich mit mäßiger Geschwindigkeit nähern.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 19"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 201"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Schienenfahrzeuge haben Vorrang",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich muss vor dem Zeichen warten, wenn ein Schienenfahrzeug naht",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich darf vor dem Bahnübergang noch schnell überholen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-024",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.bahnuebergang"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "An einem Bahnübergang blinkt rotes Licht, die Schranken sind noch offen. Was tun Sie?",
+    "explanation": "§ 19 Abs. 2 StVO: Bei rotem Blinklicht oder gelbem/rotem Lichtzeichen, bei sich senkenden oder geschlossenen Schranken muss gewartet werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 19 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vor dem Andreaskreuz bzw. der Haltlinie warten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Schnell über die Gleise fahren, bevor die Schranken schließen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nur anhalten, wenn ein Zug zu sehen ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-025",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.bahnuebergang"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Welche Bedeutung haben die Baken vor einem Bahnübergang mit drei Streifen?",
+    "explanation": "Baken (Zeichen 156 bis 162): drei Streifen etwa 240 m, zwei Streifen etwa 160 m, ein Streifen etwa 80 m vor dem Bahnübergang.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 156"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Bahnübergang ist noch etwa 240 m entfernt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Bahnübergang ist noch etwa 80 m entfernt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Der Bahnübergang hat drei Gleise",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-026",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.engstellen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Rechts vor Ihnen liegt ein Hindernis auf Ihrer Fahrbahnseite, Gegenverkehr kommt. Wer muss warten?",
+    "explanation": "§ 6 StVO: Wer an einer Fahrbahnverengung, einem Hindernis oder einem haltenden Fahrzeug links vorbeifahren will, muss entgegenkommende Fahrzeuge durchfahren lassen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 6"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich, weil das Hindernis auf meiner Seite liegt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Gegenverkehr",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Wer zuerst Lichthupe gibt, darf fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-027",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.engstellen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Eine Engstelle ist mit „Dem Gegenverkehr Vorrang gewähren“ (Zeichen 208, rund mit rotem Rand) beschildert. Was gilt für Sie?",
+    "explanation": "Zeichen 208: Dem Gegenverkehr Vorrang gewähren. Das Gegenstück ist Zeichen 308 (blau, rechteckig): Vorrang vor dem Gegenverkehr.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 208"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 308"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich muss entgegenkommende Fahrzeuge durchfahren lassen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich habe Vorrang vor dem Gegenverkehr",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich darf die Engstelle nicht befahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-028",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.engstellen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie sehen an einer Engstelle ein blaues rechteckiges Schild „Vorrang vor dem Gegenverkehr“ (Zeichen 308). Was gilt?",
+    "explanation": "Zeichen 308 gibt Vorrang an der Engstelle. Der Vorrang darf nicht erzwungen werden, wenn der Gegenverkehr ihn missachtet.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 308"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich habe Vorrang, muss aber trotzdem bremsbereit bleiben",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich muss den Gegenverkehr durchfahren lassen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich muss anhalten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-029",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.einfahren_p10"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Sie fahren über einen abgesenkten Bordstein auf die Fahrbahn. Was gilt?",
+    "explanation": "§ 10 StVO: Wer über einen abgesenkten Bordstein einfährt, muss eine Gefährdung anderer ausschließen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 10"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich muss alle anderen vorlassen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Rechts vor links gilt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Der Verkehr auf der Fahrbahn muss mich einfahren lassen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-030",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.abbiegen"
+    ],
+    "part": "grundstoff",
+    "points": 5,
+    "difficulty": 2,
+    "stem": "Auf einer Vorfahrtstraße kommt Ihnen ein Fahrzeug entgegen, das links abbiegen will. Sie fahren geradeaus. Was gilt?",
+    "explanation": "§ 9 Abs. 3 StVO: Wer abbiegt, muss den Gegenverkehr durchfahren lassen, auch auf der Vorfahrtstraße.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich darf zuerst fahren, der Linksabbieger muss warten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Linksabbieger darf zuerst fahren, weil er auch auf der Vorfahrtstraße ist",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Wir müssen uns verständigen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-031",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.rechts_vor_links"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wie verhalten Sie sich an dieser Kreuzung?",
+    "media": {
+      "kind": "scene",
+      "description": "Kreuzung ohne Verkehrszeichen und ohne Ampel. Sie fahren geradeaus. Von rechts nähert sich ein Radfahrer, von links ein Pkw. Beide wollen ebenfalls geradeaus fahren."
+    },
+    "explanation": "Ohne Zeichen gilt rechts vor links (§ 8 Abs. 1 StVO), auch gegenüber Radfahrenden. Der Radfahrer kommt von rechts und hat Vorfahrt, der Pkw kommt von links und muss Sie fahren lassen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 8 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich muss den Radfahrer durchfahren lassen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Pkw von links muss mich durchfahren lassen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich darf vor dem Radfahrer fahren, weil Radfahrer an Kreuzungen warten müssen",
+        "correct": false
+      },
+      {
+        "id": "d",
+        "text": "Der Pkw von links darf vor mir fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "VOR-032",
+    "rev": 1,
+    "topic": "vor",
+    "objectives": [
+      "vor.abbiegen",
+      "vor.zeichen"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "In welcher Reihenfolge dürfen die Beteiligten fahren?",
+    "media": {
+      "kind": "scene",
+      "description": "Sie fahren auf einer Vorfahrtstraße geradeaus auf eine Einmündung zu. Ein entgegenkommender Pkw will nach links in die Seitenstraße abbiegen. In dieser Seitenstraße wartet ein Radfahrer an einem Zeichen „Vorfahrt gewähren“."
+    },
+    "explanation": "Wer links abbiegt, muss entgegenkommende Fahrzeuge durchfahren lassen (§ 9 Abs. 3 StVO). Wer an „Vorfahrt gewähren“ wartet, muss allen Fahrzeugen auf der Vorfahrtstraße Vorfahrt lassen, auch den abbiegenden (§ 8 StVO, Zeichen 205). Reihenfolge: Sie, dann der Linksabbieger, dann der Radfahrer.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 9 Abs. 3"
+      },
+      {
+        "law": "StVO",
+        "ref": "§ 8"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 205"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich fahre zuerst",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Radfahrer muss auch den Linksabbieger vorlassen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Der Linksabbieger fährt zuerst, weil er schon in der Einmündung steht",
+        "correct": false
+      },
+      {
+        "id": "d",
+        "text": "Der Radfahrer fährt zuerst, weil Radfahrer Vorrang haben",
+        "correct": false
+      }
+    ]
+  }
+]

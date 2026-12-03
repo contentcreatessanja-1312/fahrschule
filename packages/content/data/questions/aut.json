@@ -1,0 +1,813 @@
+[
+  {
+    "id": "AUT-001",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.tempolimits"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie schnell darf ein Pkw innerhalb geschlossener Ortschaften höchstens fahren, wenn nichts anderes angeordnet ist?",
+    "explanation": "§ 3 Abs. 3 Nr. 1 StVO: innerorts 50 km/h für alle Kraftfahrzeuge.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 3 Nr. 1"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 50,
+      "unit": "km/h"
+    }
+  },
+  {
+    "id": "AUT-002",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.tempolimits"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie schnell darf ein Pkw außerhalb geschlossener Ortschaften (nicht Autobahn) höchstens fahren, wenn nichts anderes angeordnet ist?",
+    "explanation": "§ 3 Abs. 3 Nr. 2c StVO: außerorts 100 km/h für Pkw. Auf Autobahnen gibt es keine allgemeine Höchstgeschwindigkeit, nur die Richtgeschwindigkeit 130 km/h.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 3 Nr. 2c"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 100,
+      "unit": "km/h"
+    }
+  },
+  {
+    "id": "AUT-003",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.tempolimits"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie hoch ist die Autobahn-Richtgeschwindigkeit?",
+    "explanation": "Autobahn-Richtgeschwindigkeits-Verordnung: 130 km/h. Wer schneller fährt, kann bei einem Unfall mithaften, auch ohne Verschulden.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 130,
+      "unit": "km/h"
+    }
+  },
+  {
+    "id": "AUT-004",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.tempolimits"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie schnell darf ein Pkw mit Anhänger außerorts höchstens fahren, wenn keine Tempo-100-Zulassung vorliegt?",
+    "explanation": "§ 3 Abs. 3 StVO: Pkw mit Anhänger höchstens 80 km/h. Mit Tempo-100-Plakette auf Autobahnen und Kraftfahrstraßen bis 100 km/h.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 3"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 80,
+      "unit": "km/h"
+    }
+  },
+  {
+    "id": "AUT-005",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.tempolimits"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie schnell dürfen Sie mit Schneeketten höchstens fahren?",
+    "explanation": "§ 3 Abs. 4 StVO: Mit Schneeketten höchstens 50 km/h, auch wenn mehr erlaubt wäre.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 4"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 50,
+      "unit": "km/h"
+    }
+  },
+  {
+    "id": "AUT-006",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.autobahn_regeln"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Welche bauartbedingte Höchstgeschwindigkeit muss ein Kraftfahrzeug überschreiten, damit es die Autobahn benutzen darf?",
+    "explanation": "§ 18 Abs. 1 StVO: Autobahnen und Kraftfahrstraßen dürfen nur mit Kraftfahrzeugen befahren werden, deren bauartbedingte Höchstgeschwindigkeit mehr als 60 km/h beträgt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 18 Abs. 1"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 60,
+      "unit": "km/h"
+    }
+  },
+  {
+    "id": "AUT-007",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.autobahn_regeln"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wie fahren Sie richtig auf die Autobahn auf?",
+    "explanation": "§ 18 Abs. 3 StVO: Der Verkehr auf der durchgehenden Fahrbahn hat Vorfahrt. Wer zu langsam einfährt, gefährdet sich und andere.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 18 Abs. 3"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Auf dem Beschleunigungsstreifen zügig auf die Geschwindigkeit des fließenden Verkehrs beschleunigen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Verkehr auf der Autobahn hat Vorfahrt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Am Ende des Beschleunigungsstreifens anhalten und auf eine Lücke warten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-008",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.autobahn_regeln"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was ist auf Autobahnen verboten?",
+    "explanation": "§ 18 Abs. 7 und 8 StVO: Wenden, Rückwärtsfahren und Halten sind auf Autobahnen verboten. Seitenstreifen sind nur für Pannen und Notfälle da.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wenden und Rückwärtsfahren, auch in Ein- und Ausfahrten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Halten, auch auf Seitenstreifen, außer im Notfall",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Fahren mit 100 km/h auf dem rechten Fahrstreifen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-009",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.autobahn_regeln"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Sie haben die Autobahnausfahrt verpasst. Was tun Sie?",
+    "explanation": "Rückwärtsfahren und Wenden sind auf der Autobahn verboten und lebensgefährlich.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bis zur nächsten Ausfahrt weiterfahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Auf dem Seitenstreifen zurücksetzen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Über den Mittelstreifen wenden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-010",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.panne_stau"
+    ],
+    "part": "zusatz_b",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Ihr Fahrzeug bleibt mit einer Panne auf der Autobahn liegen. Was tun Sie?",
+    "explanation": "§ 15 StVO: liegengebliebene Fahrzeuge sind abzusichern. Auf der Autobahn ist der Platz hinter der Schutzplanke der sicherste Ort.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 15"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Warnblinklicht einschalten und das Fahrzeug möglichst auf dem Seitenstreifen abstellen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Warnweste anziehen und mit allen Insassen hinter die Schutzplanke gehen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Das Warndreieck in ausreichender Entfernung, etwa 200 m, aufstellen",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Im Fahrzeug sitzen bleiben und auf Hilfe warten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-011",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.autobahn_regeln"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Wann dürfen Sie auf der Autobahn rechts schneller fahren als links?",
+    "explanation": "§ 7 Abs. 2a StVO: Rechts darf an einer stehenden oder langsam fahrenden Schlange auf dem linken Fahrstreifen nur geringfügig schneller und mit äußerster Vorsicht vorbeigefahren werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 7 Abs. 2a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wenn links eine Fahrzeugschlange steht oder langsam fährt, mit nur geringfügig höherer Geschwindigkeit und äußerster Vorsicht",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Immer, wenn rechts frei ist",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Wenn der linke Fahrer zu langsam ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-012",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.autobahn_regeln"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Sie haben auf der Autobahn einen Lkw überholt. Was gilt?",
+    "explanation": "Auch auf der Autobahn gilt das Rechtsfahrgebot (§ 2 Abs. 2 StVO). Beim Wiedereinordnen darf der Überholte nicht behindert werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 2 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich muss mich wieder rechts einordnen, sobald es mit ausreichendem Abstand möglich ist",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich darf auf dem linken Fahrstreifen bleiben, solange ich die Richtgeschwindigkeit fahre",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich muss sofort scharf nach rechts ziehen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-013",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.abstand_ueberholen"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Sie fahren außerorts 120 km/h. Welchen Sicherheitsabstand in Metern sollten Sie nach der Faustregel „halber Tacho“ mindestens halten?",
+    "explanation": "Halber Tacho: 120 km/h ÷ 2 = 60 m. Das entspricht etwa einem Zeitabstand von knapp 2 Sekunden.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 60,
+      "unit": "m"
+    }
+  },
+  {
+    "id": "AUT-014",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.panne_stau"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie nähern sich auf der Autobahn einem Stauende. Was ist richtig?",
+    "explanation": "§ 16 Abs. 2 StVO erlaubt Warnblinklicht, um auf einen Stau oder eine Gefahr hinzuweisen. Auffahrunfälle am Stauende sind besonders schwer.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 16 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rechtzeitig Geschwindigkeit verringern",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Warnblinklicht einschalten, um Nachfolgende zu warnen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Bis zuletzt auf dem Fahrstreifen mit der schnellsten Kolonne bleiben",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-015",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.panne_stau"
+    ],
+    "part": "zusatz_b",
+    "points": 5,
+    "difficulty": 3,
+    "stem": "Im Radio wird ein Falschfahrer auf Ihrem Autobahnabschnitt gemeldet. Wie verhalten Sie sich?",
+    "explanation": "Falschfahrer sind meist auf dem aus ihrer Sicht rechten, also Ihrem linken Fahrstreifen unterwegs.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geschwindigkeit verringern und äußerst rechts fahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nicht überholen und Abstand zum Vordermann vergrößern",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Auf den linken Fahrstreifen wechseln",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-016",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.landstrasse_besonderes"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Worauf müssen Sie bei starkem Seitenwind achten?",
+    "explanation": "Seitenwind kann das Fahrzeug plötzlich versetzen, besonders mit Dachbox oder Anhänger.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Besonders an Brücken, Waldschneisen und beim Überholen von Lkw mit Windstößen rechnen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Geschwindigkeit verringern und das Lenkrad fest halten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Schneller fahren, damit der Wind weniger Angriffsfläche hat",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-017",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.landstrasse_besonderes"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Sie verlassen nach langer schneller Fahrt die Autobahn. Was ist zu beachten?",
+    "explanation": "Nach längerer schneller Fahrt gewöhnt man sich an das Tempo. 80 km/h fühlen sich dann langsam an.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich schätze meine Geschwindigkeit leicht zu niedrig ein und sollte auf den Tacho schauen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich kann nach der Ausfahrt sofort wieder beschleunigen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Der Verzögerungsstreifen ist zum Beschleunigen da",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-018",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.autobahn_regeln"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie fahren Sie von der Autobahn ab?",
+    "explanation": "Der Verzögerungsstreifen ist zum Abbremsen da, damit der durchgehende Verkehr nicht behindert wird.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rechtzeitig blinken und auf den Verzögerungsstreifen wechseln",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Erst auf dem Verzögerungsstreifen deutlich abbremsen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Auf dem rechten Hauptfahrstreifen stark abbremsen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-019",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.autobahn_regeln"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was gilt auf einer Kraftfahrstraße (Zeichen 331.1)?",
+    "explanation": "§ 18 StVO gilt für Autobahnen und Kraftfahrstraßen. Auf Kraftfahrstraßen ist schon das Halten auf der Fahrbahn und den Seitenstreifen verboten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 18"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Halten ist verboten, auch auf Seitenstreifen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nur Kraftfahrzeuge mit mehr als 60 km/h bauartbedingter Höchstgeschwindigkeit dürfen sie benutzen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Fußgänger und Radfahrer dürfen sie am Rand benutzen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-020",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.abstand_ueberholen"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie wollen auf einer Landstraße überholen. Was ist zu beachten?",
+    "explanation": "Beim Überholen mit 100 km/h gegen ein Fahrzeug mit 80 km/h braucht man mehrere hundert Meter freie Sicht. Die Höchstgeschwindigkeit gilt auch beim Überholen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich brauche eine deutlich längere freie Strecke, als es scheint, weil der Gegenverkehr auch fährt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich muss den Überholvorgang abbrechen, wenn ich unsicher bin",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich darf dabei die zulässige Höchstgeschwindigkeit überschreiten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-021",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.landstrasse_besonderes"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie fahren auf einer Landstraße in eine unübersichtliche Kurve. Womit müssen Sie rechnen?",
+    "explanation": "Sichtfahrgebot: In unübersichtlichen Kurven nur so schnell, dass man innerhalb der übersehbaren Strecke halten kann.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mit Hindernissen oder langsamen Fahrzeugen hinter der Kurve",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mit Gegenverkehr, der die Kurve schneidet",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Mit freier Fahrbahn, weil das Schild keine Gefahr anzeigt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-022",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.landstrasse_besonderes"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Auf der Autobahn wird ein Fahrstreifen durch Baustellenbaken verengt. Was ist richtig?",
+    "explanation": "In Baustellen sind die Fahrstreifen schmaler. Versetztes Fahren verringert das Risiko seitlicher Berührungen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die angeordnete Geschwindigkeit genau einhalten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Neben breiten Fahrzeugen nicht gleichauf fahren, besser versetzt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Auf der Baustellenspur schnell überholen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-023",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.landstrasse_besonderes"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Sie fahren durch einen Tunnel. Was gilt?",
+    "explanation": "Zeichen 327 (Tunnel): Abblendlicht ist Pflicht, auch am Tag, und Wenden ist verboten. Bei einer Panne Warnblinklicht einschalten, Motor aus und die Notrufeinrichtungen nutzen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 327"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abblendlicht einschalten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Wenden ist verboten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Im Tunnel darf ich mit Fernlicht fahren, wenn kein Gegenverkehr kommt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "AUT-024",
+    "rev": 1,
+    "topic": "aut",
+    "objectives": [
+      "aut.panne_stau"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was ist richtig?",
+    "media": {
+      "kind": "scene",
+      "description": "Autobahn mit drei Fahrstreifen je Richtung. Der Verkehr stockt und fährt nur noch Schrittgeschwindigkeit. Ihr Auto ist auf dem mittleren Fahrstreifen. Noch ist kein Blaulicht zu sehen."
+    },
+    "explanation": "Sobald der Verkehr auf Autobahnen oder Außerortsstraßen mit mindestens zwei Fahrstreifen je Richtung stockt (Schrittgeschwindigkeit oder Stillstand), ist eine Rettungsgasse zu bilden: zwischen dem äußerst linken und dem rechts daneben liegenden Fahrstreifen (§ 11 Abs. 2 StVO). Wer in der Mitte fährt, weicht nach rechts aus. Der Seitenstreifen bleibt frei.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 11 Abs. 2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich weiche nach rechts aus, denn die Gasse entsteht zwischen dem linken und dem mittleren Fahrstreifen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Die Rettungsgasse muss jetzt schon gebildet werden, nicht erst bei Blaulicht",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich weiche nach links aus",
+        "correct": false
+      },
+      {
+        "id": "d",
+        "text": "Ich fahre auf den Seitenstreifen",
+        "correct": false
+      }
+    ]
+  }
+]

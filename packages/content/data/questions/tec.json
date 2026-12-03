@@ -1,0 +1,803 @@
+[
+  {
+    "id": "TEC-001",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.reifen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie groß muss die Profiltiefe von Pkw-Reifen gesetzlich mindestens sein?",
+    "explanation": "§ 36 StVZO: Mindestens 1,6 mm im gesamten Hauptprofil. Empfohlen werden für Sommerreifen etwa 3 mm, für Winterreifen etwa 4 mm.",
+    "sources": [
+      {
+        "law": "StVZO",
+        "ref": "§ 36"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 1.6,
+      "unit": "mm"
+    }
+  },
+  {
+    "id": "TEC-002",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.reifen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wann müssen Sie Reifen mit Alpine-Symbol (Bergpiktogramm mit Schneeflocke) verwenden?",
+    "explanation": "§ 2 Abs. 3a StVO: situative Winterreifenpflicht. Seit Oktober 2024 erfüllen reine M+S-Reifen die Pflicht nicht mehr, nur noch Reifen mit Alpine-Symbol.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 2 Abs. 3a"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bei Glatteis, Schneeglätte, Schneematsch, Eis- oder Reifglätte",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nur von Oktober bis Ostern, unabhängig vom Wetter",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nur auf Autobahnen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-003",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.reifen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wann sollte der Reifendruck geprüft werden?",
+    "explanation": "Warme Reifen zeigen einen höheren Druck. Bei voller Beladung ist der Druck nach Herstellerangabe zu erhöhen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bei kalten Reifen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Regelmäßig, etwa alle zwei Wochen und vor langen Fahrten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Nur bei der Hauptuntersuchung",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-004",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.bremsen_fahrwerk"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was kann passieren, wenn die Bremsflüssigkeit zu alt ist?",
+    "explanation": "Bremsflüssigkeit zieht Wasser an (hygroskopisch). Deshalb wird sie nach Herstellerangabe gewechselt, meist alle zwei Jahre.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sie hat Wasser aufgenommen, ihr Siedepunkt sinkt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Bei starker Beanspruchung können Dampfblasen entstehen und die Bremse versagt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Bremse wird schärfer",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-005",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.bremsen_fahrwerk"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Der Bremsflüssigkeitsstand ist gesunken. Was kann die Ursache sein?",
+    "explanation": "Mit abnehmenden Belägen sinkt der Stand leicht. Sinkt er deutlich oder schnell, muss die Anlage sofort geprüft werden.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abgenutzte Bremsbeläge",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Eine Undichtigkeit in der Bremsanlage",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Zu niedriger Reifendruck",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-006",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.bremsen_fahrwerk"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was bewirkt ein Antiblockiersystem (ABS) bei einer Vollbremsung?",
+    "explanation": "ABS verhindert das Blockieren der Räder. Der Bremsweg wird dadurch nicht in jedem Fall kürzer, auf Schnee oder Schotter kann er sogar länger sein.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Das Fahrzeug bleibt lenkbar",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Bremsweg wird immer kürzer",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Man kann schneller durch Kurven fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-007",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.bremsen_fahrwerk"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was müssen Sie bei einer Notbremsung mit ABS tun?",
+    "explanation": "Mit ABS kräftig und dauerhaft bremsen. Das Pulsieren des Pedals ist normal.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Voll auf das Bremspedal treten und es durchgetreten halten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Wenn nötig um das Hindernis herumlenken",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Das Pedal stotternd treten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-008",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.bremsen_fahrwerk"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was kann ein elektronisches Stabilitätsprogramm (ESP) leisten?",
+    "explanation": "ESP bremst einzelne Räder gezielt ab. Bei zu hoher Geschwindigkeit kann es ein Schleudern nicht verhindern.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Es hilft, ein Schleudern innerhalb physikalischer Grenzen zu verhindern",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Es setzt die Fahrphysik außer Kraft",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Es ersetzt Winterreifen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-009",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.wartung_systeme"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wie prüfen Sie den Motorölstand richtig?",
+    "explanation": "Nur auf ebener Fläche und nach kurzer Wartezeit ist das Öl in die Ölwanne zurückgelaufen und der Stand aussagekräftig.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fahrzeug auf ebener Fläche, Motor aus, kurz warten, dann Peilstab ablesen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Bei laufendem Motor",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Direkt nach dem Abstellen am Hang",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-010",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.wartung_systeme"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 2,
+    "stem": "Während der Fahrt leuchtet die rote Öldruckkontrollleuchte auf. Was tun Sie?",
+    "explanation": "Ohne Öldruck wird der Motor nicht geschmiert. Weiterfahren kann ihn in kurzer Zeit zerstören.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sofort an geeigneter Stelle anhalten und den Motor abstellen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mit geringer Drehzahl bis nach Hause weiterfahren",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Die Leuchte ignorieren, sie zeigt nur den Ölwechselbedarf",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-011",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.wartung_systeme"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Während der Fahrt leuchtet die Batterie- bzw. Ladekontrollleuchte. Was bedeutet das?",
+    "explanation": "Ist der Keilriemen gerissen, können auch Wasserpumpe und Servolenkung ausfallen. Bald in einer Werkstatt prüfen lassen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Batterie wird nicht geladen, z. B. Lichtmaschine oder Keilriemen defekt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Die Batterie ist voll geladen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Der Tank ist fast leer",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-012",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.sitz_gurt"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wie muss die Kopfstütze eingestellt sein?",
+    "explanation": "Eine richtig eingestellte Kopfstütze schützt bei Auffahrunfällen vor Halswirbelverletzungen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ihre Oberkante etwa in Höhe des Scheitels, mindestens in Augenhöhe",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "So tief wie möglich, damit sie nicht stört",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Sie ist nur für Beifahrer wichtig",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-013",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.sitz_gurt"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie sitzen Sie richtig am Lenkrad?",
+    "explanation": "Zu dichtes Sitzen erhöht das Verletzungsrisiko durch den Airbag. Zu weites Sitzen erschwert Lenken und Bremsen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Arme sind leicht angewinkelt, wenn die Hände das Lenkrad oben halten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Die Pedale lassen sich mit leicht gebeugten Beinen voll durchtreten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Möglichst nah am Lenkrad, mit stark angewinkelten Armen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-014",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.sitz_gurt"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie wird der Sicherheitsgurt richtig angelegt?",
+    "explanation": "Ein locker oder verdreht anliegender Gurt kann bei einem Unfall schwere Verletzungen verursachen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Beckengurt verläuft möglichst tief über dem Becken",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Der Gurt darf nicht verdreht sein",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Der Schultergurt verläuft über den Hals",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-015",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.bremsen_fahrwerk"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was bewirken defekte Stoßdämpfer?",
+    "explanation": "Defekte Stoßdämpfer lassen die Räder springen. Sie verlieren dabei zeitweise den Kontakt zur Fahrbahn.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Bremsweg verlängert sich",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das Fahrzeug kann in Kurven leichter ausbrechen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Das Fahrzeug liegt ruhiger auf der Straße",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-016",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.wartung_systeme"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 1,
+    "stem": "In welchen Abständen muss ein Pkw zur Hauptuntersuchung (HU)?",
+    "explanation": "Für Pkw gilt nach Anlage VIII StVZO: erste HU nach drei Jahren, danach alle zwei Jahre.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Erstmals nach 36 Monaten, danach alle 24 Monate",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Jedes Jahr",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Alle fünf Jahre",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-017",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.licht_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wann sollten Sie die Leuchtweitenregulierung verstellen?",
+    "explanation": "Bei schwerer Beladung hinten zeigen die Scheinwerfer nach oben und blenden den Gegenverkehr.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Wenn das Fahrzeug hinten stark beladen ist",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Bei jedem Spurwechsel",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nur bei Nebel",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-018",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.wartung_systeme"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was ist bei der Benutzung von Fahrerassistenzsystemen richtig?",
+    "explanation": "Assistenzsysteme unterstützen nur. Sie haben Systemgrenzen, etwa bei schlechter Sicht, verschmutzten Sensoren oder fehlenden Markierungen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich bleibe als Fahrer voll verantwortlich",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich muss die Systeme jederzeit übersteuern können",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Mit Spurhalteassistent darf ich während der Fahrt Nachrichten lesen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-019",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.licht_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Die Windschutzscheibe beschlägt von innen. Was hilft am schnellsten?",
+    "explanation": "Die Klimaanlage entfeuchtet die Luft. Umluft verstärkt das Beschlagen, weil feuchte Innenluft im Fahrzeug bleibt.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gebläse auf die Scheibe richten und die Klimaanlage einschalten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mit der Hand freiwischen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Umluft einschalten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-020",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.licht_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Welche Vorteile hat die Beleuchtung mit Abblendlicht am Tag?",
+    "explanation": "Licht am Tag erhöht die Sichtbarkeit. Tagfahrlicht ersetzt das Abblendlicht aber nicht bei Dämmerung, Dunkelheit oder schlechter Sicht.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich werde von anderen früher gesehen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich sehe selbst bei Sonne deutlich besser",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ich darf dann schneller fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-021",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.licht_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was ist vor jeder Fahrt zu prüfen?",
+    "explanation": "Wer ein Fahrzeug führt, ist für seinen vorschriftsmäßigen Zustand verantwortlich (§ 23 StVO). Sicht und Licht sind vor jeder Fahrt zu prüfen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 23"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ob die Beleuchtung funktioniert",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ob die Scheiben frei und die Spiegel richtig eingestellt sind",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ob die Bremsflüssigkeit gewechselt werden muss",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "TEC-022",
+    "rev": 1,
+    "topic": "tec",
+    "objectives": [
+      "tec.licht_sicht"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was müssen Sie bei vereisten Scheiben im Winter tun?",
+    "explanation": "§ 23 Abs. 1 StVO: Die Sicht darf nicht beeinträchtigt sein. Auch Schnee auf dem Dach muss runter, er kann beim Bremsen auf die Scheibe rutschen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 23 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Alle Scheiben vor Fahrtantritt vollständig von Eis und Schnee befreien",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ein kleines Guckloch freikratzen genügt",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Losfahren, die Heizung taut die Scheiben unterwegs auf",
+        "correct": false
+      }
+    ]
+  }
+]

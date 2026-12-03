@@ -1,0 +1,65 @@
+[
+  {
+    "id": "gef",
+    "name": "Gefahrenlehre",
+    "part": "grundstoff",
+    "officialArea": "Gefahrenlehre",
+    "description": "Gefahren erkennen und vermeiden: Kinder, Zweiräder, Anhalteweg, Witterung, Nacht."
+  },
+  {
+    "id": "ver",
+    "name": "Verhalten im Verkehr",
+    "part": "grundstoff",
+    "officialArea": "Verhalten im Straßenverkehr",
+    "description": "Fahrstreifen, Halten und Parken, Abbiegen, Rücksicht, Verhalten bei Unfällen."
+  },
+  {
+    "id": "vor",
+    "name": "Vorfahrt und Vorrang",
+    "part": "grundstoff",
+    "officialArea": "Vorfahrt, Vorrang",
+    "description": "Rechts vor links, Vorfahrtzeichen, Abbiegen, Polizei, Kreisverkehr, Bahnübergänge."
+  },
+  {
+    "id": "zei",
+    "name": "Zeichen, Ampeln und Markierungen",
+    "part": "grundstoff",
+    "officialArea": "Verkehrszeichen",
+    "description": "Gefahr-, Vorschrift- und Richtzeichen, Lichtzeichen, Fahrbahnmarkierungen."
+  },
+  {
+    "id": "umw",
+    "name": "Umweltschutz",
+    "part": "grundstoff",
+    "officialArea": "Umweltschutz",
+    "description": "Sparsam und leise fahren, Umweltzonen, Entsorgung."
+  },
+  {
+    "id": "tec",
+    "name": "Technik und Sicherheit",
+    "part": "grundstoff",
+    "officialArea": "Technik",
+    "description": "Reifen, Bremsen, Wartung, Sitzposition, Licht und Sicht."
+  },
+  {
+    "id": "eig",
+    "name": "Eignung: Alkohol, Drogen, Probezeit",
+    "part": "grundstoff",
+    "officialArea": "Eignung und Befähigung von Kraftfahrern",
+    "description": "Alkohol, Drogen, Medikamente, Müdigkeit, Probezeit und Punkte."
+  },
+  {
+    "id": "aut",
+    "name": "Autobahn, Landstraße und Tempo",
+    "part": "zusatz_b",
+    "officialArea": "Zusatzstoff Klasse B",
+    "description": "Geschwindigkeiten, Autobahnregeln, Pannen, Stau und Rettungsgasse."
+  },
+  {
+    "id": "kla",
+    "name": "Klasse B: Fahrzeug, Ladung, Anhänger",
+    "part": "zusatz_b",
+    "officialArea": "Zusatzstoff Klasse B",
+    "description": "Fahrerlaubnis, Anhänger, Ladung, Abschleppen, Ausrüstung, Fahrphysik."
+  }
+]

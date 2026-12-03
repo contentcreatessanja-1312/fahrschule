@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "ZEI-001",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.gefahrzeichen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z101"
+    },
+    "explanation": "Zeichen 101 warnt vor einer Gefahrstelle. Gefahrzeichen stehen außerorts in der Regel 150 bis 250 m vor der Gefahr.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 101"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gefahrstelle",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ein Zusatzzeichen kann die Gefahr näher bezeichnen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ende aller Verbote",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-002",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.gefahrzeichen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was kündigt dieses Zeichen an?",
+    "media": {
+      "kind": "sign",
+      "code": "z131"
+    },
+    "explanation": "Zeichen 131: Lichtzeichenanlage. Es warnt vor einer Ampel, die man sonst zu spät sehen könnte.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 131"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eine Ampel (Lichtzeichenanlage)",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Eine Baustelle",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Einen Bahnübergang",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-003",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.tempo"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was gilt ab diesem Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z274"
+    },
+    "explanation": "Zeichen 274: Zulässige Höchstgeschwindigkeit. Sie ist eine Obergrenze. § 3 Abs. 1 StVO verlangt, die Geschwindigkeit den Umständen anzupassen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 1"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 274"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich darf höchstens 70 km/h fahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Bei schlechter Sicht oder Glätte kann eine geringere Geschwindigkeit geboten sein",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich muss mindestens 70 km/h fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-004",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.tempo"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z278"
+    },
+    "explanation": "Zeichen 278: Ende der zulässigen Höchstgeschwindigkeit. Danach gilt wieder das allgemeine Tempolimit, außerorts für Pkw 100 km/h.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 278"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Geschwindigkeitsbeschränkung auf 70 km/h endet",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich darf ab hier nicht mehr als 70 km/h fahren",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Die Mindestgeschwindigkeit endet",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-005",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.tempo"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z282"
+    },
+    "explanation": "Zeichen 282 hebt alle zuvor angeordneten Streckenverbote auf.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 282"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ende sämtlicher streckenbezogener Geschwindigkeitsbeschränkungen und Überholverbote",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ende der Autobahn",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Verbot für Fahrzeuge aller Art",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-006",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.verbote"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z250"
+    },
+    "explanation": "Zeichen 250: Verbot für Fahrzeuge aller Art. Krafträder und Fahrräder dürfen geschoben werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 250"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Verbot für Fahrzeuge aller Art",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Fahrräder dürfen geschoben werden",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Einfahrt nur für Anlieger erlaubt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-007",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.verbote"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z267"
+    },
+    "explanation": "Zeichen 267: Verbot der Einfahrt. Es steht oft am Ende einer Einbahnstraße.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 267"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Verbot der Einfahrt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Halteverbot",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Ende einer Einbahnstraße",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-008",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z283"
+    },
+    "explanation": "Zeichen 283: Absolutes Haltverbot auf der Fahrbahn. Es gilt nur auf der Straßenseite, auf der es steht.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 283"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Absolutes Haltverbot",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Auch kurzes Halten zum Ein- und Aussteigen ist verboten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Halten bis drei Minuten ist erlaubt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-009",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z286"
+    },
+    "explanation": "Zeichen 286: Auf der Fahrbahn nicht länger als drei Minuten halten, außer zum Ein- oder Aussteigen oder zum Be- und Entladen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 286"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eingeschränktes Haltverbot",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Halten bis zu drei Minuten ist erlaubt, Ein- und Aussteigen sowie Be- und Entladen auch länger",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Parken ist hier mit Parkscheibe erlaubt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-010",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 2,
+    "difficulty": 1,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z314"
+    },
+    "explanation": "Zeichen 314 erlaubt das Parken. Zusatzzeichen können es einschränken, etwa auf Pkw oder mit Parkscheibe.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 314"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Parken erlaubt (Parkplatz)",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Polizei",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Parkhaus voll",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-011",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.halten_parken"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Sie fahren außerorts auf einer Straße mit diesem Zeichen. Was ist hier verboten?",
+    "media": {
+      "kind": "sign",
+      "code": "z306"
+    },
+    "explanation": "Erläuterung zu Zeichen 306: Außerhalb geschlossener Ortschaften ist auf Vorfahrtstraßen das Parken auf der Fahrbahn verboten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 306"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Das Parken auf der Fahrbahn",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das Überholen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Das Fahren schneller als 70 km/h",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-012",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.tempo"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was gilt ab diesem Zeichen für einen Pkw, wenn kein anderes Tempolimit angeordnet ist?",
+    "media": {
+      "kind": "sign",
+      "code": "z310"
+    },
+    "explanation": "Zeichen 310 (Ortstafel, Vorderseite): Beginn der geschlossenen Ortschaft. Innerorts gilt 50 km/h (§ 3 Abs. 3 StVO).",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 3 Abs. 3"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 310"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Höchstgeschwindigkeit 50 km/h",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Höchstgeschwindigkeit 30 km/h",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Höchstgeschwindigkeit 70 km/h",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-013",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.tempo"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z311"
+    },
+    "explanation": "Zeichen 311: Ortstafel Rückseite. Außerorts gilt für Pkw 100 km/h, sofern kein anderes Tempolimit angeordnet ist.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 311"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ende der geschlossenen Ortschaft",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Für Pkw gilt danach, wenn nichts anderes angeordnet ist, höchstens 100 km/h",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Hier beginnt die Autobahn",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-014",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.tempo"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was gilt ab diesem Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z2741"
+    },
+    "explanation": "Zeichen 274.1: Beginn einer Tempo-30-Zone. Die Beschränkung gilt in der ganzen Zone bis Zeichen 274.2.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 274.1"
+      },
+      {
+        "law": "StVO",
+        "ref": "Zeichen 274.2"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Höchstgeschwindigkeit 30 km/h im gesamten Zonenbereich",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Es gilt bis zum Zeichen „Ende der Tempo-30-Zone“",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Es gilt nur bis zur nächsten Kreuzung",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-015",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.gebote_sonderwege"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z220"
+    },
+    "explanation": "Zeichen 220: Einbahnstraße. Radfahrer können durch Zusatzzeichen in Gegenrichtung zugelassen sein. Links halten und parken ist erlaubt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 220"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Einbahnstraße, ich darf nur in Pfeilrichtung fahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich darf hier auch links parken",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Vorgeschriebene Fahrtrichtung nur für Lkw",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-016",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.gebote_sonderwege"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z209"
+    },
+    "explanation": "Zeichen 209: Ich muss in Pfeilrichtung abbiegen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 209"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vorgeschriebene Fahrtrichtung rechts",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Rechts vorbei",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Empfohlene Umleitung",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-017",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.gebote_sonderwege"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z222"
+    },
+    "explanation": "Zeichen 222: Vorgeschriebene Vorbeifahrt rechts, etwa an einer Verkehrsinsel.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 222"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rechts vorbeifahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Rechts abbiegen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Rechts parken",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-018",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.verbote"
+    ],
+    "part": "grundstoff",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was gilt ab diesem Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z276"
+    },
+    "explanation": "Zeichen 276 verbietet das Überholen von mehrspurigen Kraftfahrzeugen und Krafträdern mit Beiwagen. Fahrräder und einspurige Krafträder dürfen überholt werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 276"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich darf mehrspurige Kraftfahrzeuge nicht überholen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Radfahrer und einspurige Motorräder darf ich überholen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ich darf überhaupt niemanden überholen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-019",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.gebote_sonderwege"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was bedeutet dieses Zeichen?",
+    "media": {
+      "kind": "sign",
+      "code": "z237"
+    },
+    "explanation": "Zeichen 237: Sonderweg für Radfahrer, benutzungspflichtig. Auch E-Scooter müssen Radwege benutzen. Für Pkw und andere Kraftfahrzeuge ist er verboten.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 237"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Radweg, Radfahrer müssen ihn benutzen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Pkw und andere Kraftfahrzeuge dürfen ihn nicht benutzen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Radfahrer dürfen hier nicht fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-020",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.ampel"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Die Ampel schaltet von Grün auf Gelb. Was müssen Sie tun?",
+    "media": {
+      "kind": "sign",
+      "code": "ampel-gelb"
+    },
+    "explanation": "§ 37 Abs. 2 StVO: Gelb ordnet an, vor der Kreuzung auf das nächste Zeichen zu warten. Wer nicht mehr gefahrlos halten kann, darf weiterfahren.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 37 Abs. 2"
+      },
+      {
+        "law": "StVO",
+        "ref": "§ 37"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vor der Kreuzung auf das nächste Zeichen warten, wenn ich noch sicher anhalten kann",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Beschleunigen, um noch bei Gelb durchzukommen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Sofort eine Vollbremsung machen, auch wenn ich nicht mehr gefahrlos halten kann",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-021",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.ampel"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Die Ampel zeigt Rot und Gelb zugleich. Was bedeutet das?",
+    "media": {
+      "kind": "sign",
+      "code": "ampel-rotgelb"
+    },
+    "explanation": "§ 37 Abs. 2 StVO: Rot und Gelb gleichzeitig kündigt Grün an. Losfahren ist erst bei Grün erlaubt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 37 Abs. 2"
+      },
+      {
+        "law": "StVO",
+        "ref": "§ 37"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gleich kommt Grün, ich darf aber noch nicht fahren",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich darf schon losfahren",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Die Ampel ist defekt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-022",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.markierungen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was bedeutet eine durchgezogene Linie in der Fahrbahnmitte (Fahrstreifenbegrenzung, Zeichen 295)?",
+    "explanation": "Zeichen 295 darf nicht überquert oder überfahren werden, auch nicht zum Linksabbiegen in ein Grundstück. Trennt sie den Gegenverkehr, darf nicht links von ihr gefahren werden.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 295"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sie darf nicht überfahren werden",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich darf nicht links von ihr fahren",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Sie darf überfahren werden, wenn kein Gegenverkehr kommt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-023",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.markierungen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Neben einer durchgezogenen Linie verläuft auf Ihrer Seite eine unterbrochene Linie (einseitige Fahrstreifenbegrenzung, Zeichen 296). Was gilt?",
+    "explanation": "Bei Zeichen 296 darf von der Seite der unterbrochenen Linie aus überfahren werden, von der Seite der durchgezogenen Linie nicht.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 296"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ich darf die Linien überfahren, wenn der Verkehr dadurch nicht gefährdet wird",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich darf die Linien nicht überfahren",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Nur der Gegenverkehr darf sie überfahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-024",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.markierungen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was bedeuten schraffierte Flächen mit durchgehender Umrandung auf der Fahrbahn (Sperrflächen, Zeichen 298)?",
+    "explanation": "Sperrflächen (Zeichen 298) dürfen nicht benutzt werden, also weder befahren noch zum Halten oder Parken genutzt.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 298"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sie dürfen nicht befahren werden",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Sie dürfen zum Parken genutzt werden",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Sie dürfen nur zum Überholen befahren werden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-025",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.markierungen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was bedeutet ein Pfeil auf der Fahrbahn, der in einen Nachbarfahrstreifen weist (Vorankündigungspfeil)?",
+    "explanation": "Vorankündigungspfeile (Zeichen 297.1) kündigen das Ende eines Fahrstreifens oder eine Fahrstreifenbegrenzung an.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 297.1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Fahrstreifen endet, ich soll den Fahrstreifen wechseln",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ich darf den Fahrstreifen nicht wechseln",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Überholverbot",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-026",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.gebote_sonderwege"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was gilt in einer Fußgängerzone (Zeichen 242.1)?",
+    "explanation": "Zeichen 242.1: Anderer als Fußgängerverkehr ist nur mit Zusatzzeichen erlaubt, dann mit Schrittgeschwindigkeit und ohne Gefährdung zu Fuß Gehender.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "Zeichen 242.1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fahrzeuge dürfen sie nur befahren, wenn ein Zusatzzeichen es erlaubt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Wenn die Benutzung erlaubt ist, nur mit Schrittgeschwindigkeit",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Fahrzeuge dürfen sie nachts frei befahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-027",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.markierungen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was gilt, wenn Verkehrszeichen und Fahrbahnmarkierungen sich widersprechen, etwa an einer Baustelle mit gelben Markierungen?",
+    "explanation": "§ 39 Abs. 5 StVO: Gelbe Markierungen (meist an Baustellen) heben die weißen Markierungen auf.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 39 Abs. 5"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gelbe Markierungen gehen weißen vor",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Weiße Markierungen gehen gelben vor",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Beide gelten gleichzeitig, ich wähle die günstigere",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "ZEI-028",
+    "rev": 1,
+    "topic": "zei",
+    "objectives": [
+      "zei.gefahrzeichen"
+    ],
+    "part": "grundstoff",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Wie weit ist ein Gefahrzeichen außerorts in der Regel vor der Gefahrstelle aufgestellt?",
+    "explanation": "Gefahrzeichen stehen außerorts in der Regel 150 bis 250 m vor der Gefahrstelle; ein abweichender Abstand wird durch Zusatzzeichen angegeben.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Etwa 150 bis 250 m",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Etwa 30 bis 50 m",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Direkt an der Gefahrstelle",
+        "correct": false
+      }
+    ]
+  }
+]

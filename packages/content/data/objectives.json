@@ -1,0 +1,277 @@
+[
+  {
+    "id": "gef.kinder_schwaechere",
+    "topic": "gef",
+    "title": "Kinder, ältere und eingeschränkte Menschen schützen"
+  },
+  {
+    "id": "gef.bus_haltestelle",
+    "topic": "gef",
+    "title": "Verhalten an Bussen und Haltestellen"
+  },
+  {
+    "id": "gef.zweirad",
+    "topic": "gef",
+    "title": "Radfahrende und motorisierte Zweiräder"
+  },
+  {
+    "id": "gef.anhalteweg",
+    "topic": "gef",
+    "title": "Reaktionsweg, Bremsweg, Anhalteweg und Abstand"
+  },
+  {
+    "id": "gef.geschwindigkeit_sicht",
+    "topic": "gef",
+    "title": "Geschwindigkeit an Sicht und Lage anpassen"
+  },
+  {
+    "id": "gef.witterung",
+    "topic": "gef",
+    "title": "Nässe, Glätte, Nebel und Wind"
+  },
+  {
+    "id": "gef.nacht_wild",
+    "topic": "gef",
+    "title": "Nachtfahrt, Blendung und Wildwechsel"
+  },
+  {
+    "id": "gef.ueberholen",
+    "topic": "gef",
+    "title": "Gefahren beim Überholen"
+  },
+  {
+    "id": "gef.sonderrechte",
+    "topic": "gef",
+    "title": "Einsatzfahrzeuge und Sonderrechte"
+  },
+  {
+    "id": "ver.fahrstreifen",
+    "topic": "ver",
+    "title": "Fahrstreifen benutzen und wechseln"
+  },
+  {
+    "id": "ver.halten_parken",
+    "topic": "ver",
+    "title": "Halten und Parken"
+  },
+  {
+    "id": "ver.fussgaenger_ruecksicht",
+    "topic": "ver",
+    "title": "Rücksicht auf Fußgänger und Fußgängerüberwege"
+  },
+  {
+    "id": "ver.abbiegen_anfahren",
+    "topic": "ver",
+    "title": "Abbiegen, Wenden und Anfahren"
+  },
+  {
+    "id": "ver.licht_signale",
+    "topic": "ver",
+    "title": "Beleuchtung und Signale"
+  },
+  {
+    "id": "ver.ablenkung_sicherung",
+    "topic": "ver",
+    "title": "Ablenkung, Handy und Sicherung von Personen"
+  },
+  {
+    "id": "ver.unfall_hilfe",
+    "topic": "ver",
+    "title": "Verhalten bei Unfällen und Erste Hilfe"
+  },
+  {
+    "id": "ver.sonderwege",
+    "topic": "ver",
+    "title": "Sonderwege, Fahrradstraßen und verkehrsberuhigte Bereiche"
+  },
+  {
+    "id": "vor.rechts_vor_links",
+    "topic": "vor",
+    "title": "Rechts vor links"
+  },
+  {
+    "id": "vor.einfahren_p10",
+    "topic": "vor",
+    "title": "Einfahren und Anfahren vom Fahrbahnrand"
+  },
+  {
+    "id": "vor.zeichen",
+    "topic": "vor",
+    "title": "Vorfahrtregelnde Zeichen"
+  },
+  {
+    "id": "vor.abbiegen",
+    "topic": "vor",
+    "title": "Vorrang beim Abbiegen und Gegenverkehr"
+  },
+  {
+    "id": "vor.polizei_ampel",
+    "topic": "vor",
+    "title": "Polizei, Ampeln und Rangfolge der Regeln"
+  },
+  {
+    "id": "vor.kreisverkehr",
+    "topic": "vor",
+    "title": "Kreisverkehr"
+  },
+  {
+    "id": "vor.bahnuebergang",
+    "topic": "vor",
+    "title": "Bahnübergänge"
+  },
+  {
+    "id": "vor.engstellen",
+    "topic": "vor",
+    "title": "Engstellen und Hindernisse"
+  },
+  {
+    "id": "zei.gefahrzeichen",
+    "topic": "zei",
+    "title": "Gefahrzeichen"
+  },
+  {
+    "id": "zei.tempo",
+    "topic": "zei",
+    "title": "Geschwindigkeitszeichen und Zonen"
+  },
+  {
+    "id": "zei.verbote",
+    "topic": "zei",
+    "title": "Verbotszeichen"
+  },
+  {
+    "id": "zei.halten_parken",
+    "topic": "zei",
+    "title": "Halt- und Parkverbote"
+  },
+  {
+    "id": "zei.gebote_sonderwege",
+    "topic": "zei",
+    "title": "Gebotszeichen und Sonderwege"
+  },
+  {
+    "id": "zei.ampel",
+    "topic": "zei",
+    "title": "Lichtzeichen"
+  },
+  {
+    "id": "zei.markierungen",
+    "topic": "zei",
+    "title": "Fahrbahnmarkierungen"
+  },
+  {
+    "id": "umw.spritsparen",
+    "topic": "umw",
+    "title": "Sparsam fahren"
+  },
+  {
+    "id": "umw.motor_laerm",
+    "topic": "umw",
+    "title": "Motor, Lärm und Abgase"
+  },
+  {
+    "id": "umw.entsorgung_zonen",
+    "topic": "umw",
+    "title": "Umweltzonen und Entsorgung"
+  },
+  {
+    "id": "tec.reifen",
+    "topic": "tec",
+    "title": "Reifen"
+  },
+  {
+    "id": "tec.bremsen_fahrwerk",
+    "topic": "tec",
+    "title": "Bremsen, Lenkung und Fahrwerk"
+  },
+  {
+    "id": "tec.wartung_systeme",
+    "topic": "tec",
+    "title": "Wartung, Hauptuntersuchung und Assistenzsysteme"
+  },
+  {
+    "id": "tec.sitz_gurt",
+    "topic": "tec",
+    "title": "Sitzposition, Gurt und Kopfstütze"
+  },
+  {
+    "id": "tec.licht_sicht",
+    "topic": "tec",
+    "title": "Licht, Scheiben und Sicht"
+  },
+  {
+    "id": "eig.alkohol",
+    "topic": "eig",
+    "title": "Alkohol"
+  },
+  {
+    "id": "eig.drogen_medikamente",
+    "topic": "eig",
+    "title": "Drogen und Medikamente"
+  },
+  {
+    "id": "eig.muedigkeit_emotion",
+    "topic": "eig",
+    "title": "Müdigkeit, Stress und Emotionen"
+  },
+  {
+    "id": "eig.probezeit_punkte",
+    "topic": "eig",
+    "title": "Probezeit und Fahreignungsregister"
+  },
+  {
+    "id": "aut.tempolimits",
+    "topic": "aut",
+    "title": "Höchstgeschwindigkeiten"
+  },
+  {
+    "id": "aut.autobahn_regeln",
+    "topic": "aut",
+    "title": "Regeln auf Autobahnen und Kraftfahrstraßen"
+  },
+  {
+    "id": "aut.panne_stau",
+    "topic": "aut",
+    "title": "Panne, Stau und Rettungsgasse"
+  },
+  {
+    "id": "aut.abstand_ueberholen",
+    "topic": "aut",
+    "title": "Abstand und Überholen bei hoher Geschwindigkeit"
+  },
+  {
+    "id": "aut.landstrasse_besonderes",
+    "topic": "aut",
+    "title": "Landstraße und besondere Situationen"
+  },
+  {
+    "id": "kla.fahrerlaubnis",
+    "topic": "kla",
+    "title": "Umfang der Fahrerlaubnis Klasse B"
+  },
+  {
+    "id": "kla.anhaenger",
+    "topic": "kla",
+    "title": "Fahren mit Anhänger"
+  },
+  {
+    "id": "kla.ladung",
+    "topic": "kla",
+    "title": "Ladung sichern"
+  },
+  {
+    "id": "kla.abschleppen_panne",
+    "topic": "kla",
+    "title": "Abschleppen, Pannen und Radwechsel"
+  },
+  {
+    "id": "kla.ausruestung_papiere",
+    "topic": "kla",
+    "title": "Ausrüstung und Papiere"
+  },
+  {
+    "id": "kla.fahrphysik",
+    "topic": "kla",
+    "title": "Fahrphysik: Masse, Kurven, Fliehkraft"
+  }
+]

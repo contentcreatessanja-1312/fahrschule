@@ -1,0 +1,929 @@
+[
+  {
+    "id": "KLA-001",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.fahrerlaubnis"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Bis zu welcher zulässigen Gesamtmasse dürfen Sie mit der Klasse B Kraftfahrzeuge fahren?",
+    "explanation": "§ 6 FeV: Klasse B gilt für Kraftfahrzeuge bis 3.500 kg zulässige Gesamtmasse.",
+    "sources": [
+      {
+        "law": "FeV",
+        "ref": "§ 6"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 3500,
+      "unit": "kg"
+    }
+  },
+  {
+    "id": "KLA-002",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.fahrerlaubnis"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 3,
+    "stem": "Wie viele Sitzplätze außer dem Fahrersitz darf ein Fahrzeug der Klasse B höchstens haben?",
+    "explanation": "§ 6 FeV: Klasse B umfasst Fahrzeuge mit nicht mehr als acht Sitzplätzen außer dem Fahrersitz.",
+    "sources": [
+      {
+        "law": "FeV",
+        "ref": "§ 6"
+      }
+    ],
+    "format": "number",
+    "answer": {
+      "value": 8,
+      "unit": "Plätze"
+    }
+  },
+  {
+    "id": "KLA-003",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.fahrerlaubnis"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Welche Anhänger dürfen Sie mit der Klasse B mitführen?",
+    "explanation": "§ 6 FeV: Mit B dürfen Anhänger bis 750 kg oder Kombinationen bis 3.500 kg gefahren werden. Darüber ist B96 (bis 4.250 kg) oder BE nötig.",
+    "sources": [
+      {
+        "law": "FeV",
+        "ref": "§ 6"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Anhänger bis 750 kg zulässiger Gesamtmasse",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Schwerere Anhänger, wenn die zulässige Gesamtmasse der Kombination 3.500 kg nicht übersteigt",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Jeden Anhänger bis 3.500 kg, unabhängig vom Zugfahrzeug",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-004",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.fahrerlaubnis"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Was erlaubt die Schlüsselzahl 96 im Führerschein der Klasse B?",
+    "explanation": "B96 wird nach einer Fahrerschulung ohne Prüfung eingetragen. Für schwerere Kombinationen braucht man die Klasse BE.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fahrzeugkombinationen mit Anhänger über 750 kg bis 4.250 kg zulässige Gesamtmasse",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Fahren von Kleinbussen mit 16 Plätzen",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Fahren von Lkw bis 7,5 t",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-005",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.anhaenger"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Was müssen Sie bei der Stützlast eines Anhängers beachten?",
+    "explanation": "Die Stützlast ist die Kraft, mit der die Deichsel auf die Kupplung drückt. Sie sollte möglichst ausgenutzt, aber nie überschritten werden.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die zulässige Stützlast von Zugfahrzeug und Anhängerkupplung darf nicht überschritten werden; es gilt der kleinere Wert",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Eine zu geringe Stützlast kann das Gespann instabil machen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Stützlast spielt nur bei Wohnwagen eine Rolle",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-006",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.anhaenger"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Ihr Anhänger beginnt bei der Fahrt zu schlingern. Wie reagieren Sie?",
+    "explanation": "Gegenlenken verstärkt das Aufschaukeln. Schlingern entsteht oft durch zu hohe Geschwindigkeit, falsche Beladung oder geringe Stützlast.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geschwindigkeit verringern, bei gerader Strecke kräftig bremsen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das Lenkrad gerade halten und nicht gegenlenken",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Gas geben, um das Gespann zu strecken",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-007",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.ladung"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Wie müssen Sie Ladung sichern?",
+    "explanation": "§ 22 Abs. 1 StVO. Verantwortlich ist der Fahrer, daneben auch der Halter und wer verladen hat.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 22 Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "So, dass sie auch bei Vollbremsung oder plötzlicher Ausweichbewegung nicht verrutscht, umfällt oder herabfällt",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "So, dass kein vermeidbarer Lärm entsteht",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Nur schwere Teile müssen gesichert werden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-008",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.ladung"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie weit darf Ladung nach hinten über das Fahrzeug hinausragen?",
+    "explanation": "§ 22 Abs. 4 StVO: Grundsätzlich bis 1,5 m, bei einer Beförderung über nicht mehr als 100 km bis 3 m.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 22 Abs. 4"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bis zu 1,5 m",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Bei Fahrten bis 100 km bis zu 3 m",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Unbegrenzt, wenn sie gekennzeichnet ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-009",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.ladung"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Ladung ragt mehr als 1 m nach hinten hinaus. Wie muss sie gekennzeichnet sein?",
+    "explanation": "§ 22 Abs. 4 StVO: Das äußerste Ende ist ab mehr als 1 m Überstand kenntlich zu machen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 22 Abs. 4"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mit einer hellroten Fahne oder einem Schild von mindestens 30 × 30 cm",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Bei Dunkelheit zusätzlich mit einer roten Leuchte",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Mit einem weißen Tuch",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-010",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.ladung"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Sie beladen das Dach mit einer Dachbox. Was ist zu beachten?",
+    "explanation": "Der Schwerpunkt steigt, Fahrverhalten und Bremsweg ändern sich. Die zulässige Dachlast steht in der Betriebsanleitung.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die zulässige Dachlast darf nicht überschritten werden",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das Fahrzeug wird anfälliger für Seitenwind und neigt in Kurven stärker zur Seite",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Mit Dachbox darf man nicht schneller als 50 km/h fahren",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-011",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.ausruestung_papiere"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Welche Papiere müssen Sie beim Fahren mitführen und auf Verlangen aushändigen?",
+    "explanation": "§ 4 FeV und § 11 FZV: Führerschein und Zulassungsbescheinigung Teil I sind mitzuführen. Teil II gehört an einen sicheren Ort, nicht ins Auto.",
+    "sources": [
+      {
+        "law": "FeV",
+        "ref": "§ 4"
+      },
+      {
+        "law": "FZV",
+        "ref": "§ 11"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Den Führerschein",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Die Zulassungsbescheinigung Teil I (Fahrzeugschein)",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Zulassungsbescheinigung Teil II (Fahrzeugbrief)",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-012",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.ladung"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was ändert sich bei einem voll beladenen Pkw?",
+    "explanation": "Mehr Masse bedeutet längeren Bremsweg und mehr Fliehkraft in Kurven. Zuladung und Achslasten aus der Zulassungsbescheinigung beachten.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Bremsweg wird länger",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das Kurvenverhalten verschlechtert sich",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Der Reifendruck sollte nach Herstellerangabe erhöht werden",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Das Fahrzeug beschleunigt besser",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-013",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.abschleppen_panne"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was müssen Sie beim Abschleppen mit einem Abschleppseil beachten?",
+    "explanation": "§ 15a StVO und § 43 StVZO: Beim Abschleppen haben beide Fahrzeuge Warnblinklicht einzuschalten. Seil oder Stange müssen gut erkennbar sein.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 15a"
+      },
+      {
+        "law": "StVZO",
+        "ref": "§ 43"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Abstand zwischen den Fahrzeugen darf höchstens 5 m betragen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Beide Fahrzeuge schalten das Warnblinklicht ein",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Das abgeschleppte Fahrzeug braucht keinen Fahrer",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-014",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.abschleppen_panne"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 1,
+    "stem": "Sie schleppen ein auf der Autobahn liegengebliebenes Fahrzeug ab. Was gilt?",
+    "explanation": "§ 15a Abs. 1 StVO: Beim Abschleppen eines auf der Autobahn liegengebliebenen Fahrzeugs ist die Autobahn bei der nächsten Ausfahrt zu verlassen.",
+    "sources": [
+      {
+        "law": "StVO",
+        "ref": "§ 15a Abs. 1"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Autobahn muss an der nächsten Ausfahrt verlassen werden",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Man darf bis zum Ziel auf der Autobahn bleiben",
+        "correct": false
+      },
+      {
+        "id": "c",
+        "text": "Man darf auf der Autobahn nicht abschleppen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-015",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.abschleppen_panne"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie lenken ein abgeschlepptes Fahrzeug mit abgestelltem Motor. Was müssen Sie beachten?",
+    "explanation": "Bremskraftverstärker und Servolenkung brauchen den laufenden Motor. Ein gleichmäßig gespanntes Seil verhindert ruckartige Belastung.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Für Bremsen und Lenken sind viel größere Kräfte nötig, weil Bremskraftverstärker und Servolenkung nicht arbeiten",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Die Zündung einschalten, damit Lenkradschloss offen ist und Blinker funktionieren",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Handbremse angezogen lassen, damit das Seil gespannt bleibt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-016",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.ausruestung_papiere"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was muss im Pkw immer mitgeführt werden?",
+    "explanation": "§§ 35h, 53a StVZO: Verbandkasten, Warndreieck und mindestens eine Warnweste sind für Pkw vorgeschrieben. Ein Feuerlöscher ist für Pkw nicht Pflicht.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Warndreieck",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Verbandkasten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Warnweste",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Feuerlöscher",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-017",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.abschleppen_panne"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie verbinden Sie die Kabel bei der Starthilfe?",
+    "explanation": "Reihenfolge: Plus an Plus, dann Minus der Spenderbatterie an Masse des Pannenfahrzeugs. So entstehen Funken nicht direkt an der Batterie.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Zuerst die Pluspole beider Batterien mit dem roten Kabel verbinden",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das schwarze Kabel zuletzt an eine Masse des Empfängerfahrzeugs, zum Beispiel blankes Metall am Motorblock",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Zuerst die beiden Minuspole verbinden",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-018",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.fahrphysik"
+    ],
+    "part": "zusatz_b",
+    "points": 4,
+    "difficulty": 3,
+    "stem": "Sie fahren ein langes Gefälle hinunter. Was ist richtig?",
+    "explanation": "Dauerbremsen führt zu Überhitzung und nachlassender Bremswirkung (Fading). Im Leerlauf fehlt die Motorbremse.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Einen kleineren Gang einlegen und die Motorbremse nutzen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Nicht dauernd bremsen, damit die Bremsen nicht überhitzen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Im Leerlauf rollen, um Kraftstoff zu sparen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-019",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.fahrphysik"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Sie parken an einer steilen Straße. Was tun Sie?",
+    "explanation": "So rollt das Fahrzeug bei Versagen der Bremse gegen den Bordstein statt auf die Fahrbahn.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Die Feststellbremse fest anziehen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Einen Gang einlegen bzw. bei Automatik P wählen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Die Vorderräder zum Bordstein hin einschlagen, wenn es bergab geht",
+        "correct": true
+      }
+    ]
+  },
+  {
+    "id": "KLA-020",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.fahrphysik"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was ist bei Elektroautos im Stadtverkehr besonders zu beachten?",
+    "explanation": "Neue E-Autos haben ein Warngeräusch bis etwa 20 km/h, das trotzdem oft überhört wird. Das hohe Drehmoment ist sofort da.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fußgänger und Radfahrer hören das Fahrzeug bei niedriger Geschwindigkeit kaum",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Das Fahrzeug beschleunigt aus dem Stand sehr stark",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Elektroautos haben keinen Bremsweg",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-021",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.anhaenger"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Worauf müssen Sie beim Fahren mit Anhänger besonders achten?",
+    "explanation": "Gespanne sind länger, schwerer und träger. Das gilt besonders bei Seitenwind und auf Gefällstrecken.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Der Anhalteweg wird länger",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Beim Abbiegen schneidet der Anhänger die Kurve, daher weiter ausholen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Beim Überholen wird eine deutlich längere Strecke benötigt",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Der Anhänger hat keinen Einfluss auf das Fahrverhalten",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-022",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.anhaenger"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was müssen Sie vor einer Fahrt mit Anhänger kontrollieren?",
+    "explanation": "Das Abreißseil löst die Bremse des Anhängers aus, falls er sich vom Zugfahrzeug trennt.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ob die Kupplung eingerastet und gesichert ist",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Ob die Beleuchtung des Anhängers funktioniert",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Ob das Abreißseil angebracht ist, falls der Anhänger eine Auflaufbremse hat",
+        "correct": true
+      },
+      {
+        "id": "d",
+        "text": "Ob der Anhänger frisch gewaschen ist",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-023",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.ladung"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Wie sollte schwere Ladung im Kofferraum oder Kombi verstaut werden?",
+    "explanation": "Bei einem Unfall wird ungesicherte Ladung zum Geschoss, ein 20-kg-Koffer kann bei 50 km/h mit dem Vielfachen seines Gewichts nach vorne schlagen.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Möglichst weit unten und direkt an der Rückenlehne der Rücksitze",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Mit Gurten oder einem Trennnetz gesichert",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Lose oben auf leichter Ladung, damit sie nicht drückt",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-024",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.abschleppen_panne"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Ein Reifen verliert während der Fahrt plötzlich Luft. Wie verhalten Sie sich?",
+    "explanation": "Ein platter Reifen zieht zur Seite. Ruhig bremsen und möglichst geradeaus fahren, dann das Fahrzeug absichern.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lenkrad festhalten und vorsichtig abbremsen",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Warnblinklicht einschalten und an sicherer Stelle anhalten",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Sofort eine Vollbremsung machen",
+        "correct": false
+      }
+    ]
+  },
+  {
+    "id": "KLA-025",
+    "rev": 1,
+    "topic": "kla",
+    "objectives": [
+      "kla.abschleppen_panne"
+    ],
+    "part": "zusatz_b",
+    "points": 3,
+    "difficulty": 2,
+    "stem": "Was müssen Sie vor dem Wechsel eines Rades auf dem Seitenstreifen tun?",
+    "explanation": "Erst absichern, dann wechseln. Auf der Autobahn ist bei Verkehrsnähe die Pannenhilfe die sicherere Wahl.",
+    "sources": [
+      {
+        "law": "Fachwissen",
+        "ref": "Fahrphysik und Verkehrssicherheit"
+      }
+    ],
+    "format": "choice",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fahrzeug absichern: Warnblinklicht, Warnweste, Warndreieck",
+        "correct": true
+      },
+      {
+        "id": "b",
+        "text": "Feststellbremse anziehen und einen Gang einlegen",
+        "correct": true
+      },
+      {
+        "id": "c",
+        "text": "Den Wagenheber auf weichen Untergrund stellen",
+        "correct": false
+      }
+    ]
+  }
+]
