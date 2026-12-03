@@ -13,8 +13,10 @@ export const ADMOB = {
   /**
    * In Entwicklungs-Builds immer Googles Test-Anzeigen verwenden: Klicks auf echte Anzeigen
    * während der Entwicklung verstoßen gegen die AdMob-Richtlinien.
+   * Auch Test-Builds aus GitHub Actions nutzen Test-Anzeigen (EXPO_PUBLIC_ADMOB_TEST=1),
+   * außer man startet den Build ausdrücklich mit „echte Werbung“.
    */
-  useTestAds: __DEV__,
+  useTestAds: __DEV__ || process.env.EXPO_PUBLIC_ADMOB_TEST === '1',
   /** Nach einem Ladefehler (z. B. offline) erneut versuchen, mit wachsender Pause. */
   retryDelaysMs: [15_000, 60_000, 300_000]
 } as const;

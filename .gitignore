@@ -3,3 +3,10 @@ dist/
 .expo/
 coverage/
 *.log
+
+# Native Projekte werden bei jedem Build mit "expo prebuild" neu erzeugt (nicht einchecken)
+apps/mobile/android/
+apps/mobile/ios/
+*.apk
+*.aab
+*.ipa

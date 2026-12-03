@@ -1,0 +1,108 @@
+# Baut die App für Android (installierbare APK) und iOS (Simulator-Build).
+#
+# Ergebnis: unter „Actions“ → Lauf auswählen → „Artifacts“ zum Herunterladen.
+#   - fahrschule-android-apk: APK, direkt auf Android-Handys installierbar (Testsignatur)
+#   - fahrschule-ios-simulator: .app für den iOS-Simulator auf einem Mac
+# Für App Store / Play Store braucht es signierte Builds: siehe docs/VORGEHEN.md, Abschnitt „Store-Builds“.
+#
+# Werbung: Standard sind Googles Test-Anzeigen. Echte Anzeigen nur über
+# „Run workflow“ mit dem Haken „echte_werbung“.
+name: Apps bauen
+
+on:
+  push:
+    branches: [main, 'claude/**']
+    paths-ignore: ['docs/**', '**/*.md', 'prototype/**']
+  workflow_dispatch:
+    inputs:
+      echte_werbung:
+        description: 'Echte AdMob-Anzeigen statt Test-Anzeigen einbauen'
+        type: boolean
+        default: false
+
+concurrency:
+  group: apps-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CI: '1'
+  EXPO_NO_TELEMETRY: '1'
+  EXPO_PUBLIC_ADMOB_TEST: ${{ inputs.echte_werbung && '0' || '1' }}
+
+jobs:
+  check:
+    name: Prüfen (Typen und Tests)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run check
+
+  android:
+    name: Android (APK)
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - run: npm ci
+      - name: Natives Android-Projekt erzeugen
+        working-directory: apps/mobile
+        run: npx expo prebuild --platform android --no-install --clean
+      - name: APK bauen (Release, Testsignatur)
+        working-directory: apps/mobile/android
+        run: ./gradlew assembleRelease --no-daemon -PreactNativeArchitectures=arm64-v8a,armeabi-v7a,x86_64
+      - name: APK umbenennen
+        run: |
+          mkdir -p out
+          cp apps/mobile/android/app/build/outputs/apk/release/app-release.apk "out/fahrschule-theorie-${GITHUB_SHA::7}.apk"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fahrschule-android-apk
+          path: out/*.apk
+          retention-days: 30
+
+  ios:
+    name: iOS (Simulator)
+    needs: check
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Natives iOS-Projekt erzeugen
+        working-directory: apps/mobile
+        run: npx expo prebuild --platform ios --no-install --clean
+      - name: CocoaPods installieren
+        working-directory: apps/mobile/ios
+        run: pod install
+      - name: Für den Simulator bauen (Release, ohne Signatur)
+        working-directory: apps/mobile/ios
+        run: |
+          WS=$(ls -d *.xcworkspace | head -1)
+          SCHEME="${WS%.xcworkspace}"
+          set -o pipefail
+          xcodebuild -workspace "$WS" -scheme "$SCHEME" -configuration Release \
+            -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build CODE_SIGNING_ALLOWED=NO build | tail -n 200
+      - name: App packen
+        run: |
+          mkdir -p out
+          APP=$(ls -d apps/mobile/ios/build/Build/Products/Release-iphonesimulator/*.app | head -1)
+          ditto -c -k --keepParent "$APP" "out/fahrschule-theorie-ios-simulator-${GITHUB_SHA::7}.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fahrschule-ios-simulator
+          path: out/*.zip
+          retention-days: 30
