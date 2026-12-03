@@ -2,6 +2,8 @@ import { exportPersonalData, ONBOARDING, type Profile } from '@fahrschule/core';
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Platform, Pressable, Share, Switch, TextInput, View } from 'react-native';
+import { ads } from '@/ads/ads';
+import { useAds } from '@/ads/useAds';
 import { Header } from '@/features/Header';
 import { useGoBack } from '@/features/nav';
 import { EXAM_DATE_CHOICES, isoInDays } from '@/features/profileOptions';
@@ -18,6 +20,7 @@ export default function Settings() {
   const { c } = useTheme();
   const p = store.state.profile;
   const [confirmReset, setConfirmReset] = useState(false);
+  const ad = useAds();
   const set = (patch: Partial<Profile>) => store.updateProfile(patch);
 
   const exportData = async () => {
@@ -64,7 +67,13 @@ export default function Settings() {
 
       <Card style={{ gap: space.md }}>
         <T v="h3">Datenschutz</T>
-        <T v="small" color={c.textMuted}>Alle Lerndaten werden nur auf diesem Gerät gespeichert. Es gibt kein Konto, kein Tracking und keine Weitergabe.</T>
+        <T v="small" color={c.textMuted}>Alle Lerndaten werden nur auf diesem Gerät gespeichert. Es gibt kein Konto und keine Weitergabe deiner Lerndaten.</T>
+        {ad.supported && (
+          <T v="small" color={c.textMuted}>Werbung: Freiwillige Videos für Coins kommen von Google AdMob. Google verarbeitet dabei Geräte- und Nutzungsdaten nur so, wie du es beim Start erlaubt hast. Deine Lerndaten bekommt Google nicht.</T>
+        )}
+        {ad.supported && ad.privacyOptionsRequired && (
+          <Button label="Datenschutz-Einstellungen für Werbung" kind="outline" onPress={() => { void ads.showPrivacyOptions(); }} />
+        )}
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: space.md }}>
           <View style={{ flex: 1 }}>
             <T>An Bestenlisten teilnehmen</T>

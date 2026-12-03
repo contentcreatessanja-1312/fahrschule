@@ -4,6 +4,7 @@ import {
   dailyChallenges, newChallengeState, newWeeklyState, rollChallenges, rollWeekly, weeklyCounters, WEEKLY_GOALS,
   type ChallengeState, type DailyCounters, type WeeklyState
 } from './gamification/challenges';
+import { AD_REWARD, adRewardStatus, pruneAdViews } from './gamification/adRewards';
 import { correctCoins, REWARDS, type RewardLine } from './gamification/rewards';
 import { ITEM, itemById, priceOf, SHOP_ITEMS, type EffectKey, type ShopItem } from './gamification/shop';
 import { consume, credit, newWallet, purchase, purchaseBlocker, type PurchaseError, type Wallet } from './gamification/wallet';
@@ -67,6 +68,8 @@ export interface LearnerState {
   minigames: { rewardedDay: Record<string, DayNumber>; best: Record<string, number> };
   /** Tag, an dem die Tagesbox zuletzt geöffnet wurde */
   dailyBoxDay: DayNumber | null;
+  /** Zeitstempel belohnter Rewarded-Videos (nur das aktuelle 24-h-Fenster) */
+  adViews: number[];
 }
 
 export const EXAM_HISTORY_LIMIT = 50;
@@ -90,7 +93,8 @@ export function newLearnerState(profile: Profile = DEFAULT_PROFILE): LearnerStat
     weekly: newWeeklyState(),
     weakObjectives: [],
     minigames: { rewardedDay: {}, best: {} },
-    dailyBoxDay: null
+    dailyBoxDay: null,
+    adViews: []
   };
 }
 
@@ -251,6 +255,8 @@ function settle(s: LearnerState, bank: QuestionBank, lines: RewardLine[], now: n
   const xpMult = effectActive(s, 'xp', now) ? 2 : 1;
   for (let i = 0; i < lines.length; i++) {
     const l = lines[i] as RewardLine;
+    // Video-Belohnungen sind fest und werden nie vervielfacht
+    if (l.reason === 'ad_reward') continue;
     if ((coinMult > 1 && l.coins > 0) || (xpMult > 1 && l.xp > 0)) lines[i] = { ...l, coins: l.coins * coinMult, xp: l.xp * xpMult, boosted: true };
   }
   const before = levelInfo(s.xp).level;
@@ -418,6 +424,18 @@ export function newlyAffordable(s: LearnerState, balanceBefore: number, ctx: Buy
   return fresh.sort((a, b) => rank(b) - rank(a) || priceOf(b, day) - priceOf(a, day))[0] ?? null;
 }
 
+/* ───────── Rewarded-Videos ───────── */
+
+/**
+ * Ein Rewarded-Video wurde vollständig angesehen (AdMob meldet „earned reward“).
+ * Gibt null zurück, wenn das Limit im 24-Stunden-Fenster erreicht ist.
+ */
+export function recordAdReward(s: LearnerState, bank: QuestionBank, now: number): Outcome | null {
+  if (adRewardStatus(s.adViews, now).remaining <= 0) return null;
+  const state: LearnerState = { ...s, adViews: [...pruneAdViews(s.adViews, now), now] };
+  return settle(state, bank, [{ reason: 'ad_reward', coins: AD_REWARD.coins, xp: 0 }], now, 0);
+}
+
 /* ───────── Mini-Spiele und Tagesbox ───────── */
 
 /**
@@ -515,7 +533,8 @@ export function deserializeState(json: string): LearnerState | null {
     weekly: r.weekly ? { ...base.weekly, ...r.weekly } : base.weekly,
     weakObjectives: Array.isArray(r.weakObjectives) ? r.weakObjectives : [],
     minigames: { ...base.minigames, ...r.minigames },
-    dailyBoxDay: r.dailyBoxDay ?? null
+    dailyBoxDay: r.dailyBoxDay ?? null,
+    adViews: Array.isArray(r.adViews) ? r.adViews.filter((t) => typeof t === 'number') : []
   };
 }
 

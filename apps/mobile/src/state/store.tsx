@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 import { bank } from '@fahrschule/content';
 import {
   assessReadiness, attestOfficialCatalog, buy, CHALLENGE_POOL, completeOnboarding, completeSession, dayNumberFromDate, deserializeState,
-  equip as equipItem, newLearnerState, newlyAffordable, openDailyBox, recordAnswer, recordExam, recordMinigame, serializeState,
+  equip as equipItem, newLearnerState, newlyAffordable, openDailyBox, recordAdReward, recordAnswer, recordExam, recordMinigame, serializeState,
   useItem as consumeItem, WEEKLY_GOALS,
   type Achievement, type AnswerOptions, type BoxPrize, type BuyContext, type CosmeticSlot, type ExamInput, type LearnerState, type Outcome,
   type Profile, type PurchaseError, type Question, type RewardLine, type SessionSummary, type ShopItem
@@ -20,7 +20,7 @@ export const today = () => dayNumberFromDate(new Date());
 /** Was die UI nach einer Aktion kurz einblendet. */
 export interface Celebration {
   id: number;
-  kind: 'level' | 'achievement' | 'streak' | 'goal' | 'challenge' | 'mastery';
+  kind: 'level' | 'achievement' | 'streak' | 'goal' | 'challenge' | 'mastery' | 'ad';
   title: string;
   detail: string;
   coins: number;
@@ -35,6 +35,8 @@ interface Store {
   finishSession: (summary: SessionSummary, opts?: AnswerOptions) => Outcome;
   playedMinigame: (gameId: string, score: number | null, lowerIsBetter?: boolean) => Outcome & { newBest: boolean };
   openBox: (choice: number) => BoxPrize | null;
+  /** Belohnung für ein vollständig angesehenes Rewarded-Video; null, wenn das Limit erreicht ist */
+  rewardAdView: () => Outcome | null;
   /** Kaufkontext (Tag, Bereitschaft) für Preise und Spezial-Artikel */
   buyContext: () => BuyContext;
   /** „Du hast genug Coins für …“ nach einem Erfolg */
@@ -67,6 +69,7 @@ function toCelebrations(o: Outcome): Celebration[] {
     if (r.reason === 'all_challenges') out.push({ id: celebrationId++, kind: 'challenge', title: 'Alle Tages-Challenges!', detail: 'Komplett-Bonus für heute.', coins: r.coins });
     if (r.reason === 'weekly_goal') out.push({ id: celebrationId++, kind: 'challenge', title: 'Wochenziel erreicht', detail: WEEKLY_GOALS.find((g) => g.id === r.ref)?.title ?? '', coins: r.coins });
     if (r.reason === 'topic_mastered') out.push({ id: celebrationId++, kind: 'mastery', title: 'Thema gemeistert!', detail: bank.topics.find((t) => t.id === r.ref)?.name ?? '', coins: r.coins });
+    if (r.reason === 'ad_reward') out.push({ id: celebrationId++, kind: 'ad', title: `+${r.coins} Coins`, detail: 'Danke fürs Anschauen des Videos!', coins: r.coins });
     if (r.reason === 'weakness_mastered') out.push({ id: celebrationId++, kind: 'mastery', title: 'Schwachstelle besiegt', detail: `„${bank.objectives.find((o) => o.id === r.ref)?.title ?? ''}“ sitzt jetzt.`, coins: r.coins });
   }
   return out;
@@ -120,6 +123,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
       if (!r) return null;
       apply(r.outcome);
       return r.prize;
+    },
+    rewardAdView: () => {
+      const o = recordAdReward(ref.current, bank, Date.now());
+      return o ? apply(o) : null;
     },
     buyContext: () => ({ day: today(), ready: assessReadiness(ref.current, bank, today()).status === 'ready' }),
     affordableSince: (before) => newlyAffordable(ref.current, before, { day: today(), ready: assessReadiness(ref.current, bank, today()).status === 'ready' }),

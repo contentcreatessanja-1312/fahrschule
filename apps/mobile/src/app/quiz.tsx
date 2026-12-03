@@ -12,6 +12,7 @@ import { EXTRA_LIFE, JOKER, MODES, type AppMode } from '@/features/modes';
 import { Header } from '@/features/Header';
 import { useGoBack } from '@/features/nav';
 import { hasAnswer, QuestionView } from '@/features/QuestionView';
+import { RewardedAdButton } from '@/features/RewardedAdButton';
 import { coinsOf, today, useStore, xpOf } from '@/state/store';
 import { Icon, type IconName } from '@/ui/Icon';
 import { Button, Card, Coin, IconBubble, ProgressBar, Screen, T } from '@/ui/components';
@@ -194,6 +195,7 @@ export default function QuizScreen() {
             <Icon name="arrow" color={c.coin} />
           </Card>
         )}
+        <RewardedAdButton compact />
         {canRevive && (
           <Button label={`Extra-Leben einsetzen (${inv[EXTRA_LIFE]})`} icon="heart" kind="outline"
             onPress={() => { const s = revive(session, Date.now()); if (s && store.spend(EXTRA_LIFE)) { setFinished(false); setDraft(null); setSession(s); } }} />

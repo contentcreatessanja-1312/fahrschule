@@ -52,6 +52,7 @@ export const REASON_LABEL: Record<RewardReason | 'purchase', string> = {
   weekly_goal: 'Wochenziel',
   minigame: 'Mini-Spiel',
   daily_box: 'Tagesbox',
+  ad_reward: 'Video angesehen',
   purchase: 'Einkauf'
 };
 

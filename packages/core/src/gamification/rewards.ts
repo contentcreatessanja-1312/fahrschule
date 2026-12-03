@@ -55,7 +55,8 @@ export type RewardReason =
   | 'all_challenges'
   | 'weekly_goal'
   | 'minigame'
-  | 'daily_box';
+  | 'daily_box'
+  | 'ad_reward';
 
 export interface RewardLine {
   reason: RewardReason;

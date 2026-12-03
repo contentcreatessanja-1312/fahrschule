@@ -6,6 +6,7 @@ import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import { useGoBack } from '@/features/nav';
+import { RewardedAdButton } from '@/features/RewardedAdButton';
 import { lookOf, remaining } from '@/features/shopMeta';
 import { today, useStore } from '@/state/store';
 import { Icon, type IconName } from '@/ui/Icon';
@@ -102,6 +103,8 @@ export default function Shop() {
             <T color={c.textMuted}>Werde zum Theorie-Profi. Fahr sicher. Gewinne.</T>
           </View>
         </View>
+
+        <RewardedAdButton compact />
 
         {/* Kategorien */}
         <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: space.sm, paddingVertical: 4 }}>

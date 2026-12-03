@@ -1,8 +1,10 @@
-import { canOpenDailyBox, challengeOverview, REWARDS } from '@fahrschule/core';
+import { AD_REWARD, canOpenDailyBox, challengeOverview, REWARDS } from '@fahrschule/core';
+import { useAds } from '@/ads/useAds';
 import { useRouter } from 'expo-router';
 import { View } from 'react-native';
 import { Header } from '@/features/Header';
 import { useGoBack } from '@/features/nav';
+import { RewardedAdButton } from '@/features/RewardedAdButton';
 import { REASON_LABEL } from '@/features/shopMeta';
 import { today, useStore } from '@/state/store';
 import { Icon } from '@/ui/Icon';
@@ -35,6 +37,7 @@ export default function Coins() {
   const ov = challengeOverview(state.challenges, state.weekly, day);
   const ledger = state.wallet.ledger.slice(-12).reverse();
   const box = canOpenDailyBox(state, day);
+  const adsSupported = useAds().supported;
 
   return (
     <Screen>
@@ -49,6 +52,7 @@ export default function Coins() {
       <T v="small" color={c.textMuted}>Coins gibt es nur fürs Lernen, nicht für Geld. So ist jeder Coin ein Stück Fortschritt.</T>
 
       {box && <Button label="Tagesbox öffnen" icon="gift" onPress={() => router.push({ pathname: '/minigame', params: { game: 'box' } })} />}
+      <RewardedAdButton />
 
       <SectionTitle right={<T v="small" color={c.textMuted}>{ov.daily.filter((d) => d.done).length}/{ov.daily.length}</T>}>Tages-Challenges</SectionTitle>
       {ov.daily.map((d) => (
@@ -79,7 +83,7 @@ export default function Coins() {
 
       <SectionTitle>So verdienst du Coins</SectionTitle>
       <Card style={{ gap: space.sm }}>
-        {SOURCES.map(([k, v]) => (
+        {[...SOURCES, ...(adsSupported ? [['Video (freiwillig)', `${AD_REWARD.coins} je Video, höchstens ${AD_REWARD.maxPerWindow} in 24 Stunden`] as [string, string]] : [])].map(([k, v]) => (
           <View key={k} style={{ flexDirection: 'row', gap: space.md }}>
             <T v="small" style={{ width: 130 }}>{k}</T>
             <T v="small" color={c.textMuted} style={{ flex: 1 }}>{v}</T>

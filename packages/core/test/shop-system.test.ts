@@ -213,3 +213,24 @@ describe('Mini-Spiele und Tagesbox', () => {
     expect(itemById(ITEM.tip)?.category).toBe('powerup');
   });
 });
+
+describe('Rewarded-Videos', () => {
+  it('gibt 100 Coins je Video, höchstens 8 in 24 Stunden, ohne Booster-Verdopplung', async () => {
+    const { AD_REWARD, adRewardStatus } = await import('../src/gamification/adRewards');
+    const { recordAdReward } = await import('../src/engine');
+    const H = 3_600_000;
+    let s = { ...newLearnerState(), effects: { coinsUntil: 100 * H, xpUntil: 0, mentorUntil: 0 } };
+    for (let i = 0; i < AD_REWARD.maxPerWindow; i++) {
+      const o = recordAdReward(s, bank, H + i * 60_000);
+      expect(o?.rewards.find((r) => r.reason === 'ad_reward')?.coins).toBe(100);
+      s = o!.state;
+    }
+    expect(s.wallet.balance).toBe(800);
+    expect(recordAdReward(s, bank, 2 * H)).toBeNull();
+    const st = adRewardStatus(s.adViews, 2 * H);
+    expect(st).toEqual({ watched: 8, remaining: 0, nextAt: H + 24 * H });
+    // Nach 24 Stunden ist das erste Video wieder frei
+    expect(adRewardStatus(s.adViews, 25 * H + 1).remaining).toBe(1);
+    expect(recordAdReward(s, bank, 25 * H + 1)).not.toBeNull();
+  });
+});

@@ -1,4 +1,6 @@
 import { Stack } from 'expo-router';
+import { useEffect } from 'react';
+import { ads } from '@/ads/ads';
 import { StatusBar } from 'expo-status-bar';
 import { CelebrationOverlay } from '@/features/CelebrationOverlay';
 import { StoreProvider, useStore } from '@/state/store';
@@ -6,8 +8,11 @@ import { Loading } from '@/ui/components';
 import { useTheme } from '@/ui/useTheme';
 
 function RootStack() {
-  const { ready } = useStore();
+  const { ready, state } = useStore();
   const { c } = useTheme();
+  // Werbung erst nach dem Onboarding vorbereiten: Einwilligungsabfrage (UMP), SDK, erstes Video.
+  // Läuft im Hintergrund; ohne Netz oder Einwilligung passiert einfach nichts.
+  useEffect(() => { if (ready && state.onboarded) void ads.init(); }, [ready, state.onboarded]);
   if (!ready) return <Loading />;
   return (
     <>

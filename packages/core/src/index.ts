@@ -18,3 +18,4 @@ export * from './gamification/shop';
 export * from './gamification/progression';
 export * from './gamification/achievements';
 export * from './gamification/challenges';
+export * from './gamification/adRewards';

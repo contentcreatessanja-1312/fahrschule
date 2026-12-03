@@ -174,6 +174,8 @@ Booster „Doppelte Coins“ und die Fokus-Session verdoppeln Coins (höchstens 
 - Kaufbare Spielwährung steht unter Beobachtung des Jugendschutzes und von Verbraucherschutzverfahren.
 - Sie würde die Glaubwürdigkeit der Lern-App untergraben.
 
+**Werbung:** Freiwillige Rewarded Videos über Google AdMob bringen 100 Coins, höchstens 8 in 24 Stunden. Sie sind die einzige Verbindung zwischen Coins und Geld, aber keine Kaufmöglichkeit: Niemand zahlt, und die App bleibt ohne Videos vollständig nutzbar. Details, Einwilligung (UMP) und Einstellorte: [WERBUNG.md](WERBUNG.md).
+
 Denkbare Modelle sind ein Einmalkauf, ein Abo für Premium-Inhalte oder Lizenzen für Fahrschulen. Diese Entscheidung ist noch offen.
 
 ## 7. Offline, Datenschutz, Performance
@@ -183,7 +185,7 @@ Denkbare Modelle sind ein Einmalkauf, ein Abo für Premium-Inhalte oder Lizenzen
   - Es werden keine Gesundheits- oder Standortdaten und keine Klarnamen erhoben.
   - Ein Datenexport ist eingebaut (`exportPersonalData`, Art. 15/20).
   - Die Bestenliste ist standardmäßig aus und nutzt nur ein Pseudonym nach ausdrücklicher Einwilligung.
-  - Ohne Einwilligung gibt es kein Tracking.
+  - Ohne Einwilligung gibt es kein Tracking. Werbung (AdMob) fragt die Einwilligung über Googles UMP ab, lässt sie in den Einstellungen ändern und bekommt keine Lerndaten.
 - **Performance:**
   - Die Analyse über alle Fragen ist O(n) und läuft bei ein paar tausend Fragen im Millisekundenbereich.
   - Alle Funktionen sind rein, die UI kann Ergebnisse also memoisieren.

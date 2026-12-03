@@ -33,7 +33,16 @@
     },
     "plugins": [
       "expo-router",
-      "expo-status-bar"
+      "expo-status-bar",
+      [
+        "react-native-google-mobile-ads",
+        {
+          "androidAppId": "ca-app-pub-1863551229183210~5218048830",
+          "iosAppId": "ca-app-pub-1863551229183210~5218048830",
+          "delayAppMeasurementInit": true,
+          "userTrackingUsageDescription": "Damit Werbevideos für Coins zu dir passen. Ohne Erlaubnis siehst du allgemeine Werbung, die App funktioniert genauso."
+        }
+      ]
     ],
     "scheme": "fahrschule"
   }
