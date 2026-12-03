@@ -2,22 +2,28 @@
 
 Lern-App für die theoretische Führerscheinprüfung Klasse B. Sie prüft selbst, erkennt Schwachstellen auf Lernziel-Ebene und gibt erst dann grünes Licht, wenn man wirklich bereit ist. Dazu fühlt sie sich wie ein Lernspiel an: mit Coins, Level, Serie, Abzeichen und Shop.
 
-**Stand:** Inkrement 1. Fertig sind der Domänenkern und die Fragenbank, beide mit Tests. Die App-Oberfläche (Expo, iOS/Android/PWA) folgt im nächsten Schritt.
+**Stand:** Inkrement 2. Fertig sind der Domänenkern, die Fragenbank und die App (Expo: iOS, Android und Web/PWA) mit allen Kernbildschirmen. Dazu gehören Onboarding, Dashboard, Lernen, Quiz-Modi, Prüfungssimulation, Statistik, Bereitschafts-Check, Shop, Abzeichen und Einstellungen.
 Architektur, Tech-Stack und Entscheidungen stehen in [docs/ARCHITEKTUR.md](docs/ARCHITEKTUR.md).
 
 ## Schnellstart
 
 ```bash
 npm install
-npm run check      # Typprüfung und alle Tests
+npm run check      # Typprüfung (Kern und App) und alle Tests
+npm run web        # App im Browser starten (Expo Dev-Server)
+npm run build:web  # statische Web-Version nach apps/mobile/dist
 ```
+
+iOS/Android: `cd apps/mobile && npx expo start`, dann mit der Expo-Go-App den QR-Code scannen.
+Ohne Zugriff auf api.expo.dev (z. B. hinter einem Proxy) setzt man `EXPO_OFFLINE=1` vor den Befehl.
 
 ## Inhalt
 
 | Paket | Inhalt |
 |---|---|
+| `apps/mobile` | Expo-App (Expo Router): Dashboard nach Design-Entwurf, Lernen, Quiz, Simulation, Shop, Statistik, Bereitschaft, Einstellungen; local-first gespeichert |
 | `packages/core` | Fragenmodell, Prüfungsbewertung, Spaced Repetition, Schwächenanalyse, Fragenauswahl, Quiz-Engine, Coins/XP/Serie/Abzeichen/Shop, Bereitschafts-Check |
-| `packages/content` | 253 eigene Fragen in 9 Themen und 55 Lernzielen, mit Erklärungen und Quellen, dazu eine redaktionelle Validierung |
+| `packages/content` | 253 eigene Fragen in 9 Themen und 55 Lernzielen, mit Erklärungen und Quellen, dazu eine redaktionelle Validierung und eigene SVG-Verkehrszeichen |
 | `prototype/` | Erster lauffähiger Web-Prototyp (einfach `prototype/index.html` öffnen) |
 | `tools/` | Migrationsskript Prototyp → JSON |
 

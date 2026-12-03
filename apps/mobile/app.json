@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Fahrschule Theorie",
+    "slug": "fahrschule-theorie",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "de.fahrschule.theorie"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "de.fahrschule.theorie"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "output": "single",
+      "bundler": "metro",
+      "name": "Fahrschule Theorie",
+      "shortName": "Theorie",
+      "lang": "de",
+      "themeColor": "#3654d4",
+      "backgroundColor": "#f5f6fa",
+      "description": "Theorieprüfung Klasse B: lernen, üben, bereit sein."
+    },
+    "plugins": [
+      "expo-router",
+      "expo-status-bar"
+    ],
+    "scheme": "fahrschule"
+  }
+}

@@ -26,3 +26,4 @@ export const bank: QuestionBank = {
   objectives: objectives as Objective[],
   questions: [gef, ver, vor, zei, umw, tec, eig, aut, kla].flat() as Question[]
 };
+export { signSvg, SIGN_CODES } from './signs';

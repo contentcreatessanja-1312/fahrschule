@@ -5,6 +5,8 @@
 export type DailyGoal = 10 | 20 | 30 | 50;
 
 export interface Profile {
+  /** Vorname für die Begrüßung, optional und nur auf dem Gerät gespeichert */
+  name: string;
   /** ISO-Datum des Prüfungstermins, falls bekannt */
   examDate: string | null;
   dailyGoal: DailyGoal;
@@ -41,7 +43,7 @@ export const ONBOARDING: OnboardingQuestion[] = [
 ];
 
 export const DEFAULT_PROFILE: Profile = {
-  examDate: null, dailyGoal: 20, rhythm: 'kurz', motivation: 'sammeln', experience: 'neu', leaderboardOptIn: false
+  name: '', examDate: null, dailyGoal: 20, rhythm: 'kurz', motivation: 'sammeln', experience: 'neu', leaderboardOptIn: false
 };
 
 /** Mindestzahl an Antworten, damit ein Tag für die Serie zählt – bewusst niedrig. */

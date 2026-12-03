@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { addLife, applyFiftyFifty, checkTime, createSession, currentEntry, next, SESSION_PRESETS, setAnswer, submitAnswer, summarize } from '../src/quiz';
+import { addLife, revive, applyFiftyFifty, checkTime, createSession, currentEntry, next, SESSION_PRESETS, setAnswer, submitAnswer, summarize } from '../src/quiz';
 import { seededRng } from '../src/time';
 import { choice, RIGHT, WRONG } from './fixtures';
 
@@ -44,6 +44,11 @@ describe('Quiz-Sitzung', () => {
       if (s.finishedAt === null) s = next(s, 0);
     }
     expect(s.endReason).toBe('out_of_lives');
+    const again = revive(s, 1)!;
+    expect(again.finishedAt).toBeNull();
+    expect(again.livesLeft).toBe(1);
+    expect(again.index).toBe(s.index + 1);
+    expect(revive(again, 1)).toBeNull();
   });
 
   it('Prüfung: Antworten ändern, frei navigieren, Zeitlimit', () => {

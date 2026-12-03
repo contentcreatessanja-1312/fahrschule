@@ -37,7 +37,12 @@ packages/
     src/validate.ts     Redaktionelle Qualitätsprüfung der Fragenbank
 tools/migrate-prototype.mjs   Einmalige Migration der Prototyp-Fragen
 prototype/              Erster lauffähiger Web-Prototyp (bleibt als Referenz)
-apps/mobile/            (nächstes Inkrement) Expo-App
+apps/mobile/            Expo-App (SDK 58, Expo Router, react-native-svg)
+  src/app/              Routen: (tabs)/ Home, Lernen, Quiz, Statistiken, Mehr;
+                        quiz, exam, readiness, shop, achievements, onboarding, settings
+  src/state/store.tsx   Lernstand im React-Context, gespeichert in AsyncStorage/localStorage
+  src/features/         Fragenansicht, Modi, Feier-Einblendungen, Navigation
+  src/ui/               Theme (Navy/Blau, Orange, Grün), Icons, Bausteine (Ring, Karten, Coins)
 ```
 
 Die App kennt nur `@fahrschule/core` und `@fahrschule/content`. Jede Zustandsänderung ist eine reine Funktion `(Zustand, Ereignis) → (neuer Zustand, Belohnungen)`. Die UI zeigt Ergebnisse an und speichert sie, rechnet aber nichts selbst.
@@ -168,6 +173,9 @@ Denkbare Modelle sind ein Einmalkauf, ein Abo für Premium-Inhalte oder Lizenzen
   - Alle Funktionen sind rein, die UI kann Ergebnisse also memoisieren.
 
 ## 8. Offene Punkte
+
+- **Noch nicht gebaut:** Mini-Spiele und der Modus „Zeitrennen“ stehen im Shop als „Bald verfügbar“ und können nicht gekauft werden. Bestenlisten brauchen ein Backend; bisher gibt es nur die Einwilligung in den Einstellungen. Situationsfragen zeigen eine Textbeschreibung statt einer Illustration.
+- **Expo hinter Proxy:** Befehle mit `EXPO_OFFLINE=1` ausführen (`expo install`, `expo export`).
 
 - Das Zeitlimit der Simulation (45 Minuten) mit der aktuellen Prüfungspraxis von TÜV und DEKRA abgleichen.
 - **Prüfungsreform:** Sie ist laut Entwurf frühestens ab dem 1.7.2027 geplant (1 Punkt je Frage, mehr als 3 Fehler bedeuten „nicht bestanden“, kleinerer Katalog). Die Regeln liegen gebündelt in `EXAM_RULES` und `gradeExam` und lassen sich als zweites Regelwerk ergänzen.

@@ -112,6 +112,7 @@ describe('Bereitschafts-Check', () => {
   it('gibt am Anfang kein grünes Licht und empfiehlt konkrete Schritte', () => {
     const r = assessReadiness(newLearnerState(), bank, 1);
     expect(r.status).toBe('not_ready');
+    expect(r.score).toBeLessThan(0.5);
     expect(r.recommendations.map((x) => x.action.mode)).toEqual(expect.arrayContaining(['unseen', 'exam', 'official_catalog']));
   });
 
@@ -125,6 +126,7 @@ describe('Bereitschafts-Check', () => {
     const ready = assessReadiness(s, bank, 7);
     expect(ready.criteria.filter((c) => !c.met)).toEqual([]);
     expect(ready.status).toBe('ready');
+    expect(ready.score).toBe(1);
     expect(assessReadiness(s, bank, 20).criteria.find((c) => c.id === 'fresh')?.met).toBe(false);
   });
 

@@ -167,6 +167,16 @@ export function addLife(s: QuizSession): QuizSession | null {
   return { ...s, livesLeft: s.livesLeft + 1 };
 }
 
+/**
+ * Weiterspielen nach dem letzten verlorenen Leben (Extra-Leben aus dem Shop):
+ * Die Sitzung läuft mit einem Leben an der nächsten Frage weiter.
+ */
+export function revive(s: QuizSession, now: number): QuizSession | null {
+  if (s.endReason !== 'out_of_lives') return null;
+  const alive: QuizSession = { ...s, finishedAt: null, endReason: null, livesLeft: 1 };
+  return next(alive, now);
+}
+
 export interface SessionSummary {
   answered: number;
   correct: number;

@@ -60,6 +60,11 @@ export interface Recommendation {
 
 export interface Readiness {
   status: ReadinessStatus;
+  /**
+   * Gesamtbereitschaft 0–1 für Anzeigen (Mittelwert der Kriterien). Erreicht 1 nur bei
+   * Status `ready`; die Entscheidung trifft immer `status`, nicht diese Zahl.
+   */
+  score: number;
   criteria: Criterion[];
   recommendations: Recommendation[];
   /** Tage bis zum Prüfungstermin, falls bekannt */
@@ -68,7 +73,7 @@ export interface Readiness {
   suggestedDailyNew: number | null;
 }
 
-const pct = (x: number) => `${Math.round(x * 100)} %`;
+const pct = (x: number) => `${Math.round(x * 100)}\u00a0%`;
 
 export function assessReadiness(state: LearnerState, bank: QuestionBank, today: DayNumber, cfg: ReadinessConfig = DEFAULT_READINESS): Readiness {
   const a = analyze(bank, state.progress);
@@ -166,7 +171,9 @@ export function assessReadiness(state: LearnerState, bank: QuestionBank, today: 
     } catch { /* ungültiges Datum: ignorieren */ }
   }
 
-  return { status, criteria, recommendations: recs, daysUntilExam, suggestedDailyNew };
+  const mean = criteria.reduce((sum, c) => sum + c.progress, 0) / criteria.length;
+  const score = status === 'ready' ? 1 : Math.min(0.99, mean);
+  return { status, score, criteria, recommendations: recs, daysUntilExam, suggestedDailyNew };
 }
 
 /** Vergleich einer Simulation mit früheren Versuchen. */

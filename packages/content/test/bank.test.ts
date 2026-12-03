@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildExam, seededRng } from '@fahrschule/core';
-import { bank, validateBank } from '../src/index';
+import { bank, signSvg, validateBank } from '../src/index';
 
 describe('Fragenbank', () => {
   it('ist redaktionell konsistent', () => {
@@ -40,5 +40,11 @@ describe('Fragenbank', () => {
     expect(msgs).toContain('ID doppelt');
     expect(msgs).toContain('keine richtige Antwort');
     expect(msgs).toContain('keine Quelle');
+  });
+});
+
+describe('Verkehrszeichen', () => {
+  it('gibt es für jedes Zeichen, das eine Frage verwendet', () => {
+    for (const q of bank.questions) if (q.media?.kind === 'sign') expect(signSvg(q.media.code), q.id).toMatch(/^<svg /);
   });
 });
