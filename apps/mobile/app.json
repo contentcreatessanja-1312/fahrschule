@@ -46,6 +46,12 @@
         }
       ]
     ],
-    "scheme": "fahrschule"
+    "scheme": "fahrschule",
+    "extra": {
+      "eas": {
+        "projectId": "e362af56-e298-4038-ab3c-878a17d6e953"
+      }
+    },
+    "owner": "sanja1312"
   }
 }
